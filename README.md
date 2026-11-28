@@ -212,7 +212,7 @@ powershell -ExecutionPolicy Bypass -File "scripts\uninstall_task.ps1"
 
 ## Working with a Coding Agent
 
-See [`AGENTS.md`](AGENTS.md) for the project map, test commands, and hard safety rules (paper-only enforcement, secret handling, golden-master parity, and market scope). `CLAUDE.md` and `.cursor/rules/project.mdc` also point to `AGENTS.md`.
+See [`AGENTS.md`](AGENTS.md) for the project map, test commands, and hard safety rules (paper-only enforcement, secret handling, golden-master parity, and market scope). `.cursor/rules/project.mdc` also points to `AGENTS.md`.
 
 ---
 
