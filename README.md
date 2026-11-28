@@ -72,6 +72,46 @@ Weather inputs come from public, read-only government and university weather fee
 | `python run_paper.py --status` | Prints latest heartbeat age/state, STOP flag status, book equity/cash/withdrawn/halt state, open positions, and the last 6 settled trades. |
 | `python run_paper.py --report daily` | Prints the daily summary without posting to Slack. Add `--post` to send to Slack. |
 | `python run_paper.py --report weekly` | Prints the weekly summary and writes `reports/weekly_YYYY-MM-DD.md` and `reports/trades_YYYY-MM-DD.csv`. Add `--post` to send to Slack. |
+| `python run_paper.py --deposit 500 --note "top up"` | Records a cash deposit for the paper book (optional `--book ID`, `--note TEXT`, `--yes` to skip confirmation). |
+| `python run_paper.py --withdraw 100 --note "harvest"` | Records a manual cash withdrawal (profit first, then capital; optional `--book ID`, `--note TEXT`, `--yes`). |
+| `python run_paper.py --withdraw-to 50 --note "reset"` | Withdraws enough cash to reduce book equity to `BALANCE` USD (subject to the 10% cash floor guard). |
+
+### Depositing and withdrawing
+
+To add or remove simulated capital on an existing paper book without distorting P&L or drawdown, use `--deposit`, `--withdraw`, or `--withdraw-to` (mutually exclusive). All three work while the bot is running; no restart is needed, and the bot picks up the updated cash on its next loop tick.
+
+PowerShell:
+```powershell
+.\.venv\Scripts\python.exe run_paper.py --deposit 500 --note "top up"
+.\.venv\Scripts\python.exe run_paper.py --withdraw 100 --note "harvest"
+.\.venv\Scripts\python.exe run_paper.py --withdraw-to 50 --note "reset" --yes
+```
+
+Bash (macOS / Linux):
+```bash
+.venv/bin/python run_paper.py --deposit 500 --note "top up"
+.venv/bin/python run_paper.py --withdraw 100 --note "harvest"
+.venv/bin/python run_paper.py --withdraw-to 50 --note "reset" --yes
+```
+
+Or with `python` directly (add `--book ID` if multiple books are configured, `--note TEXT` for a ledger note, or `--yes` to skip the interactive confirmation prompt):
+```text
+python run_paper.py --deposit 500 --note "top up"
+python run_paper.py --withdraw 100 --note "harvest"
+python run_paper.py --withdraw-to 50 --note "reset" --yes
+```
+
+How external cash flows work (each recorded atomically in `cash_flows` inside a single SQLite `BEGIN IMMEDIATE` transaction):
+
+- **Deposits (`--deposit AMOUNT`):** adds the rounded amount to `cash`, `contributed` (contributed capital), the withdrawal high-water mark (`hwm`), and `peak_total`, so a deposit is never counted as trading profit, never skimmed by the month-end split, and never masks a dollar drawdown. Position stakes scale up automatically because sizing is a percentage of equity (`cash + open cost`).
+- **Manual withdrawals (`--withdraw AMOUNT` and `--withdraw-to BALANCE`) - profit part vs capital part:** unharvested profit is `H = max(0, equity - contributed)`. A manual withdrawal of `A` takes profit first (`profit_part = min(A, H)`) and capital second (`capital_part = A - profit_part`):
+  - The **profit part** reduces `cash` and adds to `withdrawn`, leaving `total_value` and `peak_total` unchanged (no P&L change, no drawdown). It also advances `hwm` by `min(profit_part, max(0, total_value - hwm))` so the next monthly automatic split does not double-skim profit already harvested by hand.
+  - The **capital part** reduces `cash`, `contributed`, `hwm`, and `peak_total` (clamped at `>= 0`), dropping `total_value` by the returned capital while keeping dollar drawdown (`peak_total - total_value`) unchanged.
+- **Manual harvests vs. automatic monthly 50% split:**
+  - **Automatic monthly withdrawal:** runs once at ET month rollover, taking 50% of new total-value profit above `hwm` only when free cash above the 10% buffer allows, logged in `withdrawals` (and in `cash_flows` as `auto_withdrawal` when non-zero).
+  - **Manual withdrawal:** any permitted amount at any time (even while halted or with open positions), split profit-first then capital, never counted as P&L or drawdown, logged in `cash_flows` as `manual_withdrawal` (no Slack post).
+- **Cash floor guard:** manual withdrawals require `amount <= cash` and post-withdrawal `cash_after >= cash_buffer_pct * equity_after` (10% of remaining equity, where equity includes the cost basis of open positions). If a requested withdrawal or `--withdraw-to` target would breach the floor, the command refuses (exit code 2, nothing written) and reports the maximum withdrawable amount (and lowest reachable balance for `--withdraw-to`).
+- **Return definition:** reports and `--status` compute return on contributed capital as `total_value / contributed - 1` (a simple return on current contributed capital, not a time-weighted return).
 
 ### Stopping cleanly (`data/STOP`)
 
@@ -90,7 +130,7 @@ For continuous trading coverage, keep the host machine awake (disable sleep whil
 
 All runtime files live under relative folders created automatically on startup (and excluded by `.gitignore`):
 
-- `data/paper.db` (plus `-wal` and `-shm`): SQLite WAL database (`schema_version = 3`) holding `state`, `markets`, `signals`, `trades`, `settlements`, `halts`, `equity_snapshots`, `withdrawals`, and `rain_gates`. Back up with SQLite's backup API before any manual reset.
+- `data/paper.db` (plus `-wal` and `-shm`): SQLite WAL database (`schema_version = 3`) holding `state`, `markets`, `signals`, `trades`, `settlements`, `halts`, `equity_snapshots`, `withdrawals`, `rain_gates`, and `cash_flows`. Back up with SQLite's backup API before any manual reset.
 - `data/heartbeat.json`: atomically updated every 60 s with process PID, book balances, METAR running maxes, per-city rain gate status, websocket status, and REST request count.
 - `data/bot.lock`: per-folder single-instance file lock.
 - `data/STOP`: presence cleanly stops the bot and suppresses restarts.
@@ -219,7 +259,7 @@ See [`AGENTS.md`](AGENTS.md) for the project map, test commands, and hard safety
 ## Project Layout
 
 ```text
-run_paper.py                  CLI entry point (--minutes, --discover, --status, --report)
+run_paper.py                  CLI entry point (--minutes, --discover, --status, --report, --deposit/--withdraw/--withdraw-to)
 check_heartbeat.py            Windows Task Scheduler 15-min watchdog (restarts stale/hung bot)
 config.toml                   Book, sleeve, strategy, API, weather, fee, reporting config
 .env.example                  Template for local .env credentials (3 variables)
@@ -228,7 +268,7 @@ requirements-dev.txt          Test and optional backtest parity dependencies
 AGENTS.md                     Instructions and hard rules for coding agents
 paper/
   engine.py                   Thin Engine orchestrator and main loop
-  accounting.py               Book balances, banker's-cent rounding, month-end withdrawals
+  accounting.py               Book balances, banker's-cent rounding, external cash flows, month-end withdrawals
   discovery.py                Compliance allow-list/keyword guard, discovery, windows, books
   evaluation.py               W1 daily-high and rain R1/R2 evaluation, signal & gate logging
   execution.py                Sizing, 10% cash floor, 55% open-risk cap, fill simulation

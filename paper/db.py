@@ -5,7 +5,8 @@ import json
 import sqlite3
 import threading
 import time
-from collections.abc import Sequence
+from collections.abc import Iterator, Sequence
+from contextlib import contextmanager
 from pathlib import Path
 from typing import Any
 
@@ -42,6 +43,10 @@ CREATE TABLE IF NOT EXISTS withdrawals (
 CREATE TABLE IF NOT EXISTS rain_gates (
   id INTEGER PRIMARY KEY AUTOINCREMENT, ts REAL, sleeve TEXT, event_slug TEXT, rule TEXT, status TEXT, detail TEXT,
   gates TEXT);
+CREATE TABLE IF NOT EXISTS cash_flows (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, ts REAL, book TEXT,
+  type TEXT CHECK(type IN ('deposit', 'manual_withdrawal', 'auto_withdrawal')),
+  amount REAL, profit_part REAL, capital_part REAL, cash_after REAL, note TEXT);
 CREATE INDEX IF NOT EXISTS ix_markets_sleeve ON markets(sleeve, window_end);
 CREATE INDEX IF NOT EXISTS ix_trades_book_status ON trades(book, status);
 """
@@ -58,12 +63,36 @@ _UPSERT_STATE_SQL = (
 )
 
 
+class _StateTxn:
+    """Transaction-scoped state/SQL helper yielded by ``DB.state_txn()``."""
+
+    def __init__(self, conn: sqlite3.Connection) -> None:
+        self._conn = conn
+
+    def get(self, key: str, default: Any = None) -> Any:
+        """Read a JSON-encoded value from ``state`` inside the active transaction."""
+        row = self._conn.execute("SELECT value FROM state WHERE key=?", (key,)).fetchone()
+        return json.loads(row["value"]) if row else default
+
+    def set(self, key: str, value: Any) -> None:
+        """Upsert a JSON-encoded key/value pair into ``state`` without committing."""
+        self._conn.execute(_UPSERT_STATE_SQL, (key, json.dumps(value)))
+
+    def execute(self, sql: str, args: Sequence[Any] = ()) -> sqlite3.Cursor:
+        """Execute a SQL statement on the active transaction connection without committing."""
+        return self._conn.execute(sql, args)
+
+    def query(self, sql: str, args: Sequence[Any] = ()) -> list[sqlite3.Row]:
+        """Run a read query on the active transaction connection and return all rows."""
+        return self._conn.execute(sql, args).fetchall()
+
+
 class DB:
     """Thread-safe SQLite WAL persistence wrapper for schema v3."""
 
-    def __init__(self, path: Path = DATA_DIR / "paper.db") -> None:
-        self.path = path
-        self.conn = sqlite3.connect(str(path), check_same_thread=False, timeout=30)
+    def __init__(self, path: Path | None = None) -> None:
+        self.path = DATA_DIR / "paper.db" if path is None else path
+        self.conn = sqlite3.connect(str(self.path), check_same_thread=False, timeout=30)
         self.conn.row_factory = sqlite3.Row
         self.conn.execute("PRAGMA journal_mode=WAL")
         self.lock = threading.Lock()
@@ -114,9 +143,33 @@ class DB:
     def set_many(self, items: dict[str, Any]) -> None:
         """Atomically upsert multiple JSON-encoded key/value pairs into ``state``."""
         with self.lock:
-            for key, val in items.items():
-                self.conn.execute(_UPSERT_STATE_SQL, (key, json.dumps(val)))
-            self.conn.commit()
+            try:
+                for key, val in items.items():
+                    self.conn.execute(_UPSERT_STATE_SQL, (key, json.dumps(val)))
+                self.conn.commit()
+            except BaseException:
+                if self.conn.in_transaction:
+                    self.conn.rollback()
+                raise
+
+    @contextmanager
+    def state_txn(self) -> Iterator[_StateTxn]:
+        """Run an atomic ``BEGIN IMMEDIATE`` transaction while holding ``self.lock``.
+
+        Yields a helper with ``get(key, default=None)``, ``set(key, value)``,
+        ``execute(sql, args=())``, and ``query(sql, args=())``. Commits on normal
+        exit and rolls back on exception.
+        """
+        with self.lock:
+            self.conn.execute("BEGIN IMMEDIATE")
+            try:
+                yield _StateTxn(self.conn)
+            except BaseException:
+                if self.conn.in_transaction:
+                    self.conn.rollback()
+                raise
+            else:
+                self.conn.commit()
 
     # ---- markets ----
     def upsert_market(self, m: dict[str, Any]) -> None:

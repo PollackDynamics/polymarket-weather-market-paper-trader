@@ -38,6 +38,7 @@ SLACK_WEBHOOK_URL= .venv/bin/python tests/test_transition_guard.py
 - `tests/test_rain.py`: Rain series 582 checks (`in_day_track`, `r1_trigger`, `wet_any`, R1/R2 gates, Miami/`rainc-` exclusion).
 - `tests/test_transition_guard.py`: Startup and mid-run tests for `paper/transition_guard.py` (uses temp directories and mocked process listers).
 - `tests/test_fixes.py`: Focused regression tests for all 12 documented quirk fixes (`docs/FIXES.md`), including mocked Windows watchdog tests (`powershell`, `schtasks`, `taskkill`) and `InstanceLock` release after hard kill.
+- `tests/test_cash_flows.py`: Offline unit, guard, concurrency (`DB.state_txn()`), report, heartbeat, CLI (`--deposit`, `--withdraw`, `--withdraw-to`, `--status`), and missing-baseline-commit skip tests for external cash flows.
 - `tests/test_parity.py`: Golden-master parity suite (16 deterministic scenarios) plus wrappers for `test_offline.py` and `test_rain.py`.
 - `tests/test_backtest_parity.py`: Optional backtest parity harness (automatically skipped when external backtest inputs are absent).
 

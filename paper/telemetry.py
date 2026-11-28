@@ -13,7 +13,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from . import reports, slack
+from . import accounting, reports, slack
 from .config import HEARTBEAT_PATH
 from .util import et
 from .w1 import lst_day_start
@@ -125,6 +125,19 @@ def heartbeat(eng: Engine, now: float, heartbeat_path: Path | None = None) -> No
                 }
         except Exception as exc:  # noqa: BLE001
             log.warning("rain status failed: %s", type(exc).__name__)
+        cash_flows = {}
+        for b in eng.cfg.books:
+            cf = accounting.cash_flow_summary(eng.db, b.id)
+            if cf["n_flows"] > 0 or cf["auto_withdrawals_total"] > 0:
+                cash_flows[b.id] = {
+                    "contributed": round(cf["contributed"], 4),
+                    "net_deposits": round(cf["net_deposits"], 4),
+                    "deposits_total": round(cf["deposits_total"], 4),
+                    "manual_withdrawals_total": round(cf["manual_withdrawals_total"], 4),
+                    "manual_profit_total": round(cf["manual_profit_total"], 4),
+                    "manual_capital_total": round(cf["manual_capital_total"], 4),
+                    "auto_withdrawals_total": round(cf["auto_withdrawals_total"], 4),
+                }
         info = {
             "ts": now,
             "pid": os.getpid(),
@@ -138,6 +151,8 @@ def heartbeat(eng: Engine, now: float, heartbeat_path: Path | None = None) -> No
             "markets_tracked": len(eng.markets),
             "rest_requests": eng.rest.request_count,
         }
+        if cash_flows:
+            info["cash_flows"] = cash_flows
         tmp = hb_path.with_suffix(".tmp")
         tmp.write_text(json.dumps(info, indent=1))
         os.replace(tmp, hb_path)

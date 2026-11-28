@@ -7,7 +7,7 @@ compliance allow-list and are refused by an allow-list plus a keyword guard on e
 
 This module provides the thin ``Engine`` orchestrator and re-exports key constants/helpers so legacy
 import paths remain stable. Implementation details live in cohesive sibling modules:
-  - ``paper.accounting``  book balances, rounding, month-end withdrawals
+  - ``paper.accounting``  book balances, rounding, external cash flows, month-end withdrawals
   - ``paper.discovery``   compliance guard, market discovery, entry windows, book access
   - ``paper.evaluation``  W1 & R1/R2 rule evaluation and signal logging
   - ``paper.execution``   sizing, cash floor, open-risk cap, simulated fills
@@ -151,6 +151,15 @@ class Engine:
 
     def total_value(self, book: str) -> float:
         return self.equity(book) + self.withdrawn(book)
+
+    def contributed(self, book: str, default: float = 0.0) -> float:
+        return accounting.contributed(self.db, book, default)
+
+    def total_deposits(self, book: str) -> float:
+        return accounting.total_deposits(self.db, book)
+
+    def cash_flow_summary(self, book: str) -> dict:
+        return accounting.cash_flow_summary(self.db, book)
 
     def update_peak(self, book: str) -> tuple[float, float]:
         return accounting.update_peak(self, book)

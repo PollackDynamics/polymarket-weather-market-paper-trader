@@ -119,7 +119,9 @@ def settle(eng: Engine, now: float) -> None:
             " VALUES(?,?,?,?,?,?,?,?,?)",
             (bid, t["id"], t["slug"], now, s, payout, proceeds, pnl, won),
         )
-        eng.sset(bid, "cash", round(eng.cash(bid) + proceeds, 6))
+        with eng.db.state_txn() as tx:
+            cash_now = float(tx.get(eng.k(bid, "cash")))
+            tx.set(eng.k(bid, "cash"), round(cash_now + proceeds, 6))
         eng.update_peak(bid)
         sl = eng.cfg.sleeve(t["sleeve"])
         bc = eng.cfg.book(bid)

@@ -7,20 +7,20 @@ Slack texts, CLI flags, reports, and strategy math) are documented here alongsid
 ## High-Level Structure
 
 ```text
-run_paper.py                 CLI entry point (--minutes, --discover, --status, --report)
+run_paper.py                 CLI entry point (--minutes, --discover, --status, --report, --deposit/--withdraw/--withdraw-to)
 check_heartbeat.py           Windows Task Scheduler 15-min watchdog (restarts stale/hung bot)
 config.toml                  Book, sleeve, fee, weather, reporting, and [transition] config
 paper/
   engine.py                  Thin Engine orchestrator (public API + main loop)
-  accounting.py              Book balances, cents() rounding, side_label(), month-end withdrawals
+  accounting.py              Book balances, cents() rounding, side_label(), external cash flows, month-end withdrawals
   discovery.py               Compliance guard (ALLOWED_SERIES/FORBIDDEN), discovery, windows, books
   evaluation.py              Signal logging, W1 daily-high evaluation, rain R1/R2 evaluation
   execution.py               Sizing, cash floor, 55% open-risk cap, book walking, trade persistence
   settlement.py              Official settlement polling, provisional CLI check, same-day halts
-  telemetry.py               Heartbeat JSON/log line, equity snapshots, alerts, scheduled reports
+  telemetry.py               Heartbeat JSON/log line (incl. optional top-level cash_flows), equity snapshots, alerts, scheduled reports
   transition_guard.py        Optional startup & mid-run safety guard against a legacy bot folder
   config.py                  TOML/env loading and compliance config validation (layer 1)
-  db.py                      SQLite WAL persistence (schema_version = 3)
+  db.py                      SQLite WAL persistence (schema_version = 3, cash_flows table, state_txn())
   pricing.py                 Book normalization, walk(), bankers_cents(), effective_rebate(), taker_fee()
   w1.py                      W1Model (w1_model.json), MetarSource, lst_day_start()
   weather.py                 Temperature bin parser (parse_bin/bin_contains/bin_text), CliSource
@@ -48,6 +48,8 @@ All symbols previously defined in `paper/engine.py` remain accessible on `paper.
 | `Engine.open_cost` | `paper/accounting.py::open_cost` | `Engine.open_cost` |
 | `Engine.update_peak` | `paper/accounting.py::update_peak` | `Engine.update_peak` |
 | `Engine.check_month_end`, `Engine.withdraw` | `paper/accounting.py::check_month_end`, `withdraw` | `Engine.check_month_end`, `Engine.withdraw` |
+| External cash flows and contributed capital (post-baseline) | `paper/accounting.py::deposit`, `withdraw_manual`, `withdraw_to`, `cash_flow_summary`, `max_withdrawable`, `contributed`, `total_deposits` | `Engine.contributed`, `Engine.total_deposits`, `Engine.cash_flow_summary`; CLI `run_paper.py::cmd_deposit`, `cmd_withdraw` |
+| Atomic state transactions and `cash_flows` table (post-baseline) | `paper/db.py::DB.state_txn` (`get`/`set`/`execute`/`query`), `cash_flows` table | Used by `deposit`, `withdraw_manual`, `withdraw_to`, `execution`, `settlement`, `withdraw`, `update_peak` |
 | `Engine._load_markets` | `paper/discovery.py::load_markets` | `Engine._load_markets` |
 | `Engine.allowed` | `paper/discovery.py::allowed` | `Engine.allowed` |
 | `Engine.discover` | `paper/discovery.py::discover` | `Engine.discover` |
@@ -106,6 +108,7 @@ Each step executes in order, each wrapped in `try/except -> record_error(name, e
 - **Compliance allow-list:** Three layers are enforced: config allow-list (`paper/config.py`), per-market series/category/keyword/prefix check (`paper/discovery.py::allowed`), and active-sleeve-only discovery with rain station suffix filtering (`paper/discovery.py::discover`).
 - **Optional transition guard:** `run_paper.py::cmd_run` runs `TransitionGuard.refuse_startup()` before acquiring `data/bot.lock`, opening `data/paper.db`, writing `data/heartbeat.json`, or posting to Slack (exit code 3 if alive; fails closed on process-query errors). Read-only CLI modes (`--discover`, `--status`, `--report`) are not blocked.
 - **Patchability:** `paper.engine.HEARTBEAT_PATH`, `paper.engine.STOP_FLAG`, and `paper.reports.REPORT_DIR` are checked alongside `paper.config.*` so test suites patching either module namespace redirect output safely.
+- **Cross-process state concurrency (`DB.state_txn`):** Because `run_paper.py --deposit`, `--withdraw`, and `--withdraw-to` can run in a separate process while the bot is running against the same SQLite WAL database (30 s busy timeout), all state read-modify-write paths (`paper/accounting.py::deposit`, `withdraw_manual`, `withdraw_to`, `paper/execution.py::try_enter`, `paper/settlement.py::settle`, `paper/accounting.py::withdraw`, and `paper/accounting.py::update_peak`) execute inside `DB.state_txn()` (`BEGIN IMMEDIATE` while holding `DB.lock`, exposing `get`, `set`, `execute`, and `query`). Bot cash writes re-read current `cash` (and `withdrawn` / `hwm` / `peak_total`) inside the transaction so a concurrent deposit or manual withdrawal is never lost and its HWM/peak adjustment is never overwritten. All external cash flows must go through the `paper/accounting.py` helpers; never edit `cash` in `state` by hand.
 
 ### Transition Guard STOP-File Behavior and Defaults
 

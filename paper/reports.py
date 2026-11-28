@@ -7,7 +7,7 @@ import time
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
-from . import config as _config
+from . import accounting, config as _config
 from .util import et, fmt_et
 
 if TYPE_CHECKING:
@@ -57,9 +57,11 @@ def _sleeve_pnl(eng: Engine, book: BookCfg, since: float | None = None) -> dict[
     return out
 
 
-def _state(eng: Engine, book: BookCfg, now: float) -> dict[str, float]:
+def _state(eng: Engine, book: BookCfg, now: float) -> dict[str, Any]:
     peak, dd = eng.update_peak(book.id)
     start = float(eng.sget(book.id, "start_equity", book.start_equity))
+    contrib = accounting.contributed(eng.db, book.id, start)
+    cf = accounting.cash_flow_summary(eng.db, book.id)
     return {
         "eq": eng.equity(book.id),
         "cash": eng.cash(book.id),
@@ -68,8 +70,30 @@ def _state(eng: Engine, book: BookCfg, now: float) -> dict[str, float]:
         "peak": peak,
         "dd": dd,
         "start": start,
+        "contributed": contrib,
+        "deposits": cf["deposits_total"],
+        "manual_withdrawals": cf["manual_withdrawals_total"],
+        "manual_profit": cf["manual_profit_total"],
+        "manual_capital": cf["manual_capital_total"],
+        "auto_withdrawals": cf["auto_withdrawals_total"],
+        "net_deposits": cf["net_deposits"],
+        "n_flows": cf["n_flows"],
         "start_ts": float(eng.sget(book.id, "start_ts", now)),
     }
+
+
+def _return_pct(st: dict[str, Any]) -> float:
+    contrib = st["contributed"]
+    return (st["tv"] / contrib - 1) * 100 if contrib > 0 else 0.0
+
+
+def _cash_flows_line(st: dict[str, Any]) -> str:
+    return (
+        f"Cash flows to date: deposits {_money(st['deposits'])}, "
+        f"manual withdrawals {_money(st['manual_withdrawals'])} "
+        f"(profit {_money(st['manual_profit'])}, capital {_money(st['manual_capital'])}), "
+        f"contributed capital {_money(st['contributed'])}"
+    )
 
 
 def _open_lines(eng: Engine, book: BookCfg) -> list[str]:
@@ -118,8 +142,12 @@ def _format_book_weekly(eng: Engine, book: BookCfg, now: float, week_start: floa
         "",
         f"- Running since {fmt_et(st['start_ts'])}",
         f"- Equity {_money(st['eq'])} (cash {_money(st['cash'])}), withdrawn {_money(st['wd'])}, total "
-        f"{_money(st['tv'])} ({(st['tv']/st['start']-1)*100:+.1f}%), drawdown {st['dd']*100:.1f}% "
+        f"{_money(st['tv'])} ({_return_pct(st):+.1f}%), drawdown {st['dd']*100:.1f}% "
         f"(peak {_money(st['peak'])})",
+    ]
+    if st["n_flows"] > 0:
+        md.append(f"- {_cash_flows_line(st)}")
+    md += [
         "",
         "| Sleeve | Alloc | Settled | W-L | Loss rate | Realized P&L |",
         "|---|---|---|---|---|---|",
@@ -149,6 +177,24 @@ def _format_book_weekly(eng: Engine, book: BookCfg, now: float, week_start: floa
         ]
     else:
         md.append("Withdrawals: none yet (first at the end of the current ET month).")
+    flow_rows = eng.db.q(
+        "SELECT * FROM cash_flows WHERE book=? AND type IN ('deposit', 'manual_withdrawal') ORDER BY ts, id",
+        (book.id,),
+    )
+    if flow_rows:
+        md += [
+            "",
+            "### Cash flows",
+            "",
+            "| Date (ET) | Type | Amount | Profit part | Capital part | Cash after | Note |",
+            "|---|---|---|---|---|---|---|",
+        ]
+        md += [
+            f"| {fmt_et(r['ts'])} | {r['type']} | {_money(r['amount'])} | "
+            f"{_money(r['profit_part'])} | {_money(r['capital_part'])} | "
+            f"{_money(r['cash_after'])} | {r['note'] or ''} |"
+            for r in flow_rows
+        ]
     md += ["", "Open positions:"] + (_open_lines(eng, book) or ["None"]) + [""]
 
     n7, w7, l7, p7, _ = _wl(_settled(eng, book.id, week_start))
@@ -156,8 +202,10 @@ def _format_book_weekly(eng: Engine, book: BookCfg, now: float, week_start: floa
     slack_line = (
         f"*Book {book.id}*: week {n7} settled {w7}W-{l7}L {_money(p7)} · since start {wa}W-{la}L"
         + (f" ({wra*100:.1f}% win)" if wra is not None else "")
-        + f" · equity {_money(st['eq'])} · total {_money(st['tv'])} ({(st['tv']/st['start']-1)*100:+.1f}%)"
-        f" · drawdown {st['dd']*100:.1f}%\n   sleeves W-L: "
+        + f" · equity {_money(st['eq'])} · total {_money(st['tv'])} ({_return_pct(st):+.1f}%)"
+        f" · drawdown {st['dd']*100:.1f}%\n"
+        + (f"   {_cash_flows_line(st)}\n" if st["n_flows"] > 0 else "")
+        + "   sleeves W-L: "
         + ", ".join(f"{k} {v['w']}-{v['l']}" for k, v in sleeve_stats.items())
     )
     return md, slack_line
@@ -189,8 +237,10 @@ def daily_summary(eng: Engine, now: float | None = None) -> str:
             f"Today: {entries} entered, {n} settled ({w}W / {l}L), realized {_money(pnl)}"
             + (f" · HALTED today ({halt})" if halt else ""),
             f"Equity {_money(st['eq'])} (cash {_money(st['cash'])}) · withdrawn {_money(st['wd'])} · "
-            f"total {_money(st['tv'])} ({(st['tv']/st['start']-1)*100:+.1f}%) · drawdown {st['dd']*100:.1f}%",
+            f"total {_money(st['tv'])} ({_return_pct(st):+.1f}%) · drawdown {st['dd']*100:.1f}%",
         ]
+        if st["n_flows"] > 0:
+            lines.append(_cash_flows_line(st))
         today, total = _sleeve_pnl(eng, book, day_start), _sleeve_pnl(eng, book)
         lines.append(
             "Sleeves (today / since start, W-L): "

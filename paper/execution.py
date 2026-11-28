@@ -174,7 +174,9 @@ def try_enter(
             json.dumps(info.get("gates"), default=str) if info.get("gates") else None,
         ),
     )
-    eng.sset(b.id, "cash", round(cur_cash - cost - net, 6))
+    with eng.db.state_txn() as tx:
+        cash_now = float(tx.get(eng.k(b.id, "cash")))
+        tx.set(eng.k(b.id, "cash"), round(cash_now - cost - net, 6))
     eng._signal(
         b.id,
         s.name,
