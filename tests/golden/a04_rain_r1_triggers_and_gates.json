@@ -1,0 +1,916 @@
+{
+  "cases": {
+    "ask_0.8999": {
+      "detail": "R1 armed (0.04 in): Yes ask 0.8999 not in 90-97c",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.04,
+        "lst_hr": 15.0,
+        "metar_age_min": 75.0,
+        "metar_n": 3,
+        "metar_source": "aviationweather.gov METAR",
+        "prior_cli": {
+          "day": "2026-11-26",
+          "precip": 0.12,
+          "product": "CLI-PREV"
+        },
+        "rule": "R1",
+        "trigger_ob": "KNYC 0651Z -RA RMK AO2 SLP100 P0004",
+        "trigger_tmpf": 34.0,
+        "trigger_total_in": 0.04,
+        "trigger_ts": 1795762260,
+        "wet_today": true,
+        "yes_ask": 0.8999
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": 0.8999
+        }
+      ],
+      "status": "no_price",
+      "w1": null
+    },
+    "ask_0.9701": {
+      "detail": "R1 armed (0.04 in): Yes ask 0.9701 not in 90-97c",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.04,
+        "lst_hr": 15.0,
+        "metar_age_min": 75.0,
+        "metar_n": 3,
+        "metar_source": "aviationweather.gov METAR",
+        "prior_cli": {
+          "day": "2026-11-26",
+          "precip": 0.12,
+          "product": "CLI-PREV"
+        },
+        "rule": "R1",
+        "trigger_ob": "KNYC 0651Z -RA RMK AO2 SLP100 P0004",
+        "trigger_tmpf": 34.0,
+        "trigger_total_in": 0.04,
+        "trigger_ts": 1795762260,
+        "wet_today": true,
+        "yes_ask": 0.9701
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": 0.9701
+        }
+      ],
+      "status": "no_price",
+      "w1": null
+    },
+    "ask_none": {
+      "detail": "R1 armed (0.04 in): Yes ask None not in 90-97c",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.04,
+        "lst_hr": 15.0,
+        "metar_age_min": 75.0,
+        "metar_n": 3,
+        "metar_source": "aviationweather.gov METAR",
+        "prior_cli": {
+          "day": "2026-11-26",
+          "precip": 0.12,
+          "product": "CLI-PREV"
+        },
+        "rule": "R1",
+        "trigger_ob": "KNYC 0651Z -RA RMK AO2 SLP100 P0004",
+        "trigger_tmpf": 34.0,
+        "trigger_total_in": 0.04,
+        "trigger_ts": 1795762260,
+        "wet_today": true,
+        "yes_ask": null
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": null
+        }
+      ],
+      "status": "no_price",
+      "w1": null
+    },
+    "cold_33_9": {
+      "detail": "R1 not triggered (in-day 0.05 in); R2 not enabled for KNYC",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.05,
+        "lst_hr": 15.0,
+        "metar_age_min": 15.0,
+        "metar_n": 3,
+        "metar_source": "aviationweather.gov METAR",
+        "wet_today": true
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": null
+        }
+      ],
+      "status": "wait",
+      "w1": null
+    },
+    "ev_nonpositive": {
+      "detail": "R1 armed: EV -1.10c <= 0 at 97c",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "ev": -0.01096030000000001,
+        "in_day_precip_in": 0.04,
+        "lst_hr": 15.0,
+        "metar_age_min": 75.0,
+        "metar_n": 3,
+        "metar_source": "aviationweather.gov METAR",
+        "prior_cli": {
+          "day": "2026-11-26",
+          "precip": 0.12,
+          "product": "CLI-PREV"
+        },
+        "rule": "R1",
+        "trigger_ob": "KNYC 0651Z -RA RMK AO2 SLP100 P0004",
+        "trigger_tmpf": 34.0,
+        "trigger_total_in": 0.04,
+        "trigger_ts": 1795762260,
+        "wet_today": true,
+        "yes_ask": 0.97
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": 0.97
+        }
+      ],
+      "status": "no_price",
+      "w1": null
+    },
+    "metar_age_75_5_stale": {
+      "detail": "KNYC newest usable METAR is 76 min old (> 75)",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.04,
+        "lst_hr": 15.01,
+        "metar_age_min": 75.5,
+        "metar_n": 3,
+        "metar_source": "aviationweather.gov METAR",
+        "wet_today": true
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": null
+        }
+      ],
+      "status": "wait_obs",
+      "w1": null
+    },
+    "metar_age_75_ok": {
+      "detail": "R1 Yes @ 95c",
+      "event": "rain-daily-2026-11-27",
+      "info": {
+        "gates": {
+          "day": "2026-11-27",
+          "ev": 0.04343250000000004,
+          "in_day_precip_in": 0.04,
+          "lst_hr": 15.0,
+          "metar_age_min": 75.0,
+          "metar_n": 3,
+          "metar_source": "aviationweather.gov METAR",
+          "prior_cli": {
+            "day": "2026-11-26",
+            "precip": 0.12,
+            "product": "CLI-PREV"
+          },
+          "rule": "R1",
+          "trigger_ob": "KNYC 0651Z -RA RMK AO2 SLP100 P0004",
+          "trigger_tmpf": 34.0,
+          "trigger_total_in": 0.04,
+          "trigger_ts": 1795762260,
+          "wet_today": true,
+          "yes_ask": 0.95
+        },
+        "note": "R1 KNYC in-day METAR precip 0.04 in (trigger Fri Nov 27 1:51 AM ET, 34F, RA/DZ), prior CLI 0.12 in, EV 4.34c",
+        "p": 0.005,
+        "rule": "R1 Yes-lock"
+      },
+      "options": [
+        {
+          "ask": 0.95,
+          "side": "up",
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "source": "rest"
+        }
+      ],
+      "rain": {
+        "day": "2026-11-27",
+        "ev": 0.04343250000000004,
+        "in_day_precip_in": 0.04,
+        "lst_hr": 15.0,
+        "metar_age_min": 75.0,
+        "metar_n": 3,
+        "metar_source": "aviationweather.gov METAR",
+        "prior_cli": {
+          "day": "2026-11-26",
+          "precip": 0.12,
+          "product": "CLI-PREV"
+        },
+        "rule": "R1",
+        "trigger_ob": "KNYC 0651Z -RA RMK AO2 SLP100 P0004",
+        "trigger_tmpf": 34.0,
+        "trigger_total_in": 0.04,
+        "trigger_ts": 1795762260,
+        "wet_today": true,
+        "yes_ask": 0.95
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": 0.95
+        }
+      ],
+      "status": "signal",
+      "w1": null
+    },
+    "missing_tmpf": {
+      "detail": "R1 not triggered (in-day 0.05 in); R2 not enabled for KNYC",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.05,
+        "lst_hr": 15.0,
+        "metar_age_min": 15.0,
+        "metar_n": 3,
+        "metar_source": "aviationweather.gov METAR",
+        "wet_today": true
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": null
+        }
+      ],
+      "status": "wait",
+      "w1": null
+    },
+    "no_metar": {
+      "detail": "no usable KNYC METAR yet for 2026-11-27 (LST)",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lst_hr": 15.0,
+        "metar_age_min": null,
+        "metar_n": 0,
+        "metar_source": "aviationweather.gov METAR",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": null
+        }
+      ],
+      "status": "wait_obs",
+      "w1": null
+    },
+    "pre_midnight_base": {
+      "detail": "R1 not triggered (in-day 0.00 in); R2 not enabled for KNYC",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lst_hr": 15.0,
+        "metar_age_min": 15.0,
+        "metar_n": 2,
+        "metar_source": "aviationweather.gov METAR",
+        "wet_today": true
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": null
+        }
+      ],
+      "status": "wait",
+      "w1": null
+    },
+    "prior_cli_M": {
+      "detail": "R1 trigger 0.04 in but prior-day CLI (2026-11-26) not published/missing",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.04,
+        "lst_hr": 15.0,
+        "metar_age_min": 75.0,
+        "metar_n": 3,
+        "metar_source": "aviationweather.gov METAR",
+        "prior_cli": {
+          "day": "2026-11-26",
+          "precip": "M",
+          "product": "CLI-M"
+        },
+        "rule": "R1",
+        "trigger_ob": "KNYC 0651Z -RA RMK AO2 SLP100 P0004",
+        "trigger_tmpf": 34.0,
+        "trigger_total_in": 0.04,
+        "trigger_ts": 1795762260,
+        "wet_today": true
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": null
+        }
+      ],
+      "status": "skip",
+      "w1": null
+    },
+    "prior_cli_missing": {
+      "detail": "R1 trigger 0.04 in but prior-day CLI (2026-11-26) not published/missing",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.04,
+        "lst_hr": 15.0,
+        "metar_age_min": 75.0,
+        "metar_n": 3,
+        "metar_source": "aviationweather.gov METAR",
+        "prior_cli": null,
+        "rule": "R1",
+        "trigger_ob": "KNYC 0651Z -RA RMK AO2 SLP100 P0004",
+        "trigger_tmpf": 34.0,
+        "trigger_total_in": 0.04,
+        "trigger_ts": 1795762260,
+        "wet_today": true
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": null
+        }
+      ],
+      "status": "skip",
+      "w1": null
+    },
+    "prior_cli_not_final": {
+      "detail": "R1 trigger 0.04 in but prior-day CLI (2026-11-26) not published/missing",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.04,
+        "lst_hr": 15.0,
+        "metar_age_min": 75.0,
+        "metar_n": 3,
+        "metar_source": "aviationweather.gov METAR",
+        "prior_cli": null,
+        "rule": "R1",
+        "trigger_ob": "KNYC 0651Z -RA RMK AO2 SLP100 P0004",
+        "trigger_tmpf": 34.0,
+        "trigger_total_in": 0.04,
+        "trigger_ts": 1795762260,
+        "wet_today": true
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": null
+        }
+      ],
+      "status": "skip",
+      "w1": null
+    },
+    "snow_code": {
+      "detail": "R1 not triggered (in-day 0.05 in); R2 not enabled for KNYC",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.05,
+        "lst_hr": 15.0,
+        "metar_age_min": 15.0,
+        "metar_n": 3,
+        "metar_source": "aviationweather.gov METAR",
+        "wet_today": true
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": null
+        }
+      ],
+      "status": "wait",
+      "w1": null
+    },
+    "trace_only": {
+      "detail": "R1 not triggered (in-day 0.00 in); R2 not enabled for KNYC",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lst_hr": 15.0,
+        "metar_age_min": 15.0,
+        "metar_n": 3,
+        "metar_source": "aviationweather.gov METAR",
+        "wet_today": true
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": null
+        }
+      ],
+      "status": "wait",
+      "w1": null
+    }
+  },
+  "db": {
+    "equity_snapshots": [],
+    "halts": [],
+    "markets": [
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "2000",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_lax",
+        "slug": "raincli-rain-daily-2026-11-27-klax",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "Los Angeles",
+        "window_end": 1795852800.0,
+        "window_start": 1795766400.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "2004",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_mdw",
+        "slug": "raincli-rain-daily-2026-11-27-kmdw",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "Chicago",
+        "window_end": 1795845600.0,
+        "window_start": 1795759200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "2003",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_nyc",
+        "slug": "raincli-rain-daily-2026-11-27-knyc",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "New York",
+        "window_end": 1795842000.0,
+        "window_start": 1795755600.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "2002",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_phl",
+        "slug": "raincli-rain-daily-2026-11-27-kphl",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "Philadelphia",
+        "window_end": 1795842000.0,
+        "window_start": 1795755600.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "2001",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_sfo",
+        "slug": "raincli-rain-daily-2026-11-27-ksfo",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "San Francisco",
+        "window_end": 1795852800.0,
+        "window_start": 1795766400.0
+      }
+    ],
+    "rain_gates": [
+      {
+        "detail": "no usable KNYC METAR yet for 2026-11-27 (LST)",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 15.0, \"metar_n\": 0, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": null, \"in_day_precip_in\": 0.0, \"wet_today\": false}",
+        "id": 1,
+        "rule": "-",
+        "sleeve": "rain_nyc",
+        "status": "wait_obs",
+        "ts": 1795809600.0
+      },
+      {
+        "detail": "R1 not triggered (in-day 0.00 in); R2 not enabled for KNYC",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 15.0, \"metar_n\": 3, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 15.0, \"in_day_precip_in\": 0.0, \"wet_today\": true}",
+        "id": 2,
+        "rule": "R1",
+        "sleeve": "rain_nyc",
+        "status": "wait",
+        "ts": 1795809600.0
+      },
+      {
+        "detail": "R1 not triggered (in-day 0.05 in); R2 not enabled for KNYC",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 15.0, \"metar_n\": 3, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 15.0, \"in_day_precip_in\": 0.05, \"wet_today\": true}",
+        "id": 3,
+        "rule": "R1",
+        "sleeve": "rain_nyc",
+        "status": "wait",
+        "ts": 1795809600.0
+      },
+      {
+        "detail": "R1 Yes @ 95c",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 15.0, \"metar_n\": 3, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 75.0, \"in_day_precip_in\": 0.04, \"wet_today\": true, \"rule\": \"R1\", \"trigger_ob\": \"KNYC 0651Z -RA RMK AO2 SLP100 P0004\", \"trigger_ts\": 1795762260, \"trigger_total_in\": 0.04, \"trigger_tmpf\": 34.0, \"prior_cli\": {\"day\": \"2026-11-26\", \"precip\": 0.12, \"product\": \"CLI-PREV\"}, \"yes_ask\": 0.95, \"ev\": 0.04343250000000004}",
+        "id": 4,
+        "rule": "R1",
+        "sleeve": "rain_nyc",
+        "status": "signal",
+        "ts": 1795809600.0
+      },
+      {
+        "detail": "KNYC newest usable METAR is 76 min old (> 75)",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 15.01, \"metar_n\": 3, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 75.5, \"in_day_precip_in\": 0.04, \"wet_today\": true}",
+        "id": 5,
+        "rule": "-",
+        "sleeve": "rain_nyc",
+        "status": "wait_obs",
+        "ts": 1795809630.0
+      },
+      {
+        "detail": "R1 trigger 0.04 in but prior-day CLI (2026-11-26) not published/missing",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 15.0, \"metar_n\": 3, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 75.0, \"in_day_precip_in\": 0.04, \"wet_today\": true, \"rule\": \"R1\", \"trigger_ob\": \"KNYC 0651Z -RA RMK AO2 SLP100 P0004\", \"trigger_ts\": 1795762260, \"trigger_total_in\": 0.04, \"trigger_tmpf\": 34.0, \"prior_cli\": null}",
+        "id": 6,
+        "rule": "R1",
+        "sleeve": "rain_nyc",
+        "status": "skip",
+        "ts": 1795809600.0
+      },
+      {
+        "detail": "R1 armed (0.04 in): Yes ask 0.8999 not in 90-97c",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 15.0, \"metar_n\": 3, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 75.0, \"in_day_precip_in\": 0.04, \"wet_today\": true, \"rule\": \"R1\", \"trigger_ob\": \"KNYC 0651Z -RA RMK AO2 SLP100 P0004\", \"trigger_ts\": 1795762260, \"trigger_total_in\": 0.04, \"trigger_tmpf\": 34.0, \"prior_cli\": {\"day\": \"2026-11-26\", \"precip\": 0.12, \"product\": \"CLI-PREV\"}, \"yes_ask\": 0.8999}",
+        "id": 7,
+        "rule": "R1",
+        "sleeve": "rain_nyc",
+        "status": "no_price",
+        "ts": 1795809600.0
+      },
+      {
+        "detail": "R1 armed: EV -1.10c <= 0 at 97c",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 15.0, \"metar_n\": 3, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 75.0, \"in_day_precip_in\": 0.04, \"wet_today\": true, \"rule\": \"R1\", \"trigger_ob\": \"KNYC 0651Z -RA RMK AO2 SLP100 P0004\", \"trigger_ts\": 1795762260, \"trigger_total_in\": 0.04, \"trigger_tmpf\": 34.0, \"prior_cli\": {\"day\": \"2026-11-26\", \"precip\": 0.12, \"product\": \"CLI-PREV\"}, \"yes_ask\": 0.97, \"ev\": -0.01096030000000001}",
+        "id": 8,
+        "rule": "R1",
+        "sleeve": "rain_nyc",
+        "status": "no_price",
+        "ts": 1795809600.0
+      },
+      {
+        "detail": "no usable KLAX METAR yet for 2026-11-27 (LST)",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 12.0, \"metar_n\": 0, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": null, \"in_day_precip_in\": 0.0, \"wet_today\": false}",
+        "id": 9,
+        "rule": "-",
+        "sleeve": "rain_lax",
+        "status": "wait_obs",
+        "ts": 1795809600.0
+      },
+      {
+        "detail": "no usable KSFO METAR yet for 2026-11-27 (LST)",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 12.0, \"metar_n\": 0, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": null, \"in_day_precip_in\": 0.0, \"wet_today\": false}",
+        "id": 10,
+        "rule": "-",
+        "sleeve": "rain_sfo",
+        "status": "wait_obs",
+        "ts": 1795809600.0
+      },
+      {
+        "detail": "no usable KPHL METAR yet for 2026-11-27 (LST)",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 15.0, \"metar_n\": 0, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": null, \"in_day_precip_in\": 0.0, \"wet_today\": false}",
+        "id": 11,
+        "rule": "-",
+        "sleeve": "rain_phl",
+        "status": "wait_obs",
+        "ts": 1795809600.0
+      },
+      {
+        "detail": "R1 Yes @ 95c",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 15.0, \"metar_n\": 3, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 75.0, \"in_day_precip_in\": 0.04, \"wet_today\": true, \"rule\": \"R1\", \"trigger_ob\": \"KNYC 0651Z -RA RMK AO2 SLP100 P0004\", \"trigger_ts\": 1795762260, \"trigger_total_in\": 0.04, \"trigger_tmpf\": 34.0, \"prior_cli\": {\"day\": \"2026-11-26\", \"precip\": 0.12, \"product\": \"CLI-PREV\"}, \"yes_ask\": 0.95, \"ev\": 0.04343250000000004}",
+        "id": 12,
+        "rule": "R1",
+        "sleeve": "rain_nyc",
+        "status": "signal",
+        "ts": 1795809600.0
+      },
+      {
+        "detail": "no usable KMDW METAR yet for 2026-11-27 (LST)",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 14.0, \"metar_n\": 0, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": null, \"in_day_precip_in\": 0.0, \"wet_today\": false}",
+        "id": 13,
+        "rule": "-",
+        "sleeve": "rain_mdw",
+        "status": "wait_obs",
+        "ts": 1795809600.0
+      }
+    ],
+    "settlements": [],
+    "signals": [
+      {
+        "action": "WAIT",
+        "best_ask": null,
+        "best_bid": null,
+        "book": "W",
+        "book_source": "-",
+        "contracts": 0,
+        "id": 1,
+        "reason": "wait_obs: no usable KLAX METAR yet for 2026-11-27 (LST)",
+        "side": "-",
+        "sleeve": "rain_lax",
+        "slug": "rain-daily-2026-11-27",
+        "ts": 1795809600.0,
+        "vwap": null
+      },
+      {
+        "action": "ENTER",
+        "best_ask": 0.95,
+        "best_bid": 0.93,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 5,
+        "id": 2,
+        "reason": "taker",
+        "side": "up",
+        "sleeve": "rain_nyc",
+        "slug": "raincli-rain-daily-2026-11-27-knyc",
+        "ts": 1795809600.0,
+        "vwap": 0.95
+      }
+    ],
+    "state": [
+      {
+        "key": "book.W.cash",
+        "value": "45.241"
+      },
+      {
+        "key": "book.W.hwm",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.last_withdraw_month",
+        "value": "\"2026-11\""
+      },
+      {
+        "key": "book.W.peak_total",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_equity",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_ts",
+        "value": "1795809600.0"
+      },
+      {
+        "key": "book.W.withdrawn",
+        "value": "0.0"
+      },
+      {
+        "key": "schema_version",
+        "value": "3"
+      }
+    ],
+    "trades": [
+      {
+        "best_ask": 0.95,
+        "best_bid": 0.93,
+        "book": "W",
+        "book_source": "rest",
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 5,
+        "cost": 4.75,
+        "entry_ts": 1795809600.0,
+        "equity_at_entry": 50.0,
+        "event_slug": "rain-daily-2026-11-27",
+        "fee": 0.009,
+        "fee_coef": 0.11,
+        "fee_gross": 0.03,
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 15.0, \"metar_n\": 3, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 75.0, \"in_day_precip_in\": 0.04, \"wet_today\": true, \"rule\": \"R1\", \"trigger_ob\": \"KNYC 0651Z -RA RMK AO2 SLP100 P0004\", \"trigger_ts\": 1795762260, \"trigger_total_in\": 0.04, \"trigger_tmpf\": 34.0, \"prior_cli\": {\"day\": \"2026-11-26\", \"precip\": 0.12, \"product\": \"CLI-PREV\"}, \"yes_ask\": 0.95, \"ev\": 0.04343250000000004}",
+        "id": 1,
+        "levels": "[[0.95, 5]]",
+        "mid": 0.94,
+        "model_note": "R1 KNYC in-day METAR precip 0.04 in (trigger Fri Nov 27 1:51 AM ET, 34F, RA/DZ), prior CLI 0.12 in, EV 4.34c",
+        "official_high": null,
+        "p_model": 0.005,
+        "payout": null,
+        "pnl": null,
+        "proceeds": null,
+        "provisional": null,
+        "question": "Where will it rain on 2026-11-27?",
+        "settle_ts": null,
+        "settlement": null,
+        "side": "up",
+        "side_label": "Yes",
+        "sleeve": "rain_nyc",
+        "slug": "raincli-rain-daily-2026-11-27-knyc",
+        "spread": 0.019999999999999907,
+        "stake": 5.0,
+        "status": "OPEN",
+        "title": "New York",
+        "vwap": 0.95,
+        "window_end": 1795842000.0
+      }
+    ],
+    "withdrawals": []
+  },
+  "logs": [
+    [
+      "paper.engine",
+      "INFO",
+      "initialised paper book W (SF/NYC highs + rain 10%/city) with $50.00"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      "signal book W rain_lax rain-daily-2026-11-27 - ask=- -> WAIT (wait_obs: no usable KLAX METAR yet for 2026-11-27 (LST))"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":large_green_circle: [Book W] PAPER BUY #1 NYC rain (KNYC) (rain-daily-2026-11-27): Yes (R1 Yes-lock) New York 5 @ 95.0¢ ($4.75 + $0.01 fee, θ 0.11); R1 KNYC in-day METAR precip 0.04 in (trigger Fri Nov 27 1:51 AM ET, 34F, RA/DZ), prior CLI 0.12 in, EV 4.34c, 540 min to close Sat Nov 28 12:00 AM ET"
+    ]
+  ],
+  "slack": [
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #1 NYC rain (KNYC) (rain-daily-2026-11-27): Yes (R1 Yes-lock) New York 5 @ 95.0¢ ($4.75 + $0.01 fee, θ 0.11); R1 KNYC in-day METAR precip 0.04 in (trigger Fri Nov 27 1:51 AM ET, 34F, RA/DZ), prior CLI 0.12 in, EV 4.34c, 540 min to close Sat Nov 28 12:00 AM ET"
+    }
+  ]
+}

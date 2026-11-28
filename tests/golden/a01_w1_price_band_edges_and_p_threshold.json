@@ -1,0 +1,758 @@
+{
+  "db": {
+    "equity_snapshots": [],
+    "halts": [],
+    "markets": [
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795725000.0,
+        "last_seen": 1795725000.0,
+        "market_id": "1000",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b0",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "47 or below",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795725000.0,
+        "last_seen": 1795725000.0,
+        "market_id": "1001",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b1",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "48 to 49",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795725000.0,
+        "last_seen": 1795725000.0,
+        "market_id": "1002",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b2",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "50 to 51",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795725000.0,
+        "last_seen": 1795725000.0,
+        "market_id": "1003",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b3",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "52 to 53",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795725000.0,
+        "last_seen": 1795725000.0,
+        "market_id": "1004",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b4",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "54 to 55",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795725000.0,
+        "last_seen": 1795725000.0,
+        "market_id": "1005",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b5",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "56 or above",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795725000.0,
+        "last_seen": 1795725000.0,
+        "market_id": "1006",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b6",
+        "status": "MARKET_STATUS_CLOSED",
+        "title": "58 or above",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      }
+    ],
+    "rain_gates": [],
+    "settlements": [],
+    "signals": [
+      {
+        "action": "ENTER",
+        "best_ask": 0.94,
+        "best_bid": 0.92,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 10,
+        "id": 1,
+        "reason": "taker",
+        "side": "down",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b4",
+        "ts": 1795725000.0,
+        "vwap": 0.9399999999999998
+      }
+    ],
+    "state": [
+      {
+        "key": "book.W.cash",
+        "value": "40.582"
+      },
+      {
+        "key": "book.W.hwm",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.last_withdraw_month",
+        "value": "\"2026-11\""
+      },
+      {
+        "key": "book.W.peak_total",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_equity",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_ts",
+        "value": "1795725000.0"
+      },
+      {
+        "key": "book.W.withdrawn",
+        "value": "0.0"
+      },
+      {
+        "key": "schema_version",
+        "value": "3"
+      }
+    ],
+    "trades": [
+      {
+        "best_ask": 0.94,
+        "best_bid": 0.92,
+        "book": "W",
+        "book_source": "rest",
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 10,
+        "cost": 9.4,
+        "entry_ts": 1795725000.0,
+        "equity_at_entry": 50.0,
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee": 0.018,
+        "fee_coef": 0.11,
+        "fee_gross": 0.06,
+        "gates": null,
+        "id": 1,
+        "levels": "[[0.94, 10]]",
+        "mid": 0.9299999999999999,
+        "model_note": "W1 KNYC running max 50F (last 48F, 4 obs, aviationweather.gov METAR), LST hr 15.50, p(Yes)=0.63%, EV 5.18c",
+        "official_high": null,
+        "p_model": 0.0063324538258575196,
+        "payout": null,
+        "pnl": null,
+        "proceeds": null,
+        "provisional": null,
+        "question": "Highest temperature in nyc",
+        "settle_ts": null,
+        "settlement": null,
+        "side": "down",
+        "side_label": "No",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b4",
+        "spread": 0.019999999999999907,
+        "stake": 10.0,
+        "status": "OPEN",
+        "title": "54 to 55",
+        "vwap": 0.9399999999999998,
+        "window_end": 1795755600.0
+      }
+    ],
+    "withdrawals": []
+  },
+  "edges": {
+    "above_0.9701": {
+      "detail": "M=50F T=48F hr=15.50: 4 bin(s) with p<=1%, none with a No ask in 90-97c and EV>0",
+      "event": "temp-nychigh-2026-11-26",
+      "info": null,
+      "options": [],
+      "rain": null,
+      "rows": [
+        {
+          "bin": "<=47F",
+          "down": 0.99,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.0005274261603375527,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b0",
+          "up": null
+        },
+        {
+          "bin": "48-49F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.01108179419525066,
+          "ruled_out": false,
+          "slug": "tc-temp-nychigh-2026-11-26-b1",
+          "up": null
+        },
+        {
+          "bin": "50-51F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.8395778364116095,
+          "ruled_out": false,
+          "slug": "tc-temp-nychigh-2026-11-26-b2",
+          "up": null
+        },
+        {
+          "bin": "52-53F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.13825857519788917,
+          "ruled_out": false,
+          "slug": "tc-temp-nychigh-2026-11-26-b3",
+          "up": null
+        },
+        {
+          "bin": "54-55F",
+          "down": 0.9701,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.0063324538258575196,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b4",
+          "up": null
+        },
+        {
+          "bin": ">=56F",
+          "down": 0.99,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.00474934036939314,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b5",
+          "up": null
+        },
+        {
+          "bin": ">=58F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": "market MARKET_STATUS_CLOSED",
+          "p": 0.004221635883905013,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b6",
+          "up": null
+        }
+      ],
+      "status": "no_price",
+      "w1": {
+        "M": 50,
+        "T": 48.0,
+        "hr": 15.5,
+        "last_ts": 1795723200,
+        "max_raw": 50,
+        "n": 4,
+        "source": "aviationweather.gov METAR"
+      }
+    },
+    "below_0.8999": {
+      "detail": "M=50F T=48F hr=15.50: 4 bin(s) with p<=1%, none with a No ask in 90-97c and EV>0",
+      "event": "temp-nychigh-2026-11-26",
+      "info": null,
+      "options": [],
+      "rain": null,
+      "rows": [
+        {
+          "bin": "<=47F",
+          "down": 0.99,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.0005274261603375527,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b0",
+          "up": null
+        },
+        {
+          "bin": "48-49F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.01108179419525066,
+          "ruled_out": false,
+          "slug": "tc-temp-nychigh-2026-11-26-b1",
+          "up": null
+        },
+        {
+          "bin": "50-51F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.8395778364116095,
+          "ruled_out": false,
+          "slug": "tc-temp-nychigh-2026-11-26-b2",
+          "up": null
+        },
+        {
+          "bin": "52-53F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.13825857519788917,
+          "ruled_out": false,
+          "slug": "tc-temp-nychigh-2026-11-26-b3",
+          "up": null
+        },
+        {
+          "bin": "54-55F",
+          "down": 0.8999,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.0063324538258575196,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b4",
+          "up": null
+        },
+        {
+          "bin": ">=56F",
+          "down": 0.99,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.00474934036939314,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b5",
+          "up": null
+        },
+        {
+          "bin": ">=58F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": "market MARKET_STATUS_CLOSED",
+          "p": 0.004221635883905013,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b6",
+          "up": null
+        }
+      ],
+      "status": "no_price",
+      "w1": {
+        "M": 50,
+        "T": 48.0,
+        "hr": 15.5,
+        "last_ts": 1795723200,
+        "max_raw": 50,
+        "n": 4,
+        "source": "aviationweather.gov METAR"
+      }
+    },
+    "edge_0.90": {
+      "detail": "",
+      "event": "temp-nychigh-2026-11-26",
+      "info": {
+        "note": "W1 KNYC running max 50F (last 48F, 4 obs, aviationweather.gov METAR), LST hr 15.50, p(Yes)=0.63%, EV 9.07c",
+        "p": 0.0063324538258575196
+      },
+      "options": [
+        {
+          "ask": 0.9,
+          "side": "down",
+          "slug": "tc-temp-nychigh-2026-11-26-b4",
+          "source": "rest"
+        }
+      ],
+      "rain": null,
+      "rows": [
+        {
+          "bin": "<=47F",
+          "down": 0.99,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.0005274261603375527,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b0",
+          "up": null
+        },
+        {
+          "bin": "48-49F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.01108179419525066,
+          "ruled_out": false,
+          "slug": "tc-temp-nychigh-2026-11-26-b1",
+          "up": null
+        },
+        {
+          "bin": "50-51F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.8395778364116095,
+          "ruled_out": false,
+          "slug": "tc-temp-nychigh-2026-11-26-b2",
+          "up": null
+        },
+        {
+          "bin": "52-53F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.13825857519788917,
+          "ruled_out": false,
+          "slug": "tc-temp-nychigh-2026-11-26-b3",
+          "up": null
+        },
+        {
+          "bin": "54-55F",
+          "down": 0.9,
+          "ev": 0.09069754617414241,
+          "n": 1895,
+          "note": null,
+          "p": 0.0063324538258575196,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b4",
+          "up": null
+        },
+        {
+          "bin": ">=56F",
+          "down": 0.99,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.00474934036939314,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b5",
+          "up": null
+        },
+        {
+          "bin": ">=58F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": "market MARKET_STATUS_CLOSED",
+          "p": 0.004221635883905013,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b6",
+          "up": null
+        }
+      ],
+      "status": "signal",
+      "w1": {
+        "M": 50,
+        "T": 48.0,
+        "hr": 15.5,
+        "last_ts": 1795723200,
+        "max_raw": 50,
+        "n": 4,
+        "source": "aviationweather.gov METAR"
+      }
+    },
+    "edge_0.97": {
+      "detail": "",
+      "event": "temp-nychigh-2026-11-26",
+      "info": {
+        "note": "W1 KNYC running max 50F (last 48F, 4 obs, aviationweather.gov METAR), LST hr 15.50, p(Yes)=0.63%, EV 2.27c",
+        "p": 0.0063324538258575196
+      },
+      "options": [
+        {
+          "ask": 0.97,
+          "side": "down",
+          "slug": "tc-temp-nychigh-2026-11-26-b4",
+          "source": "rest"
+        }
+      ],
+      "rain": null,
+      "rows": [
+        {
+          "bin": "<=47F",
+          "down": 0.99,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.0005274261603375527,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b0",
+          "up": null
+        },
+        {
+          "bin": "48-49F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.01108179419525066,
+          "ruled_out": false,
+          "slug": "tc-temp-nychigh-2026-11-26-b1",
+          "up": null
+        },
+        {
+          "bin": "50-51F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.8395778364116095,
+          "ruled_out": false,
+          "slug": "tc-temp-nychigh-2026-11-26-b2",
+          "up": null
+        },
+        {
+          "bin": "52-53F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.13825857519788917,
+          "ruled_out": false,
+          "slug": "tc-temp-nychigh-2026-11-26-b3",
+          "up": null
+        },
+        {
+          "bin": "54-55F",
+          "down": 0.97,
+          "ev": 0.02270724617414246,
+          "n": 1895,
+          "note": null,
+          "p": 0.0063324538258575196,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b4",
+          "up": null
+        },
+        {
+          "bin": ">=56F",
+          "down": 0.99,
+          "ev": null,
+          "n": 1895,
+          "note": null,
+          "p": 0.00474934036939314,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b5",
+          "up": null
+        },
+        {
+          "bin": ">=58F",
+          "down": null,
+          "ev": null,
+          "n": 1895,
+          "note": "market MARKET_STATUS_CLOSED",
+          "p": 0.004221635883905013,
+          "ruled_out": true,
+          "slug": "tc-temp-nychigh-2026-11-26-b6",
+          "up": null
+        }
+      ],
+      "status": "signal",
+      "w1": {
+        "M": 50,
+        "T": 48.0,
+        "hr": 15.5,
+        "last_ts": 1795723200,
+        "max_raw": 50,
+        "n": 4,
+        "source": "aviationweather.gov METAR"
+      }
+    }
+  },
+  "ev_choice": {
+    "detail": "",
+    "event": "temp-nychigh-2026-11-26",
+    "info": {
+      "note": "W1 KNYC running max 50F (last 48F, 4 obs, aviationweather.gov METAR), LST hr 15.50, p(Yes)=0.63%, EV 5.18c",
+      "p": 0.0063324538258575196
+    },
+    "options": [
+      {
+        "ask": 0.94,
+        "side": "down",
+        "slug": "tc-temp-nychigh-2026-11-26-b4",
+        "source": "rest"
+      },
+      {
+        "ask": 0.96,
+        "side": "down",
+        "slug": "tc-temp-nychigh-2026-11-26-b5",
+        "source": "rest"
+      }
+    ],
+    "rain": null,
+    "rows": [
+      {
+        "bin": "<=47F",
+        "down": 0.98,
+        "ev": null,
+        "n": 1895,
+        "note": null,
+        "p": 0.0005274261603375527,
+        "ruled_out": true,
+        "slug": "tc-temp-nychigh-2026-11-26-b0",
+        "up": null
+      },
+      {
+        "bin": "48-49F",
+        "down": null,
+        "ev": null,
+        "n": 1895,
+        "note": null,
+        "p": 0.01108179419525066,
+        "ruled_out": false,
+        "slug": "tc-temp-nychigh-2026-11-26-b1",
+        "up": null
+      },
+      {
+        "bin": "50-51F",
+        "down": null,
+        "ev": null,
+        "n": 1895,
+        "note": null,
+        "p": 0.8395778364116095,
+        "ruled_out": false,
+        "slug": "tc-temp-nychigh-2026-11-26-b2",
+        "up": null
+      },
+      {
+        "bin": "52-53F",
+        "down": null,
+        "ev": null,
+        "n": 1895,
+        "note": null,
+        "p": 0.13825857519788917,
+        "ruled_out": false,
+        "slug": "tc-temp-nychigh-2026-11-26-b3",
+        "up": null
+      },
+      {
+        "bin": "54-55F",
+        "down": 0.94,
+        "ev": 0.05180634617414249,
+        "n": 1895,
+        "note": null,
+        "p": 0.0063324538258575196,
+        "ruled_out": true,
+        "slug": "tc-temp-nychigh-2026-11-26-b4",
+        "up": null
+      },
+      {
+        "bin": ">=56F",
+        "down": 0.96,
+        "ev": 0.033983459630606914,
+        "n": 1895,
+        "note": null,
+        "p": 0.00474934036939314,
+        "ruled_out": true,
+        "slug": "tc-temp-nychigh-2026-11-26-b5",
+        "up": null
+      },
+      {
+        "bin": ">=58F",
+        "down": null,
+        "ev": null,
+        "n": 1895,
+        "note": "market MARKET_STATUS_CLOSED",
+        "p": 0.004221635883905013,
+        "ruled_out": true,
+        "slug": "tc-temp-nychigh-2026-11-26-b6",
+        "up": null
+      }
+    ],
+    "status": "signal",
+    "w1": {
+      "M": 50,
+      "T": 48.0,
+      "hr": 15.5,
+      "last_ts": 1795723200,
+      "max_raw": 50,
+      "n": 4,
+      "source": "aviationweather.gov METAR"
+    }
+  },
+  "logs": [
+    [
+      "paper.engine",
+      "INFO",
+      "initialised paper book W (SF/NYC highs + rain 10%/city) with $50.00"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":large_green_circle: [Book W] PAPER BUY #1 NYC daily high temp (temp-nychigh-2026-11-26): No on 54-55F 10 @ 94.0¢ ($9.40 + $0.02 fee, θ 0.11); W1 KNYC running max 50F (last 48F, 4 obs, aviationweather.gov METAR), LST hr 15.50, p(Yes)=0.63%, EV 5.18c, 510 min to close Fri Nov 27 12:00 AM ET"
+    ]
+  ],
+  "model_fallback": {
+    "n_fb": 9116,
+    "n_no_data": 0,
+    "p_fb": 0.08183413777972795,
+    "p_no_data": 1.0
+  },
+  "slack": [
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #1 NYC daily high temp (temp-nychigh-2026-11-26): No on 54-55F 10 @ 94.0¢ ($9.40 + $0.02 fee, θ 0.11); W1 KNYC running max 50F (last 48F, 4 obs, aviationweather.gov METAR), LST hr 15.50, p(Yes)=0.63%, EV 5.18c, 510 min to close Fri Nov 27 12:00 AM ET"
+    }
+  ]
+}

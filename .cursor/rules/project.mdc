@@ -1,0 +1,6 @@
+---
+description: Project instructions, safety rules, and test workflow for the Polymarket US paper weather trading bot
+alwaysApply: true
+---
+
+Read and follow `AGENTS.md` at the repository root before making any changes. It defines the project layout, setup and offline test commands, and hard safety rules (paper-only trading with no order/write endpoints, strict secret handling, no Slack posts or network calls in tests, preserving golden-master parity, and keeping market scope restricted to the configured weather allow-list).

@@ -1,0 +1,80 @@
+{
+  "allowed_checks": {
+    "bad_category": "category 'finance' not allowed for weather_high",
+    "bad_series": "series 901 not allowed",
+    "kw_fed": "banned keyword 'Fed'",
+    "kw_gold": "banned keyword 'Gold'",
+    "kw_wti": "banned keyword 'wti'",
+    "rain_legacy_rainc": "not a RAINCLI contract",
+    "rain_no_date": "no climate date in event slug",
+    "rain_ok": null,
+    "wx_bad_bin": "unparseable temperature bin 'not a bin'",
+    "wx_no_date": "no climate date in event slug",
+    "wx_ok": null
+  },
+  "config_negatives": {
+    "bad_rain_rule": "ValueError: sleeve rain_nyc: rain rules must be a subset of ['r1', 'r2']",
+    "banned_kind": "ValueError: sleeve sf_high: kind 'crypto' is not allowed (compliance allow-list)",
+    "banned_series_btc": "ValueError: sleeve nyc_high: series 999 is not on the compliance allow-list [35, 43, 582] for kind weather_high",
+    "banned_series_wti": "ValueError: sleeve sf_high: series 901 is not on the compliance allow-list [35, 43, 582] for kind weather_high",
+    "cash_buffer_low": "ValueError: book W: cash buffer must be at least 10%",
+    "core_plus_buf_gt_1": "ValueError: book W: allocations + cash buffer exceed 100%",
+    "live_trading_true": "ValueError: Only paper mode is supported (mode='paper', live_trading=false).",
+    "miami_station": "ValueError: sleeve rain_mdw: rain station 'KMIA' not allowed (allowed ['KLAX', 'KMDW', 'KNYC', 'KPHL', 'KSFO']; Miami is excluded)",
+    "mode_live": "ValueError: Only paper mode is supported (mode='paper', live_trading=false).",
+    "no_books": "ValueError: config needs at least one [[books]] entry",
+    "r2_p_model_gt_pmax": "ValueError: sleeve rain_lax: R2 needs a calibrated p(Yes) <= p_max",
+    "rain_alloc_gt_10": "ValueError: book W: rain sleeves are limited to 10% each",
+    "rain_without_cap": "ValueError: book W: rain sleeves need [strategy].open_risk_cap_pct",
+    "unknown_sleeve": "ValueError: book W: unknown sleeves {'bogus_sleeve'}",
+    "weather_bad_rule": "ValueError: sleeve sf_high: weather sleeves must use rule = 'w1' with a model_station",
+    "weather_no_station": "ValueError: sleeve sf_high: weather sleeve needs an NWS station",
+    "weather_yes_side": "ValueError: sleeve sf_high: weather sleeves are No-only"
+  },
+  "constants": {
+    "ALLOWED_KINDS": [
+      "rain",
+      "weather_high"
+    ],
+    "ALLOWED_SERIES": {
+      "35": "weather_high",
+      "43": "weather_high",
+      "582": "rain"
+    },
+    "RAIN_STATIONS": [
+      "KLAX",
+      "KMDW",
+      "KNYC",
+      "KPHL",
+      "KSFO"
+    ]
+  },
+  "rest_checks": {
+    "allowed_hosts": [
+      "gateway.polymarket.us"
+    ],
+    "bad_host": "ValueError: RestClient may only talk to the Polymarket US public gateway",
+    "forbidden_parts": [
+      "/orders",
+      "/order",
+      "/rfqs",
+      "/combos",
+      "/portfolio",
+      "/account"
+    ],
+    "has_write_methods": false,
+    "path_/account": "PermissionError: Paper bot refuses to call /v1/account/test",
+    "path_/combos": "PermissionError: Paper bot refuses to call /v1/combos/test",
+    "path_/order": "PermissionError: Paper bot refuses to call /v1/order/test",
+    "path_/orders": "PermissionError: Paper bot refuses to call /v1/orders/test",
+    "path_/portfolio": "PermissionError: Paper bot refuses to call /v1/portfolio/test",
+    "path_/rfqs": "PermissionError: Paper bot refuses to call /v1/rfqs/test"
+  },
+  "stub_checks": {
+    "both_true_buy": "NotImplementedError: Live order placement is not implemented (paper phase).",
+    "both_true_cancel": "NotImplementedError: Live order cancel is not implemented (paper phase).",
+    "both_true_modify": "NotImplementedError: Live order modify is not implemented (paper phase).",
+    "cfg_false": "LiveTradingDisabled: LIVE_TRADING is false: paper mode only. Refusing to touch any order endpoint.",
+    "env_false": "LiveTradingDisabled: LIVE_TRADING is false: paper mode only. Refusing to touch any order endpoint."
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "db": {
+    "equity_snapshots": [],
+    "halts": [],
+    "markets": [
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795723200.0,
+        "last_seen": 1795723200.0,
+        "market_id": "1000",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b0",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "47 or below",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795723200.0,
+        "last_seen": 1795723200.0,
+        "market_id": "1001",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b1",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "48 to 49",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795723200.0,
+        "last_seen": 1795723200.0,
+        "market_id": "1002",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b2",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "50 to 51",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795723200.0,
+        "last_seen": 1795723200.0,
+        "market_id": "1003",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b3",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "52 to 53",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795723200.0,
+        "last_seen": 1795723200.0,
+        "market_id": "1004",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b4",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "54 to 55",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795723200.0,
+        "last_seen": 1795723200.0,
+        "market_id": "1005",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b5",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "56 or above",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      }
+    ],
+    "rain_gates": [],
+    "settlements": [],
+    "signals": [
+      {
+        "action": "SKIP",
+        "best_ask": 0.94,
+        "best_bid": 0.92,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 0,
+        "id": 1,
+        "reason": "no executable depth within price limit",
+        "side": "down",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b4",
+        "ts": 1795723200.0,
+        "vwap": null
+      },
+      {
+        "action": "SKIP",
+        "best_ask": 0.94,
+        "best_bid": 0.92,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 0,
+        "id": 2,
+        "reason": "insufficient free cash: budget $0.80",
+        "side": "down",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b4",
+        "ts": 1795723210.0,
+        "vwap": null
+      },
+      {
+        "action": "ENTER",
+        "best_ask": 0.94,
+        "best_bid": 0.92,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 5,
+        "id": 3,
+        "reason": "taker (partial: wanted 10, got 5 <= 97c)",
+        "side": "down",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b4",
+        "ts": 1795723220.0,
+        "vwap": 0.9480000000000001
+      }
+    ],
+    "state": [
+      {
+        "key": "book.W.cash",
+        "value": "45.251"
+      },
+      {
+        "key": "book.W.hwm",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.last_withdraw_month",
+        "value": "\"2026-11\""
+      },
+      {
+        "key": "book.W.peak_total",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_equity",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_ts",
+        "value": "1795723200.0"
+      },
+      {
+        "key": "book.W.withdrawn",
+        "value": "0.0"
+      },
+      {
+        "key": "schema_version",
+        "value": "3"
+      }
+    ],
+    "trades": [
+      {
+        "best_ask": 0.94,
+        "best_bid": 0.92,
+        "book": "W",
+        "book_source": "rest",
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 5,
+        "cost": 4.74,
+        "entry_ts": 1795723220.0,
+        "equity_at_entry": 50.0,
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee": 0.009,
+        "fee_coef": 0.11,
+        "fee_gross": 0.03,
+        "gates": null,
+        "id": 1,
+        "levels": "[[0.94, 3.0], [0.96, 2.0]]",
+        "mid": 0.9299999999999999,
+        "model_note": "W1 KNYC running max 50F (last 48F, 2 obs, aviationweather.gov METAR), LST hr 15.01, p(Yes)=0.63%, EV 5.18c",
+        "official_high": null,
+        "p_model": 0.0063324538258575196,
+        "payout": null,
+        "pnl": null,
+        "proceeds": null,
+        "provisional": null,
+        "question": "Highest temperature in nyc",
+        "settle_ts": null,
+        "settlement": null,
+        "side": "down",
+        "side_label": "No",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b4",
+        "spread": 0.019999999999999907,
+        "stake": 10.0,
+        "status": "OPEN",
+        "title": "54 to 55",
+        "vwap": 0.9480000000000001,
+        "window_end": 1795755600.0
+      }
+    ],
+    "withdrawals": []
+  },
+  "logs": [
+    [
+      "paper.engine",
+      "INFO",
+      "initialised paper book W (SF/NYC highs + rain 10%/city) with $50.00"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      "signal book W nyc_high tc-temp-nychigh-2026-11-26-b4 down ask=0.940 -> SKIP (no executable depth within price limit)"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      "signal book W nyc_high tc-temp-nychigh-2026-11-26-b4 down ask=0.940 -> SKIP (insufficient free cash: budget $0.80)"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":large_green_circle: [Book W] PAPER BUY #1 NYC daily high temp (temp-nychigh-2026-11-26): No on 54-55F 5 @ 94.8¢ ($4.74 + $0.01 fee, θ 0.11); W1 KNYC running max 50F (last 48F, 2 obs, aviationweather.gov METAR), LST hr 15.01, p(Yes)=0.63%, EV 5.18c, 540 min to close Fri Nov 27 12:00 AM ET (partial: wanted 10, got 5 <= 97c)"
+    ]
+  ],
+  "slack": [
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #1 NYC daily high temp (temp-nychigh-2026-11-26): No on 54-55F 5 @ 94.8¢ ($4.74 + $0.01 fee, θ 0.11); W1 KNYC running max 50F (last 48F, 2 obs, aviationweather.gov METAR), LST hr 15.01, p(Yes)=0.63%, EV 5.18c, 540 min to close Fri Nov 27 12:00 AM ET (partial: wanted 10, got 5 <= 97c)"
+    }
+  ]
+}

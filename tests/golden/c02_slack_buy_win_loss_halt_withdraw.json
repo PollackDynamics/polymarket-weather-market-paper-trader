@@ -1,0 +1,599 @@
+{
+  "db": {
+    "equity_snapshots": [],
+    "halts": [
+      {
+        "book": "W",
+        "et_date": "2026-11-28",
+        "id": 1,
+        "reason": "official settlement",
+        "trade_id": 2,
+        "ts": 1795842030.0
+      }
+    ],
+    "markets": [
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "2000",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_lax",
+        "slug": "raincli-rain-daily-2026-11-27-klax",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "Los Angeles",
+        "window_end": 1795852800.0,
+        "window_start": 1795766400.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "2004",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_mdw",
+        "slug": "raincli-rain-daily-2026-11-27-kmdw",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "Chicago",
+        "window_end": 1795845600.0,
+        "window_start": 1795759200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "2003",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_nyc",
+        "slug": "raincli-rain-daily-2026-11-27-knyc",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "New York",
+        "window_end": 1795842000.0,
+        "window_start": 1795755600.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "2002",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_phl",
+        "slug": "raincli-rain-daily-2026-11-27-kphl",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "Philadelphia",
+        "window_end": 1795842000.0,
+        "window_start": 1795755600.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "2001",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_sfo",
+        "slug": "raincli-rain-daily-2026-11-27-ksfo",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "San Francisco",
+        "window_end": 1795852800.0,
+        "window_start": 1795766400.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "1000",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-27-b0",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "53 to 54",
+        "window_end": 1795842000.0,
+        "window_start": 1795791600.0
+      }
+    ],
+    "rain_gates": [],
+    "settlements": [
+      {
+        "book": "W",
+        "id": 1,
+        "payout_per_contract": 1.0,
+        "pnl": 0.194,
+        "proceeds": 4.0,
+        "settlement_long": 0.0,
+        "slug": "tc-temp-nychigh-2026-11-27-b0",
+        "trade_id": 1,
+        "ts": 1795842030.0,
+        "won": 1
+      },
+      {
+        "book": "W",
+        "id": 2,
+        "payout_per_contract": 0.0,
+        "pnl": -4.759,
+        "proceeds": 0.0,
+        "settlement_long": 0.0,
+        "slug": "raincli-rain-daily-2026-11-27-knyc",
+        "trade_id": 2,
+        "ts": 1795842030.0,
+        "won": 0
+      },
+      {
+        "book": "W",
+        "id": 3,
+        "payout_per_contract": 1.0,
+        "pnl": 0.873,
+        "proceeds": 18.0,
+        "settlement_long": 0.0,
+        "slug": "raincli-rain-daily-2026-11-27-kphl",
+        "trade_id": 3,
+        "ts": 1795842030.0,
+        "won": 1
+      }
+    ],
+    "signals": [
+      {
+        "action": "ENTER",
+        "best_ask": 0.95,
+        "best_bid": 0.93,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 4,
+        "id": 1,
+        "reason": "taker (partial: wanted 10, got 4 <= 97c)",
+        "side": "down",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-27-b0",
+        "ts": 1795809600.0,
+        "vwap": 0.95
+      },
+      {
+        "action": "ENTER",
+        "best_ask": 0.95,
+        "best_bid": 0.93,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 5,
+        "id": 2,
+        "reason": "taker",
+        "side": "up",
+        "sleeve": "rain_nyc",
+        "slug": "raincli-rain-daily-2026-11-27-knyc",
+        "ts": 1795809600.0,
+        "vwap": 0.95
+      },
+      {
+        "action": "ENTER",
+        "best_ask": 0.95,
+        "best_bid": 0.93,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 18,
+        "id": 3,
+        "reason": "taker",
+        "side": "down",
+        "sleeve": "rain_phl",
+        "slug": "raincli-rain-daily-2026-11-27-kphl",
+        "ts": 1795809600.0,
+        "vwap": 0.9499999999999998
+      },
+      {
+        "action": "ENTER",
+        "best_ask": 0.95,
+        "best_bid": 0.93,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 1,
+        "id": 4,
+        "reason": "taker (open-risk cap 55%)",
+        "side": "down",
+        "sleeve": "rain_lax",
+        "slug": "raincli-rain-daily-2026-11-27-klax",
+        "ts": 1795809600.0,
+        "vwap": 0.95
+      }
+    ],
+    "state": [
+      {
+        "key": "book.W.cash",
+        "value": "6.77"
+      },
+      {
+        "key": "book.W.hwm",
+        "value": "74.1"
+      },
+      {
+        "key": "book.W.last_withdraw_month",
+        "value": "\"2026-11\""
+      },
+      {
+        "key": "book.W.peak_total",
+        "value": "50.155"
+      },
+      {
+        "key": "book.W.start_equity",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_ts",
+        "value": "1795809600.0"
+      },
+      {
+        "key": "book.W.withdrawn",
+        "value": "6.38"
+      },
+      {
+        "key": "schema_version",
+        "value": "3"
+      }
+    ],
+    "trades": [
+      {
+        "best_ask": 0.95,
+        "best_bid": 0.93,
+        "book": "W",
+        "book_source": "rest",
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 4,
+        "cost": 3.8,
+        "entry_ts": 1795809600.0,
+        "equity_at_entry": 50.0,
+        "event_slug": "temp-nychigh-2026-11-27",
+        "fee": 0.006,
+        "fee_coef": 0.11,
+        "fee_gross": 0.02,
+        "gates": null,
+        "id": 1,
+        "levels": "[[0.95, 4.0]]",
+        "mid": 0.94,
+        "model_note": "W1 KNYC running max 44F",
+        "official_high": null,
+        "p_model": 0.004,
+        "payout": 1.0,
+        "pnl": 0.194,
+        "proceeds": 4.0,
+        "provisional": null,
+        "question": "Highest temperature in nyc",
+        "settle_ts": 1795842030.0,
+        "settlement": 0.0,
+        "side": "down",
+        "side_label": "No",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-27-b0",
+        "spread": 0.019999999999999907,
+        "stake": 10.0,
+        "status": "SETTLED",
+        "title": "53 to 54",
+        "vwap": 0.95,
+        "window_end": 1795842000.0
+      },
+      {
+        "best_ask": 0.95,
+        "best_bid": 0.93,
+        "book": "W",
+        "book_source": "rest",
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 5,
+        "cost": 4.75,
+        "entry_ts": 1795809600.0,
+        "equity_at_entry": 49.994,
+        "event_slug": "rain-daily-2026-11-27",
+        "fee": 0.009,
+        "fee_coef": 0.11,
+        "fee_gross": 0.03,
+        "gates": null,
+        "id": 2,
+        "levels": "[[0.95, 5]]",
+        "mid": 0.94,
+        "model_note": "R1 KNYC in-day 0.03 in",
+        "official_high": null,
+        "p_model": 0.005,
+        "payout": 0.0,
+        "pnl": -4.759,
+        "proceeds": 0.0,
+        "provisional": null,
+        "question": "Where will it rain on 2026-11-27?",
+        "settle_ts": 1795842030.0,
+        "settlement": 0.0,
+        "side": "up",
+        "side_label": "Yes",
+        "sleeve": "rain_nyc",
+        "slug": "raincli-rain-daily-2026-11-27-knyc",
+        "spread": 0.019999999999999907,
+        "stake": 4.9994000000000005,
+        "status": "SETTLED",
+        "title": "New York",
+        "vwap": 0.95,
+        "window_end": 1795842000.0
+      },
+      {
+        "best_ask": 0.95,
+        "best_bid": 0.93,
+        "book": "W",
+        "book_source": "rest",
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 18,
+        "cost": 17.1,
+        "entry_ts": 1795809600.0,
+        "equity_at_entry": 49.985,
+        "event_slug": "rain-daily-2026-11-27",
+        "fee": 0.027,
+        "fee_coef": 0.11,
+        "fee_gross": 0.09,
+        "gates": null,
+        "id": 3,
+        "levels": "[[0.95, 18]]",
+        "mid": 0.94,
+        "model_note": "R2 KPHL",
+        "official_high": null,
+        "p_model": 0.005,
+        "payout": 1.0,
+        "pnl": 0.873,
+        "proceeds": 18.0,
+        "provisional": null,
+        "question": "Where will it rain on 2026-11-27?",
+        "settle_ts": 1795842030.0,
+        "settlement": 0.0,
+        "side": "down",
+        "side_label": "No",
+        "sleeve": "rain_phl",
+        "slug": "raincli-rain-daily-2026-11-27-kphl",
+        "spread": 0.019999999999999907,
+        "stake": 17.49475,
+        "status": "SETTLED",
+        "title": "Philadelphia",
+        "vwap": 0.9499999999999998,
+        "window_end": 1795842000.0
+      },
+      {
+        "best_ask": 0.95,
+        "best_bid": 0.93,
+        "book": "W",
+        "book_source": "rest",
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 1,
+        "cost": 0.95,
+        "entry_ts": 1795809600.0,
+        "equity_at_entry": 49.958,
+        "event_slug": "rain-daily-2026-11-27",
+        "fee": 0.003,
+        "fee_coef": 0.11,
+        "fee_gross": 0.01,
+        "gates": null,
+        "id": 4,
+        "levels": "[[0.95, 1]]",
+        "mid": 0.94,
+        "model_note": "R2 KLAX",
+        "official_high": null,
+        "p_model": 0.00097,
+        "payout": null,
+        "pnl": null,
+        "proceeds": null,
+        "provisional": null,
+        "question": "Where will it rain on 2026-11-27?",
+        "settle_ts": null,
+        "settlement": null,
+        "side": "down",
+        "side_label": "No",
+        "sleeve": "rain_lax",
+        "slug": "raincli-rain-daily-2026-11-27-klax",
+        "spread": 0.019999999999999907,
+        "stake": 1.8268999999999984,
+        "status": "OPEN",
+        "title": "Los Angeles",
+        "vwap": 0.95,
+        "window_end": 1795852800.0
+      },
+      {
+        "best_ask": null,
+        "best_bid": null,
+        "book": "W",
+        "book_source": null,
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 50,
+        "cost": 60.0,
+        "entry_ts": 1795842030.0,
+        "equity_at_entry": null,
+        "event_slug": "e-cap",
+        "fee": 0.01,
+        "fee_coef": null,
+        "fee_gross": 0.03,
+        "gates": null,
+        "id": 5,
+        "levels": null,
+        "mid": null,
+        "model_note": null,
+        "official_high": null,
+        "p_model": null,
+        "payout": null,
+        "pnl": null,
+        "proceeds": null,
+        "provisional": null,
+        "question": null,
+        "settle_ts": null,
+        "settlement": null,
+        "side": "down",
+        "side_label": "No",
+        "sleeve": "rain_sfo",
+        "slug": "s-cap",
+        "spread": null,
+        "stake": null,
+        "status": "OPEN",
+        "title": "SF",
+        "vwap": 0.95,
+        "window_end": 1795928430.0
+      }
+    ],
+    "withdrawals": [
+      {
+        "amount": 0.0,
+        "book": "W",
+        "capped": 0,
+        "cash_after": 45.355,
+        "hwm_before": 50.0,
+        "id": 1,
+        "month": "2026-11",
+        "new_profit": 0.0,
+        "note": "no new profit above high-water mark",
+        "total_value": 46.3,
+        "ts": 1795842030.0
+      },
+      {
+        "amount": 3.15,
+        "book": "W",
+        "capped": 0,
+        "cash_after": 52.205,
+        "hwm_before": 50.0,
+        "id": 2,
+        "month": "2026-12",
+        "new_profit": 6.3,
+        "note": "50% of new profit above HWM",
+        "total_value": 56.3,
+        "ts": 1795842090.0
+      },
+      {
+        "amount": 3.23,
+        "book": "W",
+        "capped": 1,
+        "cash_after": 6.77,
+        "hwm_before": 56.3,
+        "id": 3,
+        "month": "2027-01",
+        "new_profit": 17.8,
+        "note": "capped by free cash above the 10% buffer (positions not closed)",
+        "total_value": 74.1,
+        "ts": 1795842150.0
+      }
+    ]
+  },
+  "logs": [
+    [
+      "paper.engine",
+      "INFO",
+      "initialised paper book W (SF/NYC highs + rain 10%/city) with $50.00"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":large_green_circle: [Book W] PAPER BUY #1 NYC daily high temp (temp-nychigh-2026-11-27): No on 53-54F 4 @ 95.0¢ ($3.80 + $0.01 fee, θ 0.11); W1 KNYC running max 44F, 540 min to close Sat Nov 28 12:00 AM ET (partial: wanted 10, got 4 <= 97c)"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":large_green_circle: [Book W] PAPER BUY #2 NYC rain (KNYC) (rain-daily-2026-11-27): Yes (R1 Yes-lock) New York 5 @ 95.0¢ ($4.75 + $0.01 fee, θ 0.11); R1 KNYC in-day 0.03 in, 540 min to close Sat Nov 28 12:00 AM ET"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":large_green_circle: [Book W] PAPER BUY #3 Philadelphia rain (KPHL) (rain-daily-2026-11-27): No (R2 dry-day No) Philadelphia 18 @ 95.0¢ ($17.10 + $0.03 fee, θ 0.11); R2 KPHL, 540 min to close Sat Nov 28 12:00 AM ET"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":large_green_circle: [Book W] PAPER BUY #4 LA rain (KLAX) (rain-daily-2026-11-27): No (R2 dry-day No) Los Angeles 1 @ 95.0¢ ($0.95 + $0.00 fee, θ 0.11); R2 KLAX, 720 min to close Sat Nov 28 3:00 AM ET (open-risk cap 55%)"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":white_check_mark: [Book W] PAPER WIN #1 NYC daily high temp: No on 53-54F 4 @ 95.0¢ -> paid $1.00/contract, P&L $+0.19. Book equity $50.16, total $50.16"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":x: [Book W] PAPER LOSS #2 NYC rain (KNYC): Yes 5 @ 95.0¢ -> paid $0.00/contract, P&L $-4.76. Book equity $45.41, total $45.41"
+    ],
+    [
+      "paper.engine",
+      "WARNING",
+      ":octagonal_sign: [Book W] PAPER loss on trade #2 (official settlement). No new entries for the rest of Sat Nov 28 ET; normal size resumes tomorrow."
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":white_check_mark: [Book W] PAPER WIN #3 Philadelphia rain (KPHL): No 18 @ 95.0¢ -> paid $1.00/contract, P&L $+0.87. Book equity $46.30, total $46.30"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":moneybag: [Book W] PAPER month-end withdrawal for 2026-11: $0.00 (new profit above HWM $0.00; no new profit above high-water mark). Withdrawn to date $0.00, equity $46.30"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":moneybag: [Book W] PAPER month-end withdrawal for 2026-12: $3.15 (new profit above HWM $6.30; 50% of new profit above HWM). Withdrawn to date $3.15, equity $53.16"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":moneybag: [Book W] PAPER month-end withdrawal for 2027-01: $3.23 (new profit above HWM $17.80; capped by free cash above the 10% buffer (positions not closed)). Withdrawn to date $6.38, equity $67.72"
+    ]
+  ],
+  "slack": [
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #1 NYC daily high temp (temp-nychigh-2026-11-27): No on 53-54F 4 @ 95.0¢ ($3.80 + $0.01 fee, θ 0.11); W1 KNYC running max 44F, 540 min to close Sat Nov 28 12:00 AM ET (partial: wanted 10, got 4 <= 97c)"
+    },
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #2 NYC rain (KNYC) (rain-daily-2026-11-27): Yes (R1 Yes-lock) New York 5 @ 95.0¢ ($4.75 + $0.01 fee, θ 0.11); R1 KNYC in-day 0.03 in, 540 min to close Sat Nov 28 12:00 AM ET"
+    },
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #3 Philadelphia rain (KPHL) (rain-daily-2026-11-27): No (R2 dry-day No) Philadelphia 18 @ 95.0¢ ($17.10 + $0.03 fee, θ 0.11); R2 KPHL, 540 min to close Sat Nov 28 12:00 AM ET"
+    },
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #4 LA rain (KLAX) (rain-daily-2026-11-27): No (R2 dry-day No) Los Angeles 1 @ 95.0¢ ($0.95 + $0.00 fee, θ 0.11); R2 KLAX, 720 min to close Sat Nov 28 3:00 AM ET (open-risk cap 55%)"
+    },
+    {
+      "dry_run": true,
+      "text": ":white_check_mark: [Book W] PAPER WIN #1 NYC daily high temp: No on 53-54F 4 @ 95.0¢ -> paid $1.00/contract, P&L $+0.19. Book equity $50.16, total $50.16"
+    },
+    {
+      "dry_run": true,
+      "text": ":x: [Book W] PAPER LOSS #2 NYC rain (KNYC): Yes 5 @ 95.0¢ -> paid $0.00/contract, P&L $-4.76. Book equity $45.41, total $45.41"
+    },
+    {
+      "dry_run": true,
+      "text": ":octagonal_sign: [Book W] PAPER loss on trade #2 (official settlement). No new entries for the rest of Sat Nov 28 ET; normal size resumes tomorrow."
+    },
+    {
+      "dry_run": true,
+      "text": ":white_check_mark: [Book W] PAPER WIN #3 Philadelphia rain (KPHL): No 18 @ 95.0¢ -> paid $1.00/contract, P&L $+0.87. Book equity $46.30, total $46.30"
+    },
+    {
+      "dry_run": true,
+      "text": ":moneybag: [Book W] PAPER month-end withdrawal for 2026-11: $0.00 (new profit above HWM $0.00; no new profit above high-water mark). Withdrawn to date $0.00, equity $46.30"
+    },
+    {
+      "dry_run": true,
+      "text": ":moneybag: [Book W] PAPER month-end withdrawal for 2026-12: $3.15 (new profit above HWM $6.30; 50% of new profit above HWM). Withdrawn to date $3.15, equity $53.16"
+    },
+    {
+      "dry_run": true,
+      "text": ":moneybag: [Book W] PAPER month-end withdrawal for 2027-01: $3.23 (new profit above HWM $17.80; capped by free cash above the 10% buffer (positions not closed)). Withdrawn to date $6.38, equity $67.72"
+    }
+  ]
+}

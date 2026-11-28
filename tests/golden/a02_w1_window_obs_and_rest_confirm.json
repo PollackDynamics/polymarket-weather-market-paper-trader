@@ -1,0 +1,381 @@
+{
+  "db": {
+    "equity_snapshots": [],
+    "halts": [],
+    "markets": [
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795723200.0,
+        "last_seen": 1795734000.0,
+        "market_id": "1000",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b0",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "47 or below",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795723200.0,
+        "last_seen": 1795734000.0,
+        "market_id": "1001",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b1",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "48 to 49",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795723200.0,
+        "last_seen": 1795734000.0,
+        "market_id": "1002",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b2",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "50 to 51",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795723200.0,
+        "last_seen": 1795734000.0,
+        "market_id": "1003",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b3",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "52 to 53",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795723200.0,
+        "last_seen": 1795734000.0,
+        "market_id": "1004",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b4",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "54 to 55",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795723200.0,
+        "last_seen": 1795734000.0,
+        "market_id": "1005",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b5",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "56 or above",
+        "window_end": 1795755600.0,
+        "window_start": 1795705200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-sfohigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795734000.0,
+        "last_seen": 1795734000.0,
+        "market_id": "1000",
+        "question": "Highest temperature in sfo",
+        "series_id": 43,
+        "sleeve": "sf_high",
+        "slug": "tc-temp-sfohigh-2026-11-26-b0",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "47 or below",
+        "window_end": 1795766400.0,
+        "window_start": 1795716000.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-sfohigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795734000.0,
+        "last_seen": 1795734000.0,
+        "market_id": "1001",
+        "question": "Highest temperature in sfo",
+        "series_id": 43,
+        "sleeve": "sf_high",
+        "slug": "tc-temp-sfohigh-2026-11-26-b1",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "48 to 49",
+        "window_end": 1795766400.0,
+        "window_start": 1795716000.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-sfohigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795734000.0,
+        "last_seen": 1795734000.0,
+        "market_id": "1002",
+        "question": "Highest temperature in sfo",
+        "series_id": 43,
+        "sleeve": "sf_high",
+        "slug": "tc-temp-sfohigh-2026-11-26-b2",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "50 to 51",
+        "window_end": 1795766400.0,
+        "window_start": 1795716000.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-sfohigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795734000.0,
+        "last_seen": 1795734000.0,
+        "market_id": "1003",
+        "question": "Highest temperature in sfo",
+        "series_id": 43,
+        "sleeve": "sf_high",
+        "slug": "tc-temp-sfohigh-2026-11-26-b3",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "52 to 53",
+        "window_end": 1795766400.0,
+        "window_start": 1795716000.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-sfohigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795734000.0,
+        "last_seen": 1795734000.0,
+        "market_id": "1004",
+        "question": "Highest temperature in sfo",
+        "series_id": 43,
+        "sleeve": "sf_high",
+        "slug": "tc-temp-sfohigh-2026-11-26-b4",
+        "status": "MARKET_STATUS_CLOSED",
+        "title": "64 to 65",
+        "window_end": 1795766400.0,
+        "window_start": 1795716000.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-sfohigh-2026-11-26",
+        "fee_coef": 0.11,
+        "first_seen": 1795734000.0,
+        "last_seen": 1795734000.0,
+        "market_id": "1005",
+        "question": "Highest temperature in sfo",
+        "series_id": 43,
+        "sleeve": "sf_high",
+        "slug": "tc-temp-sfohigh-2026-11-26-b5",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "66 or above",
+        "window_end": 1795766400.0,
+        "window_start": 1795716000.0
+      }
+    ],
+    "rain_gates": [],
+    "settlements": [],
+    "signals": [
+      {
+        "action": "ENTER",
+        "best_ask": 0.96,
+        "best_bid": 0.94,
+        "book": "W",
+        "book_source": "rest-confirm",
+        "contracts": 10,
+        "id": 1,
+        "reason": "taker",
+        "side": "down",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b4",
+        "ts": 1795723210.0,
+        "vwap": 0.96
+      }
+    ],
+    "state": [
+      {
+        "key": "book.W.cash",
+        "value": "40.388"
+      },
+      {
+        "key": "book.W.hwm",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.last_withdraw_month",
+        "value": "\"2026-11\""
+      },
+      {
+        "key": "book.W.peak_total",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_equity",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_ts",
+        "value": "1795723200.0"
+      },
+      {
+        "key": "book.W.withdrawn",
+        "value": "0.0"
+      },
+      {
+        "key": "schema_version",
+        "value": "3"
+      }
+    ],
+    "trades": [
+      {
+        "best_ask": 0.96,
+        "best_bid": 0.94,
+        "book": "W",
+        "book_source": "rest-confirm",
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 10,
+        "cost": 9.6,
+        "entry_ts": 1795723210.0,
+        "equity_at_entry": 50.0,
+        "event_slug": "temp-nychigh-2026-11-26",
+        "fee": 0.012,
+        "fee_coef": 0.11,
+        "fee_gross": 0.04,
+        "gates": null,
+        "id": 1,
+        "levels": "[[0.96, 10]]",
+        "mid": 0.95,
+        "model_note": "W1 KNYC running max 50F (last 48F, 2 obs, aviationweather.gov METAR), LST hr 15.00, p(Yes)=0.63%, EV 5.18c",
+        "official_high": null,
+        "p_model": 0.0063324538258575196,
+        "payout": null,
+        "pnl": null,
+        "proceeds": null,
+        "provisional": null,
+        "question": "Highest temperature in nyc",
+        "settle_ts": null,
+        "settlement": null,
+        "side": "down",
+        "side_label": "No",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-26-b4",
+        "spread": 0.020000000000000018,
+        "stake": 10.0,
+        "status": "OPEN",
+        "title": "54 to 55",
+        "vwap": 0.96,
+        "window_end": 1795755600.0
+      }
+    ],
+    "withdrawals": []
+  },
+  "eval_age_90_ok_status": "signal",
+  "eval_age_90_stale": {
+    "detail": "KNYC newest usable METAR is 90 min old",
+    "event": "temp-nychigh-2026-11-26",
+    "info": null,
+    "options": [],
+    "rain": null,
+    "rows": [],
+    "status": "wait_obs",
+    "w1": {
+      "M": 48,
+      "T": 48.0,
+      "hr": 15.000277777777777,
+      "last_ts": 1795717800,
+      "max_raw": 48,
+      "n": 1,
+      "source": "aviationweather.gov METAR"
+    }
+  },
+  "eval_no_obs": {
+    "detail": "no usable KNYC METAR yet for 2026-11-26 (LST)",
+    "event": "temp-nychigh-2026-11-26",
+    "info": null,
+    "options": [],
+    "rain": null,
+    "rows": [],
+    "status": "wait_obs",
+    "w1": null
+  },
+  "eval_outside": {
+    "detail": "LST hour 9.50 outside 10-24",
+    "event": "temp-nychigh-2026-11-26",
+    "info": null,
+    "options": [],
+    "rain": null,
+    "rows": [],
+    "status": "outside_window",
+    "w1": {
+      "M": 45,
+      "T": 45.0,
+      "hr": 9.5,
+      "last_ts": 1795701600,
+      "max_raw": 45,
+      "n": 1,
+      "source": "aviationweather.gov METAR"
+    }
+  },
+  "logs": [
+    [
+      "paper.engine",
+      "INFO",
+      "initialised paper book W (SF/NYC highs + rain 10%/city) with $50.00"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":large_green_circle: [Book W] PAPER BUY #1 NYC daily high temp (temp-nychigh-2026-11-26): No on 54-55F 10 @ 96.0¢ ($9.60 + $0.01 fee, θ 0.11); W1 KNYC running max 50F (last 48F, 2 obs, aviationweather.gov METAR), LST hr 15.00, p(Yes)=0.63%, EV 5.18c, 540 min to close Fri Nov 27 12:00 AM ET"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      "market tc-temp-sfohigh-2026-11-26-b4 marked MARKET_STATUS_CLOSED (book state MARKET_STATE_CLOSED)"
+    ]
+  ],
+  "running_check": {
+    "M": 50,
+    "T": 48.0,
+    "last_ts": 1795722600,
+    "max_raw": 50,
+    "n": 2
+  },
+  "sf_b4_status": "MARKET_STATUS_CLOSED",
+  "slack": [
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #1 NYC daily high temp (temp-nychigh-2026-11-26): No on 54-55F 10 @ 96.0¢ ($9.60 + $0.01 fee, θ 0.11); W1 KNYC running max 50F (last 48F, 2 obs, aviationweather.gov METAR), LST hr 15.00, p(Yes)=0.63%, EV 5.18c, 540 min to close Fri Nov 27 12:00 AM ET"
+    }
+  ],
+  "trades_after_oob": 0,
+  "window_checks": {
+    "at_10": true,
+    "before_10": false,
+    "close_minus_60": false,
+    "close_minus_61": true
+  }
+}

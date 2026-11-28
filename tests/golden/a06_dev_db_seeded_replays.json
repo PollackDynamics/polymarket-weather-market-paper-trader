@@ -1,0 +1,279 @@
+{
+  "dev_state_keys": {
+    "book.W.cash": 50.271,
+    "book.W.hwm": 50.0,
+    "book.W.last_withdraw_month": "2026-11",
+    "book.W.peak_total": 50.271,
+    "book.W.start_equity": 50.0,
+    "book.W.start_ts": 1795633367.6574144,
+    "book.W.withdrawn": 0.0,
+    "last_daily": "2026-11-27",
+    "last_weekly": "2026-11-26",
+    "schema_version": 3
+  },
+  "eval_trade2": {
+    "detail": "",
+    "event": "temp-nychigh-2026-11-26",
+    "info": {
+      "note": "W1 KNYC running max 44F (last 42F, 20 obs, aviationweather.gov METAR), LST hr 14.08, p(Yes)=0.39%, EV 3.48c",
+      "p": 0.003915426781519186
+    },
+    "options": [
+      {
+        "ask": 0.96,
+        "side": "down",
+        "slug": "tc-temp-nychigh-2026-11-26-gte53lt54f",
+        "source": "rest"
+      }
+    ],
+    "rain": null,
+    "rows": [
+      {
+        "bin": "53-54F",
+        "down": 0.96,
+        "ev": 0.034817373218480795,
+        "n": 1277,
+        "note": null,
+        "p": 0.003915426781519186,
+        "ruled_out": true,
+        "slug": "tc-temp-nychigh-2026-11-26-gte53lt54f",
+        "up": null
+      },
+      {
+        "bin": "55-56F",
+        "down": 0.99,
+        "ev": null,
+        "n": 1277,
+        "note": null,
+        "p": 0.0007830853563038371,
+        "ruled_out": true,
+        "slug": "tc-temp-nychigh-2026-11-26-gte55lt56f",
+        "up": null
+      },
+      {
+        "bin": "57-58F",
+        "down": 0.99,
+        "ev": null,
+        "n": 1277,
+        "note": null,
+        "p": 0.0007830853563038371,
+        "ruled_out": true,
+        "slug": "tc-temp-nychigh-2026-11-26-gte57lt58f",
+        "up": null
+      },
+      {
+        "bin": "59-60F",
+        "down": 0.99,
+        "ev": null,
+        "n": 1277,
+        "note": null,
+        "p": 0.0007830853563038371,
+        "ruled_out": true,
+        "slug": "tc-temp-nychigh-2026-11-26-gte59lt60f",
+        "up": null
+      },
+      {
+        "bin": ">=61F",
+        "down": 0.99,
+        "ev": null,
+        "n": 1277,
+        "note": null,
+        "p": 0.0007830853563038371,
+        "ruled_out": true,
+        "slug": "tc-temp-nychigh-2026-11-26-gte61f",
+        "up": null
+      },
+      {
+        "bin": "<=52F",
+        "down": null,
+        "ev": null,
+        "n": 1277,
+        "note": null,
+        "p": 0.9953014878621771,
+        "ruled_out": false,
+        "slug": "tc-temp-nychigh-2026-11-26-lt53f",
+        "up": null
+      }
+    ],
+    "status": "signal",
+    "w1": {
+      "M": 44,
+      "T": 42.0,
+      "hr": 14.08,
+      "last_ts": 1795718988,
+      "max_raw": 44,
+      "n": 20,
+      "source": "aviationweather.gov METAR"
+    }
+  },
+  "fee_check": [
+    0.03,
+    0.009
+  ],
+  "next_trade_id_on_dev_copy": 4,
+  "rain27_evals": {
+    "rain_mdw": {
+      "detail": "R1 armed (0.04 in): Yes ask None not in 90-97c",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.04,
+        "lst_hr": 21.94,
+        "metar_age_min": 63.1,
+        "metar_n": 3,
+        "metar_source": "aviationweather.gov METAR",
+        "prior_cli": {
+          "day": "2026-11-26",
+          "precip": 0.49,
+          "product": "202611270633-KLOT-CDUS43-CLIMDW"
+        },
+        "rule": "R1",
+        "trigger_ob": "METAR KMDW 270753Z 02015G24KT 5SM -RA BR SCT018 OVC029 06/03 A2962 RMK AO2 PK WND 02033/0659 SLP037 P0004 T00560033",
+        "trigger_tmpf": 42.1,
+        "trigger_total_in": 0.04,
+        "trigger_ts": 1795765980,
+        "wet_today": true,
+        "yes_ask": null
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-kmdw",
+          "up": null
+        }
+      ],
+      "status": "no_price",
+      "w1": null
+    },
+    "rain_nyc": {
+      "detail": "R1 armed (0.03 in): Yes ask None not in 90-97c",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.01,
+        "lst_hr": 22.94,
+        "metar_age_min": 65.1,
+        "metar_n": 4,
+        "metar_source": "aviationweather.gov METAR",
+        "prior_cli": {
+          "day": "2026-11-26",
+          "precip": 2.18,
+          "product": "202611270630-KOKX-CDUS41-CLINYC"
+        },
+        "rule": "R1",
+        "trigger_ob": "SPECI KNYC 271104Z AUTO 2SM RA BR BKN012 OVC020 13/12 A2953 RMK AO2 RAB1052 P0002 T01330122 $ ",
+        "trigger_tmpf": 55.9,
+        "trigger_total_in": 0.03,
+        "trigger_ts": 1795777440,
+        "wet_today": true,
+        "yes_ask": null
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-knyc",
+          "up": null
+        }
+      ],
+      "status": "no_price",
+      "w1": null
+    },
+    "rain_phl": {
+      "detail": "R1 armed (0.01 in): Yes ask None not in 90-97c",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.01,
+        "lst_hr": 22.94,
+        "metar_age_min": 62.1,
+        "metar_n": 3,
+        "metar_source": "aviationweather.gov METAR",
+        "prior_cli": {
+          "day": "2026-11-26",
+          "precip": 1.61,
+          "product": "202611270545-KPHI-CDUS41-CLIPHL"
+        },
+        "rule": "R1",
+        "trigger_ob": "METAR KPHL 270654Z 22013G21KT 4SM -RA BR FEW010 OVC022 14/13 A2952 RMK AO2 RAB34 SLP995 P0001 T01440133 $",
+        "trigger_tmpf": 57.9,
+        "trigger_total_in": 0.01,
+        "trigger_ts": 1795762440,
+        "wet_today": true,
+        "yes_ask": null
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-kphl",
+          "up": null
+        }
+      ],
+      "status": "no_price",
+      "w1": null
+    }
+  },
+  "repro_trade2": {
+    "best_ask": 0.96,
+    "best_bid": 0.56,
+    "book": "W",
+    "book_source": "rest",
+    "cli_issued": null,
+    "cli_product": null,
+    "contracts": 7,
+    "cost": 6.72,
+    "entry_ts": 1795719888.0,
+    "equity_at_entry": 50.622,
+    "event_slug": "temp-nychigh-2026-11-26",
+    "fee": 0.009,
+    "fee_coef": 0.11,
+    "fee_gross": 0.03,
+    "gates": null,
+    "id": 1,
+    "levels": "[[0.96, 7.0]]",
+    "mid": 0.76,
+    "model_note": "W1 KNYC running max 44F (last 42F, 20 obs, aviationweather.gov METAR), LST hr 14.08, p(Yes)=0.39%, EV 3.48c",
+    "official_high": null,
+    "p_model": 0.003915426781519186,
+    "payout": null,
+    "pnl": null,
+    "proceeds": null,
+    "provisional": null,
+    "question": "Highest temperature in NYC on November 26?",
+    "settle_ts": null,
+    "settlement": null,
+    "side": "down",
+    "side_label": "No",
+    "sleeve": "nyc_high",
+    "slug": "tc-temp-nychigh-2026-11-26-gte53lt54f",
+    "spread": 0.3999999999999999,
+    "stake": 10.124400000000001,
+    "status": "OPEN",
+    "title": "53 to 54",
+    "vwap": 0.96,
+    "window_end": 1795755600.0
+  }
+}

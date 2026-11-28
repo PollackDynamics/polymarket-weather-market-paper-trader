@@ -1,0 +1,6 @@
+# Development and test dependencies (install into .venv with: .venv\Scripts\python.exe -m pip install -r requirements-dev.txt)
+pytest>=8.0
+# Backtest parity harness (matches box versions used to generate reference results/)
+pandas==3.0.6
+numpy==2.5.5
+matplotlib==3.11.2

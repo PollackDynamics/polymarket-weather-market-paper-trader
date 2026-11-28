@@ -1,0 +1,185 @@
+{
+  "logs": [
+    [
+      "paper.engine",
+      "INFO",
+      "initialised paper book W (SF/NYC highs + rain 10%/city) with $50.00"
+    ],
+    [
+      "paper.engine",
+      "ERROR",
+      "error in step_x: RuntimeError"
+    ],
+    [
+      "paper.engine",
+      "ERROR",
+      "error in step_x: RuntimeError"
+    ],
+    [
+      "paper.engine",
+      "ERROR",
+      "error in step_x: RuntimeError"
+    ],
+    [
+      "paper.engine",
+      "ERROR",
+      "error in step_x: RuntimeError"
+    ],
+    [
+      "paper.engine",
+      "ERROR",
+      "error in step_x: RuntimeError"
+    ],
+    [
+      "paper.engine",
+      "WARNING",
+      "ALERT :rotating_light: Paper bot hit 5 errors in the last 10 min (latest in step_x: RuntimeError). Check logs\\bot.log."
+    ],
+    [
+      "paper.engine",
+      "ERROR",
+      "error in step_x: RuntimeError"
+    ],
+    [
+      "paper.engine",
+      "ERROR",
+      "error in step_y: ValueError"
+    ],
+    [
+      "paper.engine",
+      "ERROR",
+      "error in step_y: ValueError"
+    ],
+    [
+      "paper.engine",
+      "ERROR",
+      "error in step_y: ValueError"
+    ],
+    [
+      "paper.engine",
+      "ERROR",
+      "error in step_y: ValueError"
+    ],
+    [
+      "paper.engine",
+      "ERROR",
+      "error in step_y: ValueError"
+    ],
+    [
+      "paper.engine",
+      "WARNING",
+      "ALERT :rotating_light: Paper bot hit 5 errors in the last 10 min (latest in step_y: ValueError). Check logs\\bot.log."
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      "heartbeat book W: equity=$50.00 cash=$50.00 total=$50.00 open=0 | metar KSFO=n/a KNYC=n/a | rain KLAX:0.00in/dry:idle KSFO:0.00in/dry:idle KPHL:0.00in/dry:idle KNYC:0.00in/dry:idle KMDW:0.00in/dry:idle | ws=down subs=0 markets=1 reqs=3"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      "heartbeat book W: equity=$50.00 cash=$50.00 total=$50.00 open=0 | metar KSFO=n/a KNYC=n/a | rain KLAX:0.00in/dry:idle KSFO:0.00in/dry:idle KPHL:0.00in/dry:idle KNYC:0.00in/dry:idle KMDW:0.00in/dry:idle | ws=down subs=0 markets=1 reqs=3"
+    ],
+    [
+      "paper.engine",
+      "WARNING",
+      "ALERT :warning: Polymarket US websocket keeps failing (5 in a row: handshake 502). Falling back to REST polling."
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":large_green_circle: [Book W] PAPER BUY #1 NYC daily high temp (temp-nychigh-2026-11-27): No on 53-54F 10 @ 95.0¢ ($9.50 + $0.01 fee, θ 0.11); test, 540 min to close Sat Nov 28 12:00 AM ET"
+    ],
+    [
+      "paper.engine",
+      "WARNING",
+      "ALERT :warning: Paper trade #1 (tc-temp-nychigh-2026-11-27-b0) still has no official settlement 48h after close. Still polling."
+    ],
+    [
+      "paper",
+      "WARNING",
+      "watchdog: heartbeat stale (missing); starting task PolymarketPaperBot"
+    ],
+    [
+      "paper",
+      "WARNING",
+      "watchdog: heartbeat stale (25 min); starting task PolymarketPaperBot"
+    ],
+    [
+      "paper",
+      "WARNING",
+      "watchdog: heartbeat stale (25 min); starting task PolymarketPaperBot"
+    ]
+  ],
+  "schtasks_calls": [
+    [
+      "powershell",
+      "-NoProfile",
+      "-Command",
+      "Get-CimInstance Win32_Process | Where-Object { $_.CommandLine } | ForEach-Object { $c = if ($_.CreationDate) { $_.CreationDate.ToUniversalTime().ToString('o') } else { '' }; \"$($_.ProcessId)`t$($_.CommandLine)`t$c\" }"
+    ],
+    [
+      "schtasks",
+      "/Run",
+      "/TN",
+      "PolymarketPaperBot"
+    ],
+    [
+      "powershell",
+      "-NoProfile",
+      "-Command",
+      "Get-CimInstance Win32_Process | Where-Object { $_.CommandLine } | ForEach-Object { $c = if ($_.CreationDate) { $_.CreationDate.ToUniversalTime().ToString('o') } else { '' }; \"$($_.ProcessId)`t$($_.CommandLine)`t$c\" }"
+    ],
+    [
+      "schtasks",
+      "/Run",
+      "/TN",
+      "PolymarketPaperBot"
+    ],
+    [
+      "powershell",
+      "-NoProfile",
+      "-Command",
+      "Get-CimInstance Win32_Process | Where-Object { $_.CommandLine } | ForEach-Object { $c = if ($_.CreationDate) { $_.CreationDate.ToUniversalTime().ToString('o') } else { '' }; \"$($_.ProcessId)`t$($_.CommandLine)`t$c\" }"
+    ],
+    [
+      "schtasks",
+      "/Run",
+      "/TN",
+      "PolymarketPaperBot"
+    ]
+  ],
+  "slack": [
+    {
+      "dry_run": true,
+      "text": ":rotating_light: Paper bot hit 5 errors in the last 10 min (latest in step_x: RuntimeError). Check logs\\bot.log."
+    },
+    {
+      "dry_run": true,
+      "text": ":rotating_light: Paper bot hit 5 errors in the last 10 min (latest in step_y: ValueError). Check logs\\bot.log."
+    },
+    {
+      "dry_run": true,
+      "text": ":warning: Polymarket US websocket keeps failing (5 in a row: handshake 502). Falling back to REST polling."
+    },
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #1 NYC daily high temp (temp-nychigh-2026-11-27): No on 53-54F 10 @ 95.0¢ ($9.50 + $0.01 fee, θ 0.11); test, 540 min to close Sat Nov 28 12:00 AM ET"
+    },
+    {
+      "dry_run": true,
+      "text": ":warning: Paper trade #1 (tc-temp-nychigh-2026-11-27-b0) still has no official settlement 48h after close. Still polling."
+    },
+    {
+      "dry_run": false,
+      "text": ":warning: Paper bot heartbeat is stale (missing). Watchdog tried to restart it."
+    },
+    {
+      "dry_run": false,
+      "text": ":warning: Paper bot heartbeat is stale (25 min old). Watchdog tried to restart it."
+    }
+  ],
+  "watchdog_state": {
+    "last_alert": 1796031060.0
+  }
+}

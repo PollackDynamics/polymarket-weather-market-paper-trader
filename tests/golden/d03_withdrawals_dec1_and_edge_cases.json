@@ -1,0 +1,108 @@
+{
+  "after_dec1_first": {
+    "cash": 50.131,
+    "hwm": 50.27,
+    "lwm": "2026-12",
+    "withdrawn": 0.14
+  },
+  "after_dec1_restart": {
+    "cash": 50.131,
+    "hwm": 50.27,
+    "lwm": "2026-12",
+    "wd_count": 1,
+    "withdrawn": 0.14
+  },
+  "after_feb1_ratchet": {
+    "cash": 55.131,
+    "hwm": 60.27,
+    "withdrawn": 5.14
+  },
+  "after_jan1_noprofit": {
+    "cash": 45.131,
+    "hwm": 50.27,
+    "withdrawn": 0.14
+  },
+  "after_mar1_capped": {
+    "cash": 6.89,
+    "hwm": 75.14,
+    "withdrawn": 6.25
+  },
+  "after_nov30": {
+    "cash": 50.271,
+    "hwm": 50.0,
+    "lwm": "2026-11",
+    "withdrawn": 0.0
+  },
+  "slack": [
+    {
+      "dry_run": true,
+      "text": ":moneybag: [Book W] PAPER month-end withdrawal for 2026-11: $0.14 (new profit above HWM $0.27; 50% of new profit above HWM). Withdrawn to date $0.14, equity $50.13"
+    },
+    {
+      "dry_run": true,
+      "text": ":moneybag: [Book W] PAPER month-end withdrawal for 2026-12: $0.00 (new profit above HWM $0.00; no new profit above high-water mark). Withdrawn to date $0.14, equity $45.13"
+    },
+    {
+      "dry_run": true,
+      "text": ":moneybag: [Book W] PAPER month-end withdrawal for 2027-01: $5.00 (new profit above HWM $10.00; 50% of new profit above HWM). Withdrawn to date $5.14, equity $55.13"
+    },
+    {
+      "dry_run": true,
+      "text": ":moneybag: [Book W] PAPER month-end withdrawal for 2027-02: $1.11 (new profit above HWM $14.87; capped by free cash above the 10% buffer (positions not closed)). Withdrawn to date $6.25, equity $68.89"
+    }
+  ],
+  "withdrawals_table": [
+    {
+      "amount": 0.14,
+      "book": "W",
+      "capped": 0,
+      "cash_after": 50.131,
+      "hwm_before": 50.0,
+      "id": 1,
+      "month": "2026-11",
+      "new_profit": 0.27,
+      "note": "50% of new profit above HWM",
+      "total_value": 50.27,
+      "ts": 1796101205.0
+    },
+    {
+      "amount": 0.0,
+      "book": "W",
+      "capped": 0,
+      "cash_after": 45.131,
+      "hwm_before": 50.27,
+      "id": 2,
+      "month": "2026-12",
+      "new_profit": 0.0,
+      "note": "no new profit above high-water mark",
+      "total_value": 45.27,
+      "ts": 1798779605.0
+    },
+    {
+      "amount": 5.0,
+      "book": "W",
+      "capped": 0,
+      "cash_after": 55.131,
+      "hwm_before": 50.27,
+      "id": 3,
+      "month": "2027-01",
+      "new_profit": 10.0,
+      "note": "50% of new profit above HWM",
+      "total_value": 60.27,
+      "ts": 1801458005.0
+    },
+    {
+      "amount": 1.11,
+      "book": "W",
+      "capped": 1,
+      "cash_after": 6.89,
+      "hwm_before": 60.27,
+      "id": 4,
+      "month": "2027-02",
+      "new_profit": 14.87,
+      "note": "capped by free cash above the 10% buffer (positions not closed)",
+      "total_value": 75.14,
+      "ts": 1803877205.0
+    }
+  ]
+}

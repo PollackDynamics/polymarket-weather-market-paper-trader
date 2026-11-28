@@ -1,0 +1,280 @@
+# Polymarket US PAPER trading bot configuration (strategy v3, 2026-11-25).
+# Scope guard: event contracts outside the configured weather series are not traded, and the engine
+# refuses any series outside its hard-coded allow-list (paper/config.py ALLOWED_SERIES).
+# All prices are dollars per contract (0.90 = 90c). Times are America/New_York unless noted.
+
+[general]
+mode = "paper"                 # paper only. Live trading is NOT implemented.
+live_trading = false           # Guard flag. Must stay false.
+start_equity = 50.0
+cash_buffer_pct = 0.10
+timezone = "America/New_York"
+
+[strategy]
+# Rain sleeves (series 582, RAINCLI only; LAX/SFO/PHL R1+R2, NYC/Midway R1 only; NO Miami). Toggle with
+# scripts\set_rain.ps1 on|off (restarts the bot). When off, rain markets are not discovered, streamed or traded.
+rain_enabled = true
+halt_after_loss = true         # after any resolved (or provisionally known) loss: no new entries rest of that ET day
+open_risk_cap_pct = 0.55       # safety rail: total cost of open positions <= 55% of equity (0 blocked entries in cap sweep)
+
+[api]
+gateway = "https://gateway.polymarket.us"           # public REST (Polymarket US only)
+ws_url = "wss://api.polymarket.us/v1/ws/markets"    # authenticated markets websocket (read-only market data)
+use_websocket = true
+max_requests_per_sec = 5.0
+discovery_interval_sec = 300   # how often to list open events in each series
+settlement_poll_sec = 120      # how often to poll official settlement for expired positions
+rest_book_poll_sec = 5
+pre_window_subscribe_sec = 180
+idle_tick_sec = 15
+active_tick_sec = 3
+
+[weather]
+mos_url = "https://mesonet.agron.iastate.edu/api/1/mos.json"       # LAMP (LAV) + NBM (NBS) latest runs, rain R2
+# W1 pre-close rule (approved 2026-11-26). Markets stop trading at local STANDARD-time midnight (end of the
+# NWS climate day), before the official CLI posts, so entries use the live METAR running max + the calibrated
+# model in paper/w1_model.json (ported from the backtest). The CLI is used only afterwards, for early loss checks.
+metar_url = "https://aviationweather.gov/api/data/metar"            # NWS Aviation Weather Center (primary)
+iem_asos_url = "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py"   # fallback (backtest training source)
+metar_poll_sec = 120
+obs_lag_sec = 600              # treat obs as 10 minutes delayed (only obs valid <= now - 10 min are used)
+max_obs_age_min = 90           # skip if the newest usable obs is older than this (feed outage)
+iem_url = "https://mesonet.agron.iastate.edu/json/cli.py"           # official CLI (post-close loss check only)
+nws_url = "https://api.weather.gov"
+cli_poll_sec = 300
+
+[fees]
+# Taker fee = theta * C * p * (1-p), rounded to $0.01 (banker's rounding).
+# theta = each market's own `feeCoefficient` from Polymarket US market data (0.11 on weather highs and rain
+# as of 2026-11-27); taker_theta (0.095) is only the fallback when a market doesn't publish one.
+use_market_fee_coefficient = true
+taker_theta = 0.095
+api_taker_rebate = 0.70
+rebate_until = "2026-12-31"
+
+[transition]
+# Optional: refuse to start while a legacy bot from another folder is alive (Windows only). Off by default; set old_bot_dir to enable.
+old_bot_guard = false
+old_bot_dir = ""
+old_heartbeat_max_age_min = 10
+
+[withdrawals]
+enabled = true
+share_of_new_profit = 0.50     # each ET month-end: withdraw 50% of new total-value profit above the high-water mark
+
+[reporting]
+post_entries = true
+post_settlements = true
+daily_hour = 20
+weekly_weekday = 3             # Thursday
+weekly_hour = 20
+heartbeat_sec = 60
+snapshot_sec = 300
+error_alert_threshold = 5
+error_alert_window_min = 10
+alert_cooldown_min = 60
+watchdog_stale_min = 10
+
+[backtest]
+# Context for reports: weather + rain book at the 55% open-cost cap, rain run with the LIVE rain gates
+# (live-gates backtest, 2026-11-27). Nothing lost in-sample; stress rates 0.111% central / 0.433% stress.
+backtest_note = "US-only May-Nov 2026, weather + rain, live rain gates, 55% cap: $50 -> $177.35 total in-sample ($113.67 equity + $63.68 withdrawn; 176/176 wins, rain 30/30 +$16.60); worst stress case $94.84; max drawdown 27.9%"
+
+# ---- One paper book (fresh $50) ----
+[[books]]
+id = "W"
+name = "SF/NYC highs + rain 10%/city"
+start_equity = 50.0
+cash_buffer_pct = 0.10
+# Rain city sleeves are 10% each on top of the 20/20 core, bounded by the shared 55% open-cost cap and the
+# 10% cash floor (same as the live-gates backtest, 2026-11-27). Unallocated equity stays in cash.
+alloc = { sf_high = 0.20, nyc_high = 0.20, rain_lax = 0.10, rain_sfo = 0.10, rain_phl = 0.10, rain_nyc = 0.10, rain_mdw = 0.10 }
+
+# ---- Sleeves (allowed markets only) ----
+[[sleeves]]
+name = "sf_high"
+label = "SF daily high temp"
+kind = "weather_high"
+series_ids = [43]              # PM US: Highest temperature in San Francisco (KSFO)
+station = "KSFO"
+nws_location = "SFO"
+tz = "America/Los_Angeles"
+sides = ["no"]                 # No only
+rule = "w1"
+p_max = 0.01                   # model P(Yes) of the bin must be <= 1%
+entry_start_lst_hour = 10      # from 10:00 local standard time
+close_buffer_sec = 60          # until 1 minute before the close (midnight PST = 3:00 AM ET in winter, 4:00 AM EDT in summer)
+lst_offset_hours = -8
+model_station = "SFO"
+min_price = 0.90
+max_price = 0.97
+
+[[sleeves]]
+name = "nyc_high"
+label = "NYC daily high temp"
+kind = "weather_high"
+series_ids = [35]              # PM US: Highest temperature in NYC (Central Park, KNYC)
+station = "KNYC"
+nws_location = "NYC"
+tz = "America/New_York"
+sides = ["no"]                 # No only
+rule = "w1"
+p_max = 0.01                   # model P(Yes) of the bin must be <= 1%
+entry_start_lst_hour = 10      # from 10:00 local standard time
+close_buffer_sec = 60          # until 1 minute before the close (midnight EST = 12:00 AM ET in winter, 1:00 AM EDT in summer)
+lst_offset_hours = -5
+model_station = "NYC"
+min_price = 0.90
+max_price = 0.97
+
+# ---- Rain (series 582, RAINCLI contracts only: CLI precip >= 0.01 in = Yes; trace or missing = No) ----
+# Approved 2026-11-26 (V22 config, Miami removed). R2 p(Yes) = calibrated day-level failure rate (Mar 2025 - Oct 14 2026,
+# 12:00 LST start, LAMP 0%): LAX 0/513, SFO 0/475, PHL 1/263 trigger days.
+# Rain backtest with these live gates (2026-11-27, 55% cap, ~45 days): rain 30/30 wins, +$16.60 (the NBM <= 5% check dropped one
+# PHL R2 trade, 11/9). The book total is $177.35 in-sample, worst stress $94.84, max drawdown 27.9%. The NWS hourly PoP and LAMP
+# <= 2 h age gates cannot be replayed (no archive); with pessimistic stand-ins the book is $175.28 in-sample, worst stress $93.47.
+[[sleeves]]
+name = "rain_lax"
+label = "LA rain (KLAX)"
+kind = "rain"
+series_ids = [582]             # PM US: Where will it rain? (one Yes/No market per city per day)
+sides = ["up", "down"]         # up = Yes (R1 Yes-lock), down = No (R2)
+min_price = 0.90
+max_price = 0.97
+p_max = 0.01
+entry_start_lst_hour = 0       # R1 can fire any time in the LST day; R2 has its own start (r2_start_lst_hour)
+close_buffer_sec = 60          # entries stop 1 minute before the LST-midnight close; hold to settlement
+max_metar_age_min = 75         # newest usable METAR must be <= 75 min old
+r1_min_in = 0.01               # R1: in-day measurable METAR precip (P groups) >= 0.01 in
+r1_require_liquid_wx = true    # R1: an RA/DZ code in the accumulation period
+r1_tmin_f = 34                 # R1: temperature >= 34F at the trigger ob (snow/heated-gauge guard)
+r1_require_prior_cli = true    # R1: the prior day's final CLI was published (not missing)
+r1_p_fail = 0.005              # R1 EV uses p(fail) = 0.5%
+station = "KLAX"
+nws_location = "LAX"
+tz = "America/Los_Angeles"
+lst_offset_hours = -8
+rules = ["r1", "r2"]
+r2_p_model = 0.00097
+r2_start_lst_hour = 12         # R2: from 12:00 LST
+lamp_max_age_h = 2             # R2: LAMP hourly PoP 0% for the rest of the day from a run <= 2 h old
+nws_pop_max = 5                # R2: api.weather.gov hourly PoP <= 5% for the rest of the day ...
+nws_max_age_h = 6              #     ... from a forecast updated <= 6 h ago
+nbm_pop_max = 5                # R2: NBM (NBS) 6-h PoP <= 5% for periods overlapping the rest of the day
+nbm_max_age_h = 12
+neighbors = ["KSMO", "KHHR", "KLGB"]
+lat = 33.9382
+lon = -118.3866
+
+[[sleeves]]
+name = "rain_sfo"
+label = "SF rain (KSFO)"
+kind = "rain"
+series_ids = [582]             # PM US: Where will it rain? (one Yes/No market per city per day)
+sides = ["up", "down"]         # up = Yes (R1 Yes-lock), down = No (R2)
+min_price = 0.90
+max_price = 0.97
+p_max = 0.01
+entry_start_lst_hour = 0       # R1 can fire any time in the LST day; R2 has its own start (r2_start_lst_hour)
+close_buffer_sec = 60          # entries stop 1 minute before the LST-midnight close; hold to settlement
+max_metar_age_min = 75         # newest usable METAR must be <= 75 min old
+r1_min_in = 0.01               # R1: in-day measurable METAR precip (P groups) >= 0.01 in
+r1_require_liquid_wx = true    # R1: an RA/DZ code in the accumulation period
+r1_tmin_f = 34                 # R1: temperature >= 34F at the trigger ob (snow/heated-gauge guard)
+r1_require_prior_cli = true    # R1: the prior day's final CLI was published (not missing)
+r1_p_fail = 0.005              # R1 EV uses p(fail) = 0.5%
+station = "KSFO"
+nws_location = "SFO"
+tz = "America/Los_Angeles"
+lst_offset_hours = -8
+rules = ["r1", "r2"]
+r2_p_model = 0.00105
+r2_start_lst_hour = 12         # R2: from 12:00 LST
+lamp_max_age_h = 2             # R2: LAMP hourly PoP 0% for the rest of the day from a run <= 2 h old
+nws_pop_max = 5                # R2: api.weather.gov hourly PoP <= 5% for the rest of the day ...
+nws_max_age_h = 6              #     ... from a forecast updated <= 6 h ago
+nbm_pop_max = 5                # R2: NBM (NBS) 6-h PoP <= 5% for periods overlapping the rest of the day
+nbm_max_age_h = 12
+neighbors = ["KOAK", "KSQL", "KHWD", "KSJC"]
+lat = 37.6197
+lon = -122.3647
+
+[[sleeves]]
+name = "rain_phl"
+label = "Philadelphia rain (KPHL)"
+kind = "rain"
+series_ids = [582]             # PM US: Where will it rain? (one Yes/No market per city per day)
+sides = ["up", "down"]         # up = Yes (R1 Yes-lock), down = No (R2)
+min_price = 0.90
+max_price = 0.97
+p_max = 0.01
+entry_start_lst_hour = 0       # R1 can fire any time in the LST day; R2 has its own start (r2_start_lst_hour)
+close_buffer_sec = 60          # entries stop 1 minute before the LST-midnight close; hold to settlement
+max_metar_age_min = 75         # newest usable METAR must be <= 75 min old
+r1_min_in = 0.01               # R1: in-day measurable METAR precip (P groups) >= 0.01 in
+r1_require_liquid_wx = true    # R1: an RA/DZ code in the accumulation period
+r1_tmin_f = 34                 # R1: temperature >= 34F at the trigger ob (snow/heated-gauge guard)
+r1_require_prior_cli = true    # R1: the prior day's final CLI was published (not missing)
+r1_p_fail = 0.005              # R1 EV uses p(fail) = 0.5%
+station = "KPHL"
+nws_location = "PHL"
+tz = "America/New_York"
+lst_offset_hours = -5
+rules = ["r1", "r2"]
+r2_p_model = 0.00568
+r2_start_lst_hour = 12         # R2: from 12:00 LST
+lamp_max_age_h = 2             # R2: LAMP hourly PoP 0% for the rest of the day from a run <= 2 h old
+nws_pop_max = 5                # R2: api.weather.gov hourly PoP <= 5% for the rest of the day ...
+nws_max_age_h = 6              #     ... from a forecast updated <= 6 h ago
+nbm_pop_max = 5                # R2: NBM (NBS) 6-h PoP <= 5% for periods overlapping the rest of the day
+nbm_max_age_h = 12
+neighbors = ["KPNE", "KILG", "KTTN"]
+lat = 39.8683
+lon = -75.2311
+
+[[sleeves]]
+name = "rain_nyc"
+label = "NYC rain (KNYC)"
+kind = "rain"
+series_ids = [582]             # PM US: Where will it rain? (one Yes/No market per city per day)
+sides = ["up", "down"]         # up = Yes (R1 Yes-lock), down = No (R2)
+min_price = 0.90
+max_price = 0.97
+p_max = 0.01
+entry_start_lst_hour = 0       # R1 can fire any time in the LST day; R2 has its own start (r2_start_lst_hour)
+close_buffer_sec = 60          # entries stop 1 minute before the LST-midnight close; hold to settlement
+max_metar_age_min = 75         # newest usable METAR must be <= 75 min old
+r1_min_in = 0.01               # R1: in-day measurable METAR precip (P groups) >= 0.01 in
+r1_require_liquid_wx = true    # R1: an RA/DZ code in the accumulation period
+r1_tmin_f = 34                 # R1: temperature >= 34F at the trigger ob (snow/heated-gauge guard)
+r1_require_prior_cli = true    # R1: the prior day's final CLI was published (not missing)
+r1_p_fail = 0.005              # R1 EV uses p(fail) = 0.5%
+station = "KNYC"
+nws_location = "NYC"
+tz = "America/New_York"
+lst_offset_hours = -5
+rules = ["r1"]                 # R1 only (NYC No not eligible: p(Yes) 1.39% > 1%)
+
+[[sleeves]]
+name = "rain_mdw"
+label = "Chicago Midway rain (KMDW)"
+kind = "rain"
+series_ids = [582]             # PM US: Where will it rain? (one Yes/No market per city per day)
+sides = ["up", "down"]         # up = Yes (R1 Yes-lock), down = No (R2)
+min_price = 0.90
+max_price = 0.97
+p_max = 0.01
+entry_start_lst_hour = 0       # R1 can fire any time in the LST day; R2 has its own start (r2_start_lst_hour)
+close_buffer_sec = 60          # entries stop 1 minute before the LST-midnight close; hold to settlement
+max_metar_age_min = 75         # newest usable METAR must be <= 75 min old
+r1_min_in = 0.01               # R1: in-day measurable METAR precip (P groups) >= 0.01 in
+r1_require_liquid_wx = true    # R1: an RA/DZ code in the accumulation period
+r1_tmin_f = 34                 # R1: temperature >= 34F at the trigger ob (snow/heated-gauge guard)
+r1_require_prior_cli = true    # R1: the prior day's final CLI was published (not missing)
+r1_p_fail = 0.005              # R1 EV uses p(fail) = 0.5%
+station = "KMDW"
+nws_location = "MDW"
+tz = "America/Chicago"
+lst_offset_hours = -6
+rules = ["r1"]                 # R1 only (MDW No not eligible: p(Yes) 1.76% > 1%)
+

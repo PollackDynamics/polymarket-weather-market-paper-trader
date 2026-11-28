@@ -1,0 +1,68 @@
+{
+  "scenarios": {
+    "a01_w1_price_band_edges_and_p_threshold": {
+      "category": "a",
+      "file": "a01_w1_price_band_edges_and_p_threshold.json"
+    },
+    "a02_w1_window_obs_and_rest_confirm": {
+      "category": "a",
+      "file": "a02_w1_window_obs_and_rest_confirm.json"
+    },
+    "a03_w1_partial_fills_depth_and_budget": {
+      "category": "a",
+      "file": "a03_w1_partial_fills_depth_and_budget.json"
+    },
+    "a04_rain_r1_triggers_and_gates": {
+      "category": "a",
+      "file": "a04_rain_r1_triggers_and_gates.json"
+    },
+    "a05_rain_r2_gates_in_order": {
+      "category": "a",
+      "file": "a05_rain_r2_gates_in_order.json"
+    },
+    "a06_dev_db_seeded_replays": {
+      "category": "a",
+      "file": "a06_dev_db_seeded_replays.json"
+    },
+    "b01_heartbeat_variants": {
+      "category": "b",
+      "file": "b01_heartbeat_variants.json"
+    },
+    "c01_slack_start_and_restart": {
+      "category": "c",
+      "file": "c01_slack_start_and_restart.json"
+    },
+    "c02_slack_buy_win_loss_halt_withdraw": {
+      "category": "c",
+      "file": "c02_slack_buy_win_loss_halt_withdraw.json"
+    },
+    "c03_slack_alerts_and_watchdog": {
+      "category": "c",
+      "file": "c03_slack_alerts_and_watchdog.json"
+    },
+    "c04_reports_daily_weekly_and_files": {
+      "category": "c",
+      "file": "c04_reports_daily_weekly_and_files.json"
+    },
+    "d01_fees_rebate_sunset_and_theta": {
+      "category": "d",
+      "file": "d01_fees_rebate_sunset_and_theta.json"
+    },
+    "d02_settlement_provisional_and_halt_d13": {
+      "category": "d",
+      "file": "d02_settlement_provisional_and_halt_d13.json"
+    },
+    "d03_withdrawals_dec1_and_edge_cases": {
+      "category": "d",
+      "file": "d03_withdrawals_dec1_and_edge_cases.json"
+    },
+    "d04_open_risk_cap_and_cash_floor": {
+      "category": "d",
+      "file": "d04_open_risk_cap_and_cash_floor.json"
+    },
+    "e01_config_validation_and_safety_guards": {
+      "category": "e",
+      "file": "e01_config_validation_and_safety_guards.json"
+    }
+  }
+}

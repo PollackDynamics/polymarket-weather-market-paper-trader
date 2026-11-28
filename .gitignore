@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+.env
+.env.*
+!.env.example
+data/*.db*
+data/*.json
+data/heartbeat.tmp
+data/bot.lock
+data/STOP
+data/backtest_inputs/
+logs/
+reports/
+private-notes/
+*.pyc
+*.log
+*.lock
+*.pkl
+.pytest_cache/
+.DS_Store
+.vscode/
+.idea/
+
+# SQLite sidecars (never commit)
+*.db-shm
+*.db-wal
+

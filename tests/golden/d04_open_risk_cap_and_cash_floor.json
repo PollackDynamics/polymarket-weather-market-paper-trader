@@ -1,0 +1,584 @@
+{
+  "db_cap": {
+    "equity_snapshots": [],
+    "halts": [],
+    "markets": [
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "2000",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_lax",
+        "slug": "raincli-rain-daily-2026-11-27-klax",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "Los Angeles",
+        "window_end": 1795852800.0,
+        "window_start": 1795766400.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "2004",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_mdw",
+        "slug": "raincli-rain-daily-2026-11-27-kmdw",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "Chicago",
+        "window_end": 1795845600.0,
+        "window_start": 1795759200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "2003",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_nyc",
+        "slug": "raincli-rain-daily-2026-11-27-knyc",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "New York",
+        "window_end": 1795842000.0,
+        "window_start": 1795755600.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "2002",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_phl",
+        "slug": "raincli-rain-daily-2026-11-27-kphl",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "Philadelphia",
+        "window_end": 1795842000.0,
+        "window_start": 1795755600.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "2001",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_sfo",
+        "slug": "raincli-rain-daily-2026-11-27-ksfo",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "San Francisco",
+        "window_end": 1795852800.0,
+        "window_start": 1795766400.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "1000",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-27-b0",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "53 to 54",
+        "window_end": 1795842000.0,
+        "window_start": 1795791600.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-sfohigh-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "1000",
+        "question": "Highest temperature in sfo",
+        "series_id": 43,
+        "sleeve": "sf_high",
+        "slug": "tc-temp-sfohigh-2026-11-27-b0",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "60 to 61",
+        "window_end": 1795852800.0,
+        "window_start": 1795802400.0
+      }
+    ],
+    "rain_gates": [],
+    "settlements": [],
+    "signals": [
+      {
+        "action": "ENTER",
+        "best_ask": 0.95,
+        "best_bid": 0.93,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 8,
+        "id": 1,
+        "reason": "taker (open-risk cap 55%)",
+        "side": "down",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-27-b0",
+        "ts": 1795809600.0,
+        "vwap": 0.95
+      },
+      {
+        "action": "SKIP",
+        "best_ask": 0.95,
+        "best_bid": 0.93,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 0,
+        "id": 2,
+        "reason": "insufficient free cash: budget $0.39 (open-risk cap 55%)",
+        "side": "down",
+        "sleeve": "rain_lax",
+        "slug": "raincli-rain-daily-2026-11-27-klax",
+        "ts": 1795809600.0,
+        "vwap": null
+      }
+    ],
+    "state": [
+      {
+        "key": "book.W.cash",
+        "value": "17.388"
+      },
+      {
+        "key": "book.W.hwm",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.last_withdraw_month",
+        "value": "\"2026-11\""
+      },
+      {
+        "key": "book.W.peak_total",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_equity",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_ts",
+        "value": "1795809600.0"
+      },
+      {
+        "key": "book.W.withdrawn",
+        "value": "0.0"
+      },
+      {
+        "key": "schema_version",
+        "value": "3"
+      }
+    ],
+    "trades": [
+      {
+        "best_ask": null,
+        "best_bid": null,
+        "book": "W",
+        "book_source": null,
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 10,
+        "cost": 10.0,
+        "entry_ts": 1795802400.0,
+        "equity_at_entry": null,
+        "event_slug": "old-ev-wx",
+        "fee": 0.01,
+        "fee_coef": null,
+        "fee_gross": 0.03,
+        "gates": null,
+        "id": 1,
+        "levels": null,
+        "mid": null,
+        "model_note": null,
+        "official_high": null,
+        "p_model": null,
+        "payout": null,
+        "pnl": null,
+        "proceeds": null,
+        "provisional": null,
+        "question": null,
+        "settle_ts": null,
+        "settlement": null,
+        "side": "down",
+        "side_label": "No",
+        "sleeve": "sf_high",
+        "slug": "old-wx",
+        "spread": null,
+        "stake": null,
+        "status": "OPEN",
+        "title": "60 to 61",
+        "vwap": 0.95,
+        "window_end": 1795809000.0
+      },
+      {
+        "best_ask": null,
+        "best_bid": null,
+        "book": "W",
+        "book_source": null,
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 25,
+        "cost": 25.0,
+        "entry_ts": 1795802400.0,
+        "equity_at_entry": null,
+        "event_slug": "old-ev-rain",
+        "fee": 0.01,
+        "fee_coef": null,
+        "fee_gross": 0.03,
+        "gates": null,
+        "id": 2,
+        "levels": null,
+        "mid": null,
+        "model_note": null,
+        "official_high": null,
+        "p_model": null,
+        "payout": null,
+        "pnl": null,
+        "proceeds": null,
+        "provisional": null,
+        "question": null,
+        "settle_ts": null,
+        "settlement": null,
+        "side": "up",
+        "side_label": "Yes",
+        "sleeve": "rain_mdw",
+        "slug": "old-rain",
+        "spread": null,
+        "stake": null,
+        "status": "OPEN",
+        "title": "Chicago",
+        "vwap": 0.95,
+        "window_end": 1795809000.0
+      },
+      {
+        "best_ask": 0.95,
+        "best_bid": 0.93,
+        "book": "W",
+        "book_source": "rest",
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 8,
+        "cost": 7.6,
+        "entry_ts": 1795809600.0,
+        "equity_at_entry": 60.0,
+        "event_slug": "temp-nychigh-2026-11-27",
+        "fee": 0.012,
+        "fee_coef": 0.11,
+        "fee_gross": 0.04,
+        "gates": null,
+        "id": 3,
+        "levels": "[[0.95, 8]]",
+        "mid": 0.94,
+        "model_note": "cap reduced",
+        "official_high": null,
+        "p_model": 0.004,
+        "payout": null,
+        "pnl": null,
+        "proceeds": null,
+        "provisional": null,
+        "question": "Highest temperature in nyc",
+        "settle_ts": null,
+        "settlement": null,
+        "side": "down",
+        "side_label": "No",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-27-b0",
+        "spread": 0.019999999999999907,
+        "stake": 8.0,
+        "status": "OPEN",
+        "title": "53 to 54",
+        "vwap": 0.95,
+        "window_end": 1795842000.0
+      }
+    ],
+    "withdrawals": []
+  },
+  "db_floor_reduce": {
+    "equity_snapshots": [],
+    "halts": [],
+    "markets": [
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795809600.0,
+        "last_seen": 1795809600.0,
+        "market_id": "1000",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-27-b0",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "53 to 54",
+        "window_end": 1795842000.0,
+        "window_start": 1795791600.0
+      }
+    ],
+    "rain_gates": [],
+    "settlements": [],
+    "signals": [
+      {
+        "action": "ENTER",
+        "best_ask": 0.9,
+        "best_bid": 0.88,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 1,
+        "id": 1,
+        "reason": "taker (partial: wanted 10, got 1 <= 97c)",
+        "side": "down",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-27-b0",
+        "ts": 1795809600.0,
+        "vwap": 0.9
+      }
+    ],
+    "state": [
+      {
+        "key": "book.W.cash",
+        "value": "5.541444"
+      },
+      {
+        "key": "book.W.hwm",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.last_withdraw_month",
+        "value": "\"2026-11\""
+      },
+      {
+        "key": "book.W.peak_total",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_equity",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_ts",
+        "value": "1795809600.0"
+      },
+      {
+        "key": "book.W.withdrawn",
+        "value": "0.0"
+      },
+      {
+        "key": "schema_version",
+        "value": "3"
+      }
+    ],
+    "trades": [
+      {
+        "best_ask": null,
+        "best_bid": null,
+        "book": "W",
+        "book_source": null,
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 40,
+        "cost": 40.0,
+        "entry_ts": 1795802400.0,
+        "equity_at_entry": null,
+        "event_slug": "hold-ev",
+        "fee": 0.01,
+        "fee_coef": null,
+        "fee_gross": 0.03,
+        "gates": null,
+        "id": 1,
+        "levels": null,
+        "mid": null,
+        "model_note": null,
+        "official_high": null,
+        "p_model": null,
+        "payout": null,
+        "pnl": null,
+        "proceeds": null,
+        "provisional": null,
+        "question": null,
+        "settle_ts": null,
+        "settlement": null,
+        "side": "down",
+        "side_label": "No",
+        "sleeve": "sf_high",
+        "slug": "hold-wx",
+        "spread": null,
+        "stake": null,
+        "status": "OPEN",
+        "title": "60 to 61",
+        "vwap": 0.95,
+        "window_end": 1795809000.0
+      },
+      {
+        "best_ask": 0.9,
+        "best_bid": 0.88,
+        "book": "W",
+        "book_source": "rest",
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 1,
+        "cost": 0.9,
+        "entry_ts": 1795809600.0,
+        "equity_at_entry": 46.444444,
+        "event_slug": "temp-nychigh-2026-11-27",
+        "fee": 0.003,
+        "fee_coef": 0.11,
+        "fee_gross": 0.01,
+        "gates": null,
+        "id": 2,
+        "levels": "[[0.9, 1]]",
+        "mid": 0.89,
+        "model_note": "floor reduce",
+        "official_high": null,
+        "p_model": 0.004,
+        "payout": null,
+        "pnl": null,
+        "proceeds": null,
+        "provisional": null,
+        "question": "Highest temperature in nyc",
+        "settle_ts": null,
+        "settlement": null,
+        "side": "down",
+        "side_label": "No",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-27-b0",
+        "spread": 0.020000000000000018,
+        "stake": 9.2888888,
+        "status": "OPEN",
+        "title": "53 to 54",
+        "vwap": 0.9,
+        "window_end": 1795842000.0
+      }
+    ],
+    "withdrawals": []
+  },
+  "db_floor_zero": {
+    "equity_snapshots": [],
+    "halts": [],
+    "markets": [],
+    "rain_gates": [],
+    "settlements": [],
+    "signals": [
+      {
+        "action": "SKIP",
+        "best_ask": 0.9,
+        "best_bid": 0.88,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 0,
+        "id": 1,
+        "reason": "no executable depth within price limit",
+        "side": "down",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-11-27-b0",
+        "ts": 1795809600.0,
+        "vwap": null
+      }
+    ],
+    "state": [
+      {
+        "key": "book.W.cash",
+        "value": "5.444444"
+      },
+      {
+        "key": "book.W.hwm",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.last_withdraw_month",
+        "value": "\"2026-11\""
+      },
+      {
+        "key": "book.W.peak_total",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_equity",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_ts",
+        "value": "1795809600.0"
+      },
+      {
+        "key": "book.W.withdrawn",
+        "value": "0.0"
+      },
+      {
+        "key": "schema_version",
+        "value": "3"
+      }
+    ],
+    "trades": [
+      {
+        "best_ask": null,
+        "best_bid": null,
+        "book": "W",
+        "book_source": null,
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 40,
+        "cost": 40.0,
+        "entry_ts": 1795802400.0,
+        "equity_at_entry": null,
+        "event_slug": "hold-ev",
+        "fee": 0.01,
+        "fee_coef": null,
+        "fee_gross": 0.03,
+        "gates": null,
+        "id": 1,
+        "levels": null,
+        "mid": null,
+        "model_note": null,
+        "official_high": null,
+        "p_model": null,
+        "payout": null,
+        "pnl": null,
+        "proceeds": null,
+        "provisional": null,
+        "question": null,
+        "settle_ts": null,
+        "settlement": null,
+        "side": "down",
+        "side_label": "No",
+        "sleeve": "sf_high",
+        "slug": "hold-wx",
+        "spread": null,
+        "stake": null,
+        "status": "OPEN",
+        "title": "60 to 61",
+        "vwap": 0.95,
+        "window_end": 1795809000.0
+      }
+    ],
+    "withdrawals": []
+  },
+  "entered_floor_reduce": true,
+  "entered_floor_zero": false,
+  "entered_reduced": true,
+  "entered_zero_room": false,
+  "slack": [
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #3 NYC daily high temp (temp-nychigh-2026-11-27): No on 53-54F 8 @ 95.0¢ ($7.60 + $0.01 fee, θ 0.11); cap reduced, 540 min to close Sat Nov 28 12:00 AM ET (open-risk cap 55%)"
+    },
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #2 NYC daily high temp (temp-nychigh-2026-11-27): No on 53-54F 1 @ 90.0¢ ($0.90 + $0.00 fee, θ 0.11); floor reduce, 540 min to close Sat Nov 28 12:00 AM ET (partial: wanted 10, got 1 <= 97c)"
+    }
+  ]
+}

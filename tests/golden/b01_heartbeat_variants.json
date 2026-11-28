@@ -1,0 +1,288 @@
+{
+  "equity_snapshots": [
+    {
+      "book": "W",
+      "cash": 40.482,
+      "drawdown": 0.00036000000000002697,
+      "equity": 49.982,
+      "open_cost": 9.5,
+      "open_positions": 2,
+      "peak_total": 50.0,
+      "requests": 3,
+      "total_value": 49.982,
+      "ts": 1795820400.0,
+      "withdrawn": 0.0,
+      "ws_connected": 1
+    }
+  ],
+  "hb_nonef_halted_ws_down": {
+    "books": {
+      "W": {
+        "cash": 40.482,
+        "equity": 49.982,
+        "halted": "provisional, test loss",
+        "name": "SF/NYC highs + rain 10%/city",
+        "open_positions": 2,
+        "split": "sf_high 20%, nyc_high 20%, rain_lax 10%, rain_sfo 10%, rain_phl 10%, rain_nyc 10%, rain_mdw 10%, cash floor 10%",
+        "total_value": 49.982,
+        "withdrawn": 0.0
+      }
+    },
+    "markets_tracked": 5,
+    "metar": {
+      "KNYC": {
+        "lst_day": "2026-11-27",
+        "running_max_f": null
+      },
+      "KSFO": {
+        "lst_day": "2026-11-27",
+        "running_max_f": null
+      }
+    },
+    "pid": "<PID>",
+    "rain": {
+      "rain_lax": {
+        "detail": "R2: NWS hourly forecast 8.0 h old",
+        "in_day_precip_in": 0.0,
+        "lst_day": "2026-11-27",
+        "lst_hr": 15.03,
+        "metar_age_min": 182.0,
+        "rules": [
+          "r1",
+          "r2"
+        ],
+        "station": "KLAX",
+        "status": "wait",
+        "wet_today": false
+      },
+      "rain_mdw": {
+        "detail": "",
+        "in_day_precip_in": 0.0,
+        "lst_day": "2026-11-27",
+        "lst_hr": 17.03,
+        "metar_age_min": null,
+        "rules": [
+          "r1"
+        ],
+        "station": "KMDW",
+        "status": "idle",
+        "wet_today": false
+      },
+      "rain_nyc": {
+        "detail": "",
+        "in_day_precip_in": 0.08,
+        "lst_day": "2026-11-27",
+        "lst_hr": 18.03,
+        "metar_age_min": 971.0,
+        "rules": [
+          "r1"
+        ],
+        "station": "KNYC",
+        "status": "holding #1 Yes",
+        "wet_today": true
+      },
+      "rain_phl": {
+        "detail": "",
+        "in_day_precip_in": 0.0,
+        "lst_day": "2026-11-27",
+        "lst_hr": 18.03,
+        "metar_age_min": null,
+        "rules": [
+          "r1",
+          "r2"
+        ],
+        "station": "KPHL",
+        "status": "idle",
+        "wet_today": false
+      },
+      "rain_sfo": {
+        "detail": "",
+        "in_day_precip_in": 0.0,
+        "lst_day": "2026-11-27",
+        "lst_hr": 15.03,
+        "metar_age_min": null,
+        "rules": [
+          "r1",
+          "r2"
+        ],
+        "station": "KSFO",
+        "status": "holding #2 No",
+        "wet_today": false
+      }
+    },
+    "rain_enabled": true,
+    "rest_requests": 3,
+    "ts": 1795820520.0,
+    "ws_connected": false,
+    "ws_enabled": true,
+    "ws_subscribed": [
+      "m1",
+      "m2",
+      "m3"
+    ]
+  },
+  "hb_normal_ws_up_holding": {
+    "books": {
+      "W": {
+        "cash": 40.482,
+        "equity": 49.982,
+        "halted": null,
+        "name": "SF/NYC highs + rain 10%/city",
+        "open_positions": 2,
+        "split": "sf_high 20%, nyc_high 20%, rain_lax 10%, rain_sfo 10%, rain_phl 10%, rain_nyc 10%, rain_mdw 10%, cash floor 10%",
+        "total_value": 49.982,
+        "withdrawn": 0.0
+      }
+    },
+    "markets_tracked": 5,
+    "metar": {
+      "KNYC": {
+        "last_f": 55.0,
+        "last_obs_utc": "2026-11-27T22:45:00+00:00",
+        "lst_day": "2026-11-27",
+        "n_obs": 2,
+        "running_max_f": 57,
+        "source": "aviationweather.gov METAR"
+      },
+      "KSFO": {
+        "last_f": 62.0,
+        "last_obs_utc": "2026-11-27T22:45:00+00:00",
+        "lst_day": "2026-11-27",
+        "n_obs": 2,
+        "running_max_f": 64,
+        "source": "aviationweather.gov METAR"
+      }
+    },
+    "pid": "<PID>",
+    "rain": {
+      "rain_lax": {
+        "detail": "R2: NWS hourly forecast 8.0 h old",
+        "in_day_precip_in": 0.0,
+        "lst_day": "2026-11-27",
+        "lst_hr": 15.0,
+        "metar_age_min": 180.0,
+        "rules": [
+          "r1",
+          "r2"
+        ],
+        "station": "KLAX",
+        "status": "wait",
+        "wet_today": false
+      },
+      "rain_mdw": {
+        "detail": "",
+        "in_day_precip_in": 0.0,
+        "lst_day": "2026-11-27",
+        "lst_hr": 17.0,
+        "metar_age_min": null,
+        "rules": [
+          "r1"
+        ],
+        "station": "KMDW",
+        "status": "idle",
+        "wet_today": false
+      },
+      "rain_nyc": {
+        "detail": "",
+        "in_day_precip_in": 0.08,
+        "lst_day": "2026-11-27",
+        "lst_hr": 18.0,
+        "metar_age_min": 969.0,
+        "rules": [
+          "r1"
+        ],
+        "station": "KNYC",
+        "status": "holding #1 Yes",
+        "wet_today": true
+      },
+      "rain_phl": {
+        "detail": "",
+        "in_day_precip_in": 0.0,
+        "lst_day": "2026-11-27",
+        "lst_hr": 18.0,
+        "metar_age_min": null,
+        "rules": [
+          "r1",
+          "r2"
+        ],
+        "station": "KPHL",
+        "status": "idle",
+        "wet_today": false
+      },
+      "rain_sfo": {
+        "detail": "",
+        "in_day_precip_in": 0.0,
+        "lst_day": "2026-11-27",
+        "lst_hr": 15.0,
+        "metar_age_min": null,
+        "rules": [
+          "r1",
+          "r2"
+        ],
+        "station": "KSFO",
+        "status": "holding #2 No",
+        "wet_today": false
+      }
+    },
+    "rain_enabled": true,
+    "rest_requests": 3,
+    "ts": 1795820400.0,
+    "ws_connected": true,
+    "ws_enabled": true,
+    "ws_subscribed": [
+      "m1",
+      "m2",
+      "m3"
+    ]
+  },
+  "hb_rain_off_ws_off": {
+    "books": {
+      "W": {
+        "cash": 50.0,
+        "equity": 50.0,
+        "halted": null,
+        "name": "SF/NYC highs + rain 10%/city",
+        "open_positions": 0,
+        "split": "sf_high 20%, nyc_high 20%, rain_lax 10% (OFF, in cash), rain_sfo 10% (OFF, in cash), rain_phl 10% (OFF, in cash), rain_nyc 10% (OFF, in cash), rain_mdw 10% (OFF, in cash), cash floor 10%",
+        "total_value": 50.0,
+        "withdrawn": 0.0
+      }
+    },
+    "markets_tracked": 0,
+    "metar": {
+      "KNYC": {
+        "lst_day": "2026-11-27",
+        "running_max_f": null
+      },
+      "KSFO": {
+        "lst_day": "2026-11-27",
+        "running_max_f": null
+      }
+    },
+    "pid": "<PID>",
+    "rain": {},
+    "rain_enabled": false,
+    "rest_requests": 0,
+    "ts": 1795820520.0,
+    "ws_connected": false,
+    "ws_enabled": false,
+    "ws_subscribed": []
+  },
+  "heartbeat_log_lines": [
+    [
+      "paper.engine",
+      "INFO",
+      "heartbeat book W: equity=$49.98 cash=$40.48 total=$49.98 open=2 | metar KSFO=64F KNYC=57F | rain KLAX:0.00in/dry:wait KSFO:0.00in/dry:holding #2 No KPHL:0.00in/dry:idle KNYC:0.08in/wet:holding #1 Yes KMDW:0.00in/dry:idle | ws=up subs=3 markets=5 reqs=3"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      "heartbeat book W: equity=$49.98 cash=$40.48 total=$49.98 open=2 HALTED | metar KSFO=n/a KNYC=n/a | rain KLAX:0.00in/dry:wait KSFO:0.00in/dry:holding #2 No KPHL:0.00in/dry:idle KNYC:0.08in/wet:holding #1 Yes KMDW:0.00in/dry:idle | ws=down subs=3 markets=5 reqs=3"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      "heartbeat book W: equity=$50.00 cash=$50.00 total=$50.00 open=0 | metar KSFO=n/a KNYC=n/a | rain OFF | ws=off subs=0 markets=0 reqs=0"
+    ]
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "logs": [
+    [
+      "paper.engine",
+      "INFO",
+      "initialised paper book W (SF/NYC highs + rain 10%/city) with $50.00"
+    ],
+    [
+      "paper",
+      "INFO",
+      "starting Polymarket US paper bot v3 (lock ok); mode=PAPER, websocket=off (REST polling)"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      "initialised paper book W (SF/NYC highs + rain 10%/city) with $50.00"
+    ],
+    [
+      "paper",
+      "INFO",
+      "starting Polymarket US paper bot v3 (lock ok); mode=PAPER, websocket=off (REST polling)"
+    ],
+    [
+      "paper",
+      "INFO",
+      "starting Polymarket US paper bot v3 (lock ok); mode=PAPER, websocket=off (REST polling)"
+    ]
+  ],
+  "rc": [
+    0,
+    0,
+    0
+  ],
+  "slack": [
+    {
+      "dry_run": false,
+      "text": ":rocket: Paper bot v3 started with a fresh $50 paper book (PAPER ONLY, no real orders). Split: SF high 20%, NYC high 20%, rain 10% per city, at least 10% cash. Highs: No only, 90-97¢, model + METAR running max. Rain: R1 Yes-lock / R2 dry-day No. Same-day halt after a loss; half-HWM monthly withdrawals."
+    },
+    {
+      "dry_run": false,
+      "text": ":arrows_counterclockwise: Paper bot restarted after 25 min without a heartbeat (PC asleep/off or crash)."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+"""SQLite persistence (survives restarts). Schema v3 (strategy v3: weather + rain; rain_gates table and trades.gates added 2026-11-26)."""
+from __future__ import annotations
+
+import json
+import sqlite3
+import threading
+import time
+from collections.abc import Sequence
+from pathlib import Path
+from typing import Any
+
+from .config import DATA_DIR
+
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS state (key TEXT PRIMARY KEY, value TEXT);
+CREATE TABLE IF NOT EXISTS markets (
+  slug TEXT PRIMARY KEY, sleeve TEXT, series_id INTEGER, event_slug TEXT, market_id TEXT,
+  question TEXT, title TEXT, category TEXT, fee_coef REAL, window_start REAL, window_end REAL, status TEXT,
+  first_seen REAL, last_seen REAL);
+CREATE TABLE IF NOT EXISTS signals (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, book TEXT, ts REAL, sleeve TEXT, slug TEXT, side TEXT,
+  best_ask REAL, best_bid REAL, vwap REAL, contracts INTEGER, action TEXT, reason TEXT, book_source TEXT);
+CREATE TABLE IF NOT EXISTS trades (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, book TEXT, sleeve TEXT, slug TEXT, event_slug TEXT, question TEXT, title TEXT,
+  side TEXT, side_label TEXT, entry_ts REAL, window_end REAL,
+  contracts INTEGER, vwap REAL, best_ask REAL, best_bid REAL, mid REAL, spread REAL,
+  cost REAL, fee REAL, fee_gross REAL, fee_coef REAL, levels TEXT, stake REAL, equity_at_entry REAL, book_source TEXT,
+  official_high REAL, cli_product TEXT, cli_issued REAL,
+  status TEXT DEFAULT 'OPEN', provisional TEXT,
+  settle_ts REAL, settlement REAL, payout REAL, proceeds REAL, pnl REAL);
+CREATE TABLE IF NOT EXISTS settlements (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, book TEXT, trade_id INTEGER, slug TEXT, ts REAL,
+  settlement_long REAL, payout_per_contract REAL, proceeds REAL, pnl REAL, won INTEGER);
+CREATE TABLE IF NOT EXISTS halts (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, book TEXT, et_date TEXT, ts REAL, trade_id INTEGER, reason TEXT);
+CREATE TABLE IF NOT EXISTS equity_snapshots (
+  book TEXT, ts REAL, cash REAL, open_cost REAL, equity REAL, withdrawn REAL, total_value REAL,
+  peak_total REAL, drawdown REAL, open_positions INTEGER, ws_connected INTEGER, requests INTEGER);
+CREATE TABLE IF NOT EXISTS withdrawals (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, book TEXT, ts REAL, month TEXT, total_value REAL, hwm_before REAL,
+  new_profit REAL, amount REAL, capped INTEGER, cash_after REAL, note TEXT);
+CREATE TABLE IF NOT EXISTS rain_gates (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, ts REAL, sleeve TEXT, event_slug TEXT, rule TEXT, status TEXT, detail TEXT,
+  gates TEXT);
+CREATE INDEX IF NOT EXISTS ix_markets_sleeve ON markets(sleeve, window_end);
+CREATE INDEX IF NOT EXISTS ix_trades_book_status ON trades(book, status);
+"""
+
+_SCHEMA_MIGRATIONS = (
+    ("markets", "fee_coef", "REAL"),
+    ("trades", "fee_coef", "REAL"),
+    ("trades", "p_model", "REAL"),
+    ("trades", "model_note", "TEXT"),
+    ("trades", "gates", "TEXT"),
+)
+_UPSERT_STATE_SQL = (
+    "INSERT INTO state(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value"
+)
+
+
+class DB:
+    """Thread-safe SQLite WAL persistence wrapper for schema v3."""
+
+    def __init__(self, path: Path = DATA_DIR / "paper.db") -> None:
+        self.path = path
+        self.conn = sqlite3.connect(str(path), check_same_thread=False, timeout=30)
+        self.conn.row_factory = sqlite3.Row
+        self.conn.execute("PRAGMA journal_mode=WAL")
+        self.lock = threading.Lock()
+        self._init_schema()
+
+    def _init_schema(self) -> None:
+        with self.lock:
+            ver: str | None = None
+            try:
+                row = self.conn.execute("SELECT value FROM state WHERE key='schema_version'").fetchone()
+                ver = row[0] if row else None
+            except sqlite3.OperationalError:
+                pass
+            if ver is not None and ver not in ("3", '"3"'):
+                raise RuntimeError(
+                    f"{self.path} is an old (schema {ver}) oil/gas database. Archive it and start fresh."
+                )
+            self.conn.executescript(SCHEMA)
+            for table, col, col_type in _SCHEMA_MIGRATIONS:
+                existing_cols = [r[1] for r in self.conn.execute(f"PRAGMA table_info({table})")]
+                if col not in existing_cols:
+                    self.conn.execute(f"ALTER TABLE {table} ADD COLUMN {col} {col_type}")
+            self.conn.execute("INSERT OR REPLACE INTO state(key,value) VALUES('schema_version','3')")
+            self.conn.commit()
+
+    def q(self, sql: str, args: Sequence[Any] = ()) -> list[sqlite3.Row]:
+        """Run a read query and return all resulting rows."""
+        with self.lock:
+            return self.conn.execute(sql, args).fetchall()
+
+    def x(self, sql: str, args: Sequence[Any] = ()) -> int:
+        """Execute a write statement, commit, and return ``lastrowid``."""
+        with self.lock:
+            cur = self.conn.execute(sql, args)
+            self.conn.commit()
+            return cur.lastrowid
+
+    # ---- key/value state ----
+    def get(self, key: str, default: Any = None) -> Any:
+        """Read a JSON-encoded value from the ``state`` table, or ``default`` if missing."""
+        rows = self.q("SELECT value FROM state WHERE key=?", (key,))
+        return json.loads(rows[0]["value"]) if rows else default
+
+    def set(self, key: str, value: Any) -> None:
+        """Upsert a single JSON-encoded key/value pair into ``state``."""
+        self.x(_UPSERT_STATE_SQL, (key, json.dumps(value)))
+
+    def set_many(self, items: dict[str, Any]) -> None:
+        """Atomically upsert multiple JSON-encoded key/value pairs into ``state``."""
+        with self.lock:
+            for key, val in items.items():
+                self.conn.execute(_UPSERT_STATE_SQL, (key, json.dumps(val)))
+            self.conn.commit()
+
+    # ---- markets ----
+    def upsert_market(self, m: dict[str, Any]) -> None:
+        """Insert or update a discovered market row."""
+        now = time.time()
+        self.x(
+            """INSERT INTO markets(slug,sleeve,series_id,event_slug,market_id,question,title,category,fee_coef,
+                                   window_start,window_end,status,first_seen,last_seen)
+               VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+               ON CONFLICT(slug) DO UPDATE SET status=excluded.status, last_seen=excluded.last_seen,
+                 window_end=excluded.window_end, window_start=excluded.window_start, title=excluded.title,
+                 fee_coef=excluded.fee_coef""",
+            (
+                m["slug"],
+                m["sleeve"],
+                m.get("series_id"),
+                m.get("event_slug"),
+                m.get("market_id"),
+                m.get("question"),
+                m.get("title"),
+                m.get("category"),
+                m.get("fee_coef"),
+                m.get("window_start"),
+                m["window_end"],
+                m.get("status"),
+                now,
+                now,
+            ),
+        )
+
+    def open_trades(self, book: str | None = None) -> list[sqlite3.Row]:
+        """Return OPEN trade rows ordered by ``entry_ts``, optionally filtered by ``book``."""
+        if book is None:
+            return self.q("SELECT * FROM trades WHERE status='OPEN' ORDER BY entry_ts")
+        return self.q("SELECT * FROM trades WHERE status='OPEN' AND book=? ORDER BY entry_ts", (book,))

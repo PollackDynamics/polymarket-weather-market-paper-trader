@@ -1,0 +1,1692 @@
+{
+  "cases": {
+    "g1_before_12": {
+      "detail": "R2 starts 12:00 LST (now 11.99)",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lst_hr": 11.99,
+        "metar_age_min": 66.4,
+        "metar_n": 11,
+        "metar_source": "aviationweather.gov METAR",
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "outside_window",
+      "w1": null
+    },
+    "g2_wet_p_group": {
+      "detail": "R2: precip/trace in a METAR today",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.05,
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 13,
+        "metar_source": "aviationweather.gov METAR",
+        "rule": "R2",
+        "wet_today": true
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "skip",
+      "w1": null
+    },
+    "g2_wet_rmk_began": {
+      "detail": "R2: precip/trace in a METAR today",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 13,
+        "metar_source": "aviationweather.gov METAR",
+        "rule": "R2",
+        "wet_today": true
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "skip",
+      "w1": null
+    },
+    "g2_wet_trace": {
+      "detail": "R2: precip/trace in a METAR today",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 13,
+        "metar_source": "aviationweather.gov METAR",
+        "rule": "R2",
+        "wet_today": true
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "skip",
+      "w1": null
+    },
+    "g2_wet_wx_code": {
+      "detail": "R2: precip/trace in a METAR today",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 13,
+        "metar_source": "aviationweather.gov METAR",
+        "rule": "R2",
+        "wet_today": true
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "skip",
+      "w1": null
+    },
+    "g3_p_model_high": {
+      "detail": "R2: p(Yes) 1.50% > 1%",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "p_model": 0.015,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "skip",
+      "w1": null
+    },
+    "g4_neighbor_wet": {
+      "detail": "R2: neighbour wet today (KSMO)",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": true
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "skip",
+      "w1": null
+    },
+    "g4_neighbors_none": {
+      "detail": "R2: no neighbour METARs today",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "neighbors_wet": {},
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "wait_obs",
+      "w1": null
+    },
+    "g5_lamp_age_2h_edge_ok": {
+      "detail": "R2 No @ 95c",
+      "event": "rain-daily-2026-11-27",
+      "info": {
+        "gates": {
+          "day": "2026-11-27",
+          "ev": 0.04746250000000002,
+          "in_day_precip_in": 0.0,
+          "lamp": {
+            "age_h": 2.0,
+            "max_ppo": 0,
+            "n": 11,
+            "run_utc": "2026-11-27T19:00:00+00:00"
+          },
+          "lst_hr": 13.0,
+          "metar_age_min": 67.0,
+          "metar_n": 12,
+          "metar_source": "aviationweather.gov METAR",
+          "nbm": {
+            "age_h": 12.0,
+            "max_p06": 5.0,
+            "n": 2
+          },
+          "neighbors_wet": {
+            "KHHR": false,
+            "KLGB": false,
+            "KSMO": false
+          },
+          "no_ask": 0.95,
+          "nws_hourly": {
+            "age_h": 6.0,
+            "max_pop": 5.0,
+            "n": 11
+          },
+          "p_model": 0.00097,
+          "rule": "R2",
+          "wet_today": false
+        },
+        "note": "R2 KLAX dry today (METAR + 3 neighbours), LAMP 0% (2.0 h old), NWS hourly max 5%, NBM max 5%, p(Yes)=0.10%, EV 4.75c",
+        "p": 0.00097,
+        "rule": "R2 dry-day No"
+      },
+      "options": [
+        {
+          "ask": 0.95,
+          "side": "down",
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "source": "rest"
+        }
+      ],
+      "rain": {
+        "day": "2026-11-27",
+        "ev": 0.04746250000000002,
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 2.0,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T19:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "nbm": {
+          "age_h": 12.0,
+          "max_p06": 5.0,
+          "n": 2
+        },
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "no_ask": 0.95,
+        "nws_hourly": {
+          "age_h": 6.0,
+          "max_pop": 5.0,
+          "n": 11
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": 0.95,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "signal",
+      "w1": null
+    },
+    "g5_lamp_age_stale": {
+      "detail": "R2: LAMP run 2.01 h old (> 2 h)",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 2.01,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T18:59:24+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "wait",
+      "w1": null
+    },
+    "g5_lamp_err": {
+      "detail": "R2: LAMP fetch failed (ConnectionError)",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "wait",
+      "w1": null
+    },
+    "g5_lamp_incomplete_cover": {
+      "detail": "R2: LAMP does not cover the rest of the day",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 0,
+          "n": 4,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "wait",
+      "w1": null
+    },
+    "g5_lamp_none_ppo": {
+      "detail": "R2: LAMP does not cover the rest of the day",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "wait",
+      "w1": null
+    },
+    "g5_lamp_ppo_1pct": {
+      "detail": "R2: LAMP PoP 1% > 0",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 1.0,
+          "n": 11,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "skip",
+      "w1": null
+    },
+    "g6_nws_age_stale": {
+      "detail": "R2: NWS hourly forecast 6.0 h old",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "nws_hourly": {
+          "age_h": 6.01,
+          "max_pop": 5.0,
+          "n": 11
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "wait",
+      "w1": null
+    },
+    "g6_nws_err": {
+      "detail": "R2: NWS hourly fetch failed (TimeoutError)",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "wait",
+      "w1": null
+    },
+    "g6_nws_no_periods": {
+      "detail": "R2: NWS hourly has no periods for the rest of the day",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "nws_hourly": {
+          "age_h": 6.0,
+          "max_pop": null,
+          "n": 0
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "wait",
+      "w1": null
+    },
+    "g6_nws_pop_6pct": {
+      "detail": "R2: NWS hourly PoP 6% > 5%",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "nws_hourly": {
+          "age_h": 6.0,
+          "max_pop": 6.0,
+          "n": 11
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "skip",
+      "w1": null
+    },
+    "g7_nbm_age_stale": {
+      "detail": "R2: NBM unavailable/stale (12.0 h)",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "nbm": {
+          "age_h": 12.01,
+          "max_p06": 5.0,
+          "n": 2
+        },
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "nws_hourly": {
+          "age_h": 6.0,
+          "max_pop": 5.0,
+          "n": 11
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "wait",
+      "w1": null
+    },
+    "g7_nbm_empty": {
+      "detail": "R2: NBM unavailable/stale (1.0 h)",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "nbm": {
+          "age_h": 1.0,
+          "max_p06": null,
+          "n": 0
+        },
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "nws_hourly": {
+          "age_h": 6.0,
+          "max_pop": 5.0,
+          "n": 11
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "wait",
+      "w1": null
+    },
+    "g7_nbm_err": {
+      "detail": "R2: NBM fetch failed (ConnectionError)",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "nws_hourly": {
+          "age_h": 6.0,
+          "max_pop": 5.0,
+          "n": 11
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "wait",
+      "w1": null
+    },
+    "g7_nbm_p06_6pct": {
+      "detail": "R2: NBM PoP 6% > 5%",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "nbm": {
+          "age_h": 1.0,
+          "max_p06": 6.0,
+          "n": 1
+        },
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "nws_hourly": {
+          "age_h": 6.0,
+          "max_pop": 5.0,
+          "n": 11
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "skip",
+      "w1": null
+    },
+    "g8_ask_0.8999": {
+      "detail": "R2 armed: No ask 0.8999 not in 90-97c",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "nbm": {
+          "age_h": 12.0,
+          "max_p06": 5.0,
+          "n": 2
+        },
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "no_ask": 0.8999,
+        "nws_hourly": {
+          "age_h": 6.0,
+          "max_pop": 5.0,
+          "n": 11
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": 0.8999,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "no_price",
+      "w1": null
+    },
+    "g8_ask_0.9701": {
+      "detail": "R2 armed: No ask 0.9701 not in 90-97c",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "nbm": {
+          "age_h": 12.0,
+          "max_p06": 5.0,
+          "n": 2
+        },
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "no_ask": 0.9701,
+        "nws_hourly": {
+          "age_h": 6.0,
+          "max_pop": 5.0,
+          "n": 11
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": 0.9701,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "no_price",
+      "w1": null
+    },
+    "g8_ask_none": {
+      "detail": "R2 armed: No ask None not in 90-97c",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "nbm": {
+          "age_h": 12.0,
+          "max_p06": 5.0,
+          "n": 2
+        },
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "no_ask": null,
+        "nws_hourly": {
+          "age_h": 6.0,
+          "max_pop": 5.0,
+          "n": 11
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": null,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "no_price",
+      "w1": null
+    },
+    "g8_ev_nonpositive": {
+      "detail": "R2 armed: EV -0.05c <= 0 at 100c",
+      "event": "rain-daily-2026-11-27",
+      "info": null,
+      "options": [],
+      "rain": {
+        "day": "2026-11-27",
+        "ev": -0.00048649175000007965,
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "nbm": {
+          "age_h": 12.0,
+          "max_p06": 5.0,
+          "n": 2
+        },
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "no_ask": 0.9995,
+        "nws_hourly": {
+          "age_h": 6.0,
+          "max_pop": 5.0,
+          "n": 11
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": 0.9995,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "no_price",
+      "w1": null
+    },
+    "g8_pass_signal": {
+      "detail": "R2 No @ 95c",
+      "event": "rain-daily-2026-11-27",
+      "info": {
+        "gates": {
+          "day": "2026-11-27",
+          "ev": 0.04746250000000002,
+          "in_day_precip_in": 0.0,
+          "lamp": {
+            "age_h": 1.0,
+            "max_ppo": 0,
+            "n": 11,
+            "run_utc": "2026-11-27T20:00:00+00:00"
+          },
+          "lst_hr": 13.0,
+          "metar_age_min": 67.0,
+          "metar_n": 12,
+          "metar_source": "aviationweather.gov METAR",
+          "nbm": {
+            "age_h": 12.0,
+            "max_p06": 5.0,
+            "n": 2
+          },
+          "neighbors_wet": {
+            "KHHR": false,
+            "KLGB": false,
+            "KSMO": false
+          },
+          "no_ask": 0.95,
+          "nws_hourly": {
+            "age_h": 6.0,
+            "max_pop": 5.0,
+            "n": 11
+          },
+          "p_model": 0.00097,
+          "rule": "R2",
+          "wet_today": false
+        },
+        "note": "R2 KLAX dry today (METAR + 3 neighbours), LAMP 0% (1.0 h old), NWS hourly max 5%, NBM max 5%, p(Yes)=0.10%, EV 4.75c",
+        "p": 0.00097,
+        "rule": "R2 dry-day No"
+      },
+      "options": [
+        {
+          "ask": 0.95,
+          "side": "down",
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "source": "rest"
+        }
+      ],
+      "rain": {
+        "day": "2026-11-27",
+        "ev": 0.04746250000000002,
+        "in_day_precip_in": 0.0,
+        "lamp": {
+          "age_h": 1.0,
+          "max_ppo": 0,
+          "n": 11,
+          "run_utc": "2026-11-27T20:00:00+00:00"
+        },
+        "lst_hr": 13.0,
+        "metar_age_min": 67.0,
+        "metar_n": 12,
+        "metar_source": "aviationweather.gov METAR",
+        "nbm": {
+          "age_h": 12.0,
+          "max_p06": 5.0,
+          "n": 2
+        },
+        "neighbors_wet": {
+          "KHHR": false,
+          "KLGB": false,
+          "KSMO": false
+        },
+        "no_ask": 0.95,
+        "nws_hourly": {
+          "age_h": 6.0,
+          "max_pop": 5.0,
+          "n": 11
+        },
+        "p_model": 0.00097,
+        "rule": "R2",
+        "wet_today": false
+      },
+      "rows": [
+        {
+          "bin": "",
+          "down": 0.95,
+          "ev": null,
+          "n": null,
+          "note": null,
+          "p": null,
+          "ruled_out": false,
+          "slug": "raincli-rain-daily-2026-11-27-klax",
+          "up": null
+        }
+      ],
+      "status": "signal",
+      "w1": null
+    }
+  },
+  "db": {
+    "equity_snapshots": [],
+    "halts": [],
+    "markets": [
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795813200.0,
+        "last_seen": 1795813200.0,
+        "market_id": "2000",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_lax",
+        "slug": "raincli-rain-daily-2026-11-27-klax",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "Los Angeles",
+        "window_end": 1795852800.0,
+        "window_start": 1795766400.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795813200.0,
+        "last_seen": 1795813200.0,
+        "market_id": "2004",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_mdw",
+        "slug": "raincli-rain-daily-2026-11-27-kmdw",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "Chicago",
+        "window_end": 1795845600.0,
+        "window_start": 1795759200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795813200.0,
+        "last_seen": 1795813200.0,
+        "market_id": "2003",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_nyc",
+        "slug": "raincli-rain-daily-2026-11-27-knyc",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "New York",
+        "window_end": 1795842000.0,
+        "window_start": 1795755600.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795813200.0,
+        "last_seen": 1795813200.0,
+        "market_id": "2002",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_phl",
+        "slug": "raincli-rain-daily-2026-11-27-kphl",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "Philadelphia",
+        "window_end": 1795842000.0,
+        "window_start": 1795755600.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "rain-daily-2026-11-27",
+        "fee_coef": 0.11,
+        "first_seen": 1795813200.0,
+        "last_seen": 1795813200.0,
+        "market_id": "2001",
+        "question": "Where will it rain on 2026-11-27?",
+        "series_id": 582,
+        "sleeve": "rain_sfo",
+        "slug": "raincli-rain-daily-2026-11-27-ksfo",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "San Francisco",
+        "window_end": 1795852800.0,
+        "window_start": 1795766400.0
+      }
+    ],
+    "rain_gates": [
+      {
+        "detail": "R2 starts 12:00 LST (now 11.99)",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 11.99, \"metar_n\": 11, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 66.4, \"in_day_precip_in\": 0.0, \"wet_today\": false, \"rule\": \"R2\"}",
+        "id": 1,
+        "rule": "R2",
+        "sleeve": "rain_lax",
+        "status": "outside_window",
+        "ts": 1795809564.0
+      },
+      {
+        "detail": "R2: precip/trace in a METAR today",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 13, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 67.0, \"in_day_precip_in\": 0.05, \"wet_today\": true, \"rule\": \"R2\"}",
+        "id": 2,
+        "rule": "R2",
+        "sleeve": "rain_lax",
+        "status": "skip",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "R2: no neighbour METARs today",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 12, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 67.0, \"in_day_precip_in\": 0.0, \"wet_today\": false, \"rule\": \"R2\", \"p_model\": 0.00097, \"neighbors_wet\": {}}",
+        "id": 3,
+        "rule": "R2",
+        "sleeve": "rain_lax",
+        "status": "wait_obs",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "R2: neighbour wet today (KSMO)",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 12, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 67.0, \"in_day_precip_in\": 0.0, \"wet_today\": false, \"rule\": \"R2\", \"p_model\": 0.00097, \"neighbors_wet\": {\"KSMO\": true, \"KHHR\": false, \"KLGB\": false}}",
+        "id": 4,
+        "rule": "R2",
+        "sleeve": "rain_lax",
+        "status": "skip",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "R2: LAMP fetch failed (ConnectionError)",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 12, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 67.0, \"in_day_precip_in\": 0.0, \"wet_today\": false, \"rule\": \"R2\", \"p_model\": 0.00097, \"neighbors_wet\": {\"KSMO\": false, \"KHHR\": false, \"KLGB\": false}}",
+        "id": 5,
+        "rule": "R2",
+        "sleeve": "rain_lax",
+        "status": "wait",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "R2 No @ 95c",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 12, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 67.0, \"in_day_precip_in\": 0.0, \"wet_today\": false, \"rule\": \"R2\", \"p_model\": 0.00097, \"neighbors_wet\": {\"KSMO\": false, \"KHHR\": false, \"KLGB\": false}, \"lamp\": {\"run_utc\": \"2026-11-27T19:00:00+00:00\", \"age_h\": 2.0, \"max_ppo\": 0, \"n\": 11}, \"nws_hourly\": {\"age_h\": 6.0, \"max_pop\": 5.0, \"n\": 11}, \"nbm\": {\"age_h\": 12.0, \"max_p06\": 5.0, \"n\": 2}, \"no_ask\": 0.95, \"ev\": 0.04746250000000002}",
+        "id": 6,
+        "rule": "R2",
+        "sleeve": "rain_lax",
+        "status": "signal",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "R2: LAMP does not cover the rest of the day",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 12, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 67.0, \"in_day_precip_in\": 0.0, \"wet_today\": false, \"rule\": \"R2\", \"p_model\": 0.00097, \"neighbors_wet\": {\"KSMO\": false, \"KHHR\": false, \"KLGB\": false}, \"lamp\": {\"run_utc\": \"2026-11-27T20:00:00+00:00\", \"age_h\": 1.0, \"max_ppo\": 0, \"n\": 4}}",
+        "id": 7,
+        "rule": "R2",
+        "sleeve": "rain_lax",
+        "status": "wait",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "R2: LAMP PoP 1% > 0",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 12, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 67.0, \"in_day_precip_in\": 0.0, \"wet_today\": false, \"rule\": \"R2\", \"p_model\": 0.00097, \"neighbors_wet\": {\"KSMO\": false, \"KHHR\": false, \"KLGB\": false}, \"lamp\": {\"run_utc\": \"2026-11-27T20:00:00+00:00\", \"age_h\": 1.0, \"max_ppo\": 1.0, \"n\": 11}}",
+        "id": 8,
+        "rule": "R2",
+        "sleeve": "rain_lax",
+        "status": "skip",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "R2: NWS hourly fetch failed (TimeoutError)",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 12, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 67.0, \"in_day_precip_in\": 0.0, \"wet_today\": false, \"rule\": \"R2\", \"p_model\": 0.00097, \"neighbors_wet\": {\"KSMO\": false, \"KHHR\": false, \"KLGB\": false}, \"lamp\": {\"run_utc\": \"2026-11-27T20:00:00+00:00\", \"age_h\": 1.0, \"max_ppo\": 0, \"n\": 11}}",
+        "id": 9,
+        "rule": "R2",
+        "sleeve": "rain_lax",
+        "status": "wait",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "R2: NWS hourly PoP 6% > 5%",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 12, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 67.0, \"in_day_precip_in\": 0.0, \"wet_today\": false, \"rule\": \"R2\", \"p_model\": 0.00097, \"neighbors_wet\": {\"KSMO\": false, \"KHHR\": false, \"KLGB\": false}, \"lamp\": {\"run_utc\": \"2026-11-27T20:00:00+00:00\", \"age_h\": 1.0, \"max_ppo\": 0, \"n\": 11}, \"nws_hourly\": {\"age_h\": 6.0, \"max_pop\": 6.0, \"n\": 11}}",
+        "id": 10,
+        "rule": "R2",
+        "sleeve": "rain_lax",
+        "status": "skip",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "R2: NBM fetch failed (ConnectionError)",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 12, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 67.0, \"in_day_precip_in\": 0.0, \"wet_today\": false, \"rule\": \"R2\", \"p_model\": 0.00097, \"neighbors_wet\": {\"KSMO\": false, \"KHHR\": false, \"KLGB\": false}, \"lamp\": {\"run_utc\": \"2026-11-27T20:00:00+00:00\", \"age_h\": 1.0, \"max_ppo\": 0, \"n\": 11}, \"nws_hourly\": {\"age_h\": 6.0, \"max_pop\": 5.0, \"n\": 11}}",
+        "id": 11,
+        "rule": "R2",
+        "sleeve": "rain_lax",
+        "status": "wait",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "R2: NBM PoP 6% > 5%",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 12, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 67.0, \"in_day_precip_in\": 0.0, \"wet_today\": false, \"rule\": \"R2\", \"p_model\": 0.00097, \"neighbors_wet\": {\"KSMO\": false, \"KHHR\": false, \"KLGB\": false}, \"lamp\": {\"run_utc\": \"2026-11-27T20:00:00+00:00\", \"age_h\": 1.0, \"max_ppo\": 0, \"n\": 11}, \"nws_hourly\": {\"age_h\": 6.0, \"max_pop\": 5.0, \"n\": 11}, \"nbm\": {\"age_h\": 1.0, \"max_p06\": 6.0, \"n\": 1}}",
+        "id": 12,
+        "rule": "R2",
+        "sleeve": "rain_lax",
+        "status": "skip",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "R2 armed: No ask 0.8999 not in 90-97c",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 12, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 67.0, \"in_day_precip_in\": 0.0, \"wet_today\": false, \"rule\": \"R2\", \"p_model\": 0.00097, \"neighbors_wet\": {\"KSMO\": false, \"KHHR\": false, \"KLGB\": false}, \"lamp\": {\"run_utc\": \"2026-11-27T20:00:00+00:00\", \"age_h\": 1.0, \"max_ppo\": 0, \"n\": 11}, \"nws_hourly\": {\"age_h\": 6.0, \"max_pop\": 5.0, \"n\": 11}, \"nbm\": {\"age_h\": 12.0, \"max_p06\": 5.0, \"n\": 2}, \"no_ask\": 0.8999}",
+        "id": 13,
+        "rule": "R2",
+        "sleeve": "rain_lax",
+        "status": "no_price",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "R2 No @ 95c",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 12, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 67.0, \"in_day_precip_in\": 0.0, \"wet_today\": false, \"rule\": \"R2\", \"p_model\": 0.00097, \"neighbors_wet\": {\"KSMO\": false, \"KHHR\": false, \"KLGB\": false}, \"lamp\": {\"run_utc\": \"2026-11-27T20:00:00+00:00\", \"age_h\": 1.0, \"max_ppo\": 0, \"n\": 11}, \"nws_hourly\": {\"age_h\": 6.0, \"max_pop\": 5.0, \"n\": 11}, \"nbm\": {\"age_h\": 12.0, \"max_p06\": 5.0, \"n\": 2}, \"no_ask\": 0.95, \"ev\": 0.04746250000000002}",
+        "id": 14,
+        "rule": "R2",
+        "sleeve": "rain_lax",
+        "status": "signal",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "R2 No @ 95c",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 12, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 67.0, \"in_day_precip_in\": 0.0, \"wet_today\": false, \"rule\": \"R2\", \"p_model\": 0.00097, \"neighbors_wet\": {\"KSMO\": false, \"KHHR\": false, \"KLGB\": false}, \"lamp\": {\"run_utc\": \"2026-11-27T20:00:00+00:00\", \"age_h\": 1.0, \"max_ppo\": 0, \"n\": 11}, \"nws_hourly\": {\"age_h\": 6.0, \"max_pop\": 5.0, \"n\": 11}, \"nbm\": {\"age_h\": 12.0, \"max_p06\": 5.0, \"n\": 2}, \"no_ask\": 0.95, \"ev\": 0.04746250000000002}",
+        "id": 15,
+        "rule": "R2",
+        "sleeve": "rain_lax",
+        "status": "signal",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "no usable KSFO METAR yet for 2026-11-27 (LST)",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 0, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": null, \"in_day_precip_in\": 0.0, \"wet_today\": false}",
+        "id": 16,
+        "rule": "-",
+        "sleeve": "rain_sfo",
+        "status": "wait_obs",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "no usable KPHL METAR yet for 2026-11-27 (LST)",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 16.0, \"metar_n\": 0, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": null, \"in_day_precip_in\": 0.0, \"wet_today\": false}",
+        "id": 17,
+        "rule": "-",
+        "sleeve": "rain_phl",
+        "status": "wait_obs",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "no usable KNYC METAR yet for 2026-11-27 (LST)",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 16.0, \"metar_n\": 0, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": null, \"in_day_precip_in\": 0.0, \"wet_today\": false}",
+        "id": 18,
+        "rule": "-",
+        "sleeve": "rain_nyc",
+        "status": "wait_obs",
+        "ts": 1795813200.0
+      },
+      {
+        "detail": "no usable KMDW METAR yet for 2026-11-27 (LST)",
+        "event_slug": "rain-daily-2026-11-27",
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 15.0, \"metar_n\": 0, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": null, \"in_day_precip_in\": 0.0, \"wet_today\": false}",
+        "id": 19,
+        "rule": "-",
+        "sleeve": "rain_mdw",
+        "status": "wait_obs",
+        "ts": 1795813200.0
+      }
+    ],
+    "settlements": [],
+    "signals": [
+      {
+        "action": "ENTER",
+        "best_ask": 0.95,
+        "best_bid": 0.93,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 5,
+        "id": 1,
+        "reason": "taker",
+        "side": "down",
+        "sleeve": "rain_lax",
+        "slug": "raincli-rain-daily-2026-11-27-klax",
+        "ts": 1795813200.0,
+        "vwap": 0.95
+      },
+      {
+        "action": "WAIT",
+        "best_ask": null,
+        "best_bid": null,
+        "book": "W",
+        "book_source": "-",
+        "contracts": 0,
+        "id": 2,
+        "reason": "wait_obs: no usable KSFO METAR yet for 2026-11-27 (LST)",
+        "side": "-",
+        "sleeve": "rain_sfo",
+        "slug": "rain-daily-2026-11-27",
+        "ts": 1795813200.0,
+        "vwap": null
+      }
+    ],
+    "state": [
+      {
+        "key": "book.W.cash",
+        "value": "45.241"
+      },
+      {
+        "key": "book.W.hwm",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.last_withdraw_month",
+        "value": "\"2026-11\""
+      },
+      {
+        "key": "book.W.peak_total",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_equity",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_ts",
+        "value": "1795813200.0"
+      },
+      {
+        "key": "book.W.withdrawn",
+        "value": "0.0"
+      },
+      {
+        "key": "schema_version",
+        "value": "3"
+      }
+    ],
+    "trades": [
+      {
+        "best_ask": 0.95,
+        "best_bid": 0.93,
+        "book": "W",
+        "book_source": "rest",
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 5,
+        "cost": 4.75,
+        "entry_ts": 1795813200.0,
+        "equity_at_entry": 50.0,
+        "event_slug": "rain-daily-2026-11-27",
+        "fee": 0.009,
+        "fee_coef": 0.11,
+        "fee_gross": 0.03,
+        "gates": "{\"day\": \"2026-11-27\", \"lst_hr\": 13.0, \"metar_n\": 12, \"metar_source\": \"aviationweather.gov METAR\", \"metar_age_min\": 67.0, \"in_day_precip_in\": 0.0, \"wet_today\": false, \"rule\": \"R2\", \"p_model\": 0.00097, \"neighbors_wet\": {\"KSMO\": false, \"KHHR\": false, \"KLGB\": false}, \"lamp\": {\"run_utc\": \"2026-11-27T20:00:00+00:00\", \"age_h\": 1.0, \"max_ppo\": 0, \"n\": 11}, \"nws_hourly\": {\"age_h\": 6.0, \"max_pop\": 5.0, \"n\": 11}, \"nbm\": {\"age_h\": 12.0, \"max_p06\": 5.0, \"n\": 2}, \"no_ask\": 0.95, \"ev\": 0.04746250000000002}",
+        "id": 1,
+        "levels": "[[0.95, 5]]",
+        "mid": 0.94,
+        "model_note": "R2 KLAX dry today (METAR + 3 neighbours), LAMP 0% (1.0 h old), NWS hourly max 5%, NBM max 5%, p(Yes)=0.10%, EV 4.75c",
+        "official_high": null,
+        "p_model": 0.00097,
+        "payout": null,
+        "pnl": null,
+        "proceeds": null,
+        "provisional": null,
+        "question": "Where will it rain on 2026-11-27?",
+        "settle_ts": null,
+        "settlement": null,
+        "side": "down",
+        "side_label": "No",
+        "sleeve": "rain_lax",
+        "slug": "raincli-rain-daily-2026-11-27-klax",
+        "spread": 0.019999999999999907,
+        "stake": 5.0,
+        "status": "OPEN",
+        "title": "Los Angeles",
+        "vwap": 0.95,
+        "window_end": 1795852800.0
+      }
+    ],
+    "withdrawals": []
+  },
+  "logs": [
+    [
+      "paper.engine",
+      "INFO",
+      "initialised paper book W (SF/NYC highs + rain 10%/city) with $50.00"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      ":large_green_circle: [Book W] PAPER BUY #1 LA rain (KLAX) (rain-daily-2026-11-27): No (R2 dry-day No) Los Angeles 5 @ 95.0¢ ($4.75 + $0.01 fee, θ 0.11); R2 KLAX dry today (METAR + 3 neighbours), LAMP 0% (1.0 h old), NWS hourly max 5%, NBM max 5%, p(Yes)=0.10%, EV 4.75c, 660 min to close Sat Nov 28 3:00 AM ET"
+    ],
+    [
+      "paper.engine",
+      "INFO",
+      "signal book W rain_sfo rain-daily-2026-11-27 - ask=- -> WAIT (wait_obs: no usable KSFO METAR yet for 2026-11-27 (LST))"
+    ]
+  ],
+  "slack": [
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #1 LA rain (KLAX) (rain-daily-2026-11-27): No (R2 dry-day No) Los Angeles 5 @ 95.0¢ ($4.75 + $0.01 fee, θ 0.11); R2 KLAX dry today (METAR + 3 neighbours), LAMP 0% (1.0 h old), NWS hourly max 5%, NBM max 5%, p(Yes)=0.10%, EV 4.75c, 660 min to close Sat Nov 28 3:00 AM ET"
+    }
+  ]
+}

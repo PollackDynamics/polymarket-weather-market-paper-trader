@@ -1,0 +1,237 @@
+{
+  "banker": {
+    "0.005": 0.0,
+    "0.015": 0.02,
+    "0.025": 0.02,
+    "0.035": 0.04,
+    "0.045": 0.04,
+    "0.135": 0.14,
+    "0.145": 0.14
+  },
+  "db": {
+    "equity_snapshots": [],
+    "halts": [],
+    "markets": [
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2026-12-31",
+        "fee_coef": 0.11,
+        "first_seen": 1798747200.0,
+        "last_seen": 1798747200.0,
+        "market_id": "1000",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-12-31-b0",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "53 to 54",
+        "window_end": 1798779600.0,
+        "window_start": 1798729200.0
+      },
+      {
+        "category": "climate",
+        "event_slug": "temp-nychigh-2027-01-01",
+        "fee_coef": null,
+        "first_seen": 1798747200.0,
+        "last_seen": 1798747200.0,
+        "market_id": "1000",
+        "question": "Highest temperature in nyc",
+        "series_id": 35,
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2027-01-01-b0",
+        "status": "MARKET_STATUS_OPEN",
+        "title": "53 to 54",
+        "window_end": 1798866000.0,
+        "window_start": 1798815600.0
+      }
+    ],
+    "rain_gates": [],
+    "settlements": [],
+    "signals": [
+      {
+        "action": "ENTER",
+        "best_ask": 0.96,
+        "best_bid": 0.94,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 10,
+        "id": 1,
+        "reason": "taker",
+        "side": "down",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-12-31-b0",
+        "ts": 1798747200.0,
+        "vwap": 0.96
+      },
+      {
+        "action": "ENTER",
+        "best_ask": 0.96,
+        "best_bid": 0.94,
+        "book": "W",
+        "book_source": "rest",
+        "contracts": 10,
+        "id": 2,
+        "reason": "taker",
+        "side": "down",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2027-01-01-b0",
+        "ts": 1798833600.0,
+        "vwap": 0.96
+      }
+    ],
+    "state": [
+      {
+        "key": "book.W.cash",
+        "value": "30.748"
+      },
+      {
+        "key": "book.W.hwm",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.last_withdraw_month",
+        "value": "\"2026-12\""
+      },
+      {
+        "key": "book.W.peak_total",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_equity",
+        "value": "50.0"
+      },
+      {
+        "key": "book.W.start_ts",
+        "value": "1798747200.0"
+      },
+      {
+        "key": "book.W.withdrawn",
+        "value": "0.0"
+      },
+      {
+        "key": "schema_version",
+        "value": "3"
+      }
+    ],
+    "trades": [
+      {
+        "best_ask": 0.96,
+        "best_bid": 0.94,
+        "book": "W",
+        "book_source": "rest",
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 10,
+        "cost": 9.6,
+        "entry_ts": 1798747200.0,
+        "equity_at_entry": 50.0,
+        "event_slug": "temp-nychigh-2026-12-31",
+        "fee": 0.012,
+        "fee_coef": 0.11,
+        "fee_gross": 0.04,
+        "gates": null,
+        "id": 1,
+        "levels": "[[0.96, 10]]",
+        "mid": 0.95,
+        "model_note": "pre-sunset",
+        "official_high": null,
+        "p_model": 0.004,
+        "payout": null,
+        "pnl": null,
+        "proceeds": null,
+        "provisional": null,
+        "question": "Highest temperature in nyc",
+        "settle_ts": null,
+        "settlement": null,
+        "side": "down",
+        "side_label": "No",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2026-12-31-b0",
+        "spread": 0.020000000000000018,
+        "stake": 10.0,
+        "status": "OPEN",
+        "title": "53 to 54",
+        "vwap": 0.96,
+        "window_end": 1798779600.0
+      },
+      {
+        "best_ask": 0.96,
+        "best_bid": 0.94,
+        "book": "W",
+        "book_source": "rest",
+        "cli_issued": null,
+        "cli_product": null,
+        "contracts": 10,
+        "cost": 9.6,
+        "entry_ts": 1798833600.0,
+        "equity_at_entry": 49.988,
+        "event_slug": "temp-nychigh-2027-01-01",
+        "fee": 0.04,
+        "fee_coef": 0.095,
+        "fee_gross": 0.04,
+        "gates": null,
+        "id": 2,
+        "levels": "[[0.96, 10]]",
+        "mid": 0.95,
+        "model_note": "post-sunset",
+        "official_high": null,
+        "p_model": 0.004,
+        "payout": null,
+        "pnl": null,
+        "proceeds": null,
+        "provisional": null,
+        "question": "Highest temperature in nyc",
+        "settle_ts": null,
+        "settlement": null,
+        "side": "down",
+        "side_label": "No",
+        "sleeve": "nyc_high",
+        "slug": "tc-temp-nychigh-2027-01-01-b0",
+        "spread": 0.020000000000000018,
+        "stake": 9.9976,
+        "status": "OPEN",
+        "title": "53 to 54",
+        "vwap": 0.96,
+        "window_end": 1798866000.0
+      }
+    ],
+    "withdrawals": []
+  },
+  "direct_fees": {
+    "dec31_fallback_0.095": [
+      0.45,
+      0.135
+    ],
+    "dec31_theta_0.11": [
+      0.03,
+      0.009
+    ],
+    "jan01_fallback_0.095": [
+      0.45,
+      0.45
+    ],
+    "jan01_theta_0.11": [
+      0.03,
+      0.03
+    ]
+  },
+  "eval_ev_pre_vs_post": {
+    "ev_post": 0.03582429551451192,
+    "ev_pre": 0.03820509551451192
+  },
+  "slack": [
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #1 NYC daily high temp (temp-nychigh-2026-12-31): No on 53-54F 10 @ 96.0¢ ($9.60 + $0.01 fee, θ 0.11); pre-sunset, 540 min to close Fri Jan 1 12:00 AM ET"
+    },
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #2 NYC daily high temp (temp-nychigh-2027-01-01): No on 53-54F 10 @ 96.0¢ ($9.60 + $0.04 fee, θ 0.095); post-sunset, 540 min to close Sat Jan 2 12:00 AM ET"
+    }
+  ],
+  "thetas": {
+    "forced_fallback": 0.095,
+    "market": 0.11,
+    "missing": 0.095
+  }
+}

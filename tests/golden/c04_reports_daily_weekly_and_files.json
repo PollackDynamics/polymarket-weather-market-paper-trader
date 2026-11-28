@@ -1,0 +1,49 @@
+{
+  "daily_rain_off": "*Polymarket US paper bot: daily summary Thu Nov 26* (PAPER ONLY)\n*Book W: SF/NYC highs + rain 10%/city* (sf_high 20%, nyc_high 20%, rain_lax 10% (OFF, in cash), rain_sfo 10% (OFF, in cash), rain_phl 10% (OFF, in cash), rain_nyc 10% (OFF, in cash), rain_mdw 10% (OFF, in cash), cash floor 10%)\nToday: 0 entered, 0 settled (0W / 0L), realized $0.00\nEquity $50.00 (cash $50.00) · withdrawn $0.00 · total $50.00 (+0.0%) · drawdown 0.0%\nSleeves (today / since start, W-L): sf_high $0.00 / $0.00 (0-0); nyc_high $0.00 / $0.00 (0-0)\nOpen: none\nRain sleeves: OFF (rain_enabled = false)\n_Websocket off (no API key); prices via REST polling._",
+  "last_daily": "2026-11-26",
+  "last_weekly": "2026-11-26",
+  "slack": [
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #1 NYC daily high temp (temp-nychigh-2026-11-25): No on 53-54F 10 @ 96.0¢ ($9.60 + $0.01 fee, θ 0.11); W1, 600 min to close Thu Nov 26 12:00 AM ET"
+    },
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #2 NYC rain (KNYC) (rain-daily-2026-11-25): Yes (R1 Yes-lock) New York 5 @ 95.0¢ ($4.75 + $0.01 fee, θ 0.11); R1, 540 min to close Thu Nov 26 12:00 AM ET"
+    },
+    {
+      "dry_run": true,
+      "text": "*Polymarket US paper bot: daily summary Wed Nov 25* (PAPER ONLY)\n*Book W: SF/NYC highs + rain 10%/city* (sf_high 20%, nyc_high 20%, rain_lax 10%, rain_sfo 10%, rain_phl 10%, rain_nyc 10%, rain_mdw 10%, cash floor 10%)\nToday: 2 entered, 0 settled (0W / 0L), realized $0.00\nEquity $49.98 (cash $35.63) · withdrawn $0.00 · total $49.98 (-0.0%) · drawdown 0.0%\nSleeves (today / since start, W-L): sf_high $0.00 / $0.00 (0-0); nyc_high $0.00 / $0.00 (0-0); rain_lax $0.00 / $0.00 (0-0); rain_sfo $0.00 / $0.00 (0-0); rain_phl $0.00 / $0.00 (0-0); rain_nyc $0.00 / $0.00 (0-0); rain_mdw $0.00 / $0.00 (0-0)\nOpen: \n• #1 nyc_high: No 53 to 54 10 @ 96.0¢ ($9.60), closes Thu Nov 26 12:00 AM ET\n• #2 rain_nyc: Yes New York 5 @ 95.0¢ ($4.75), closes Thu Nov 26 12:00 AM ET\nRain sleeves: ON (series 582 RAINCLI: LAX/SFO/PHL R1+R2, NYC/Midway R1 only; no Miami; 10% per city)\n_Websocket off (no API key); prices via REST polling._"
+    },
+    {
+      "dry_run": true,
+      "text": ":white_check_mark: [Book W] PAPER WIN #1 NYC daily high temp: No on 53-54F 10 @ 96.0¢ -> paid $1.00/contract, P&L $+0.39. Book equity $50.38, total $50.38"
+    },
+    {
+      "dry_run": true,
+      "text": ":x: [Book W] PAPER LOSS #2 NYC rain (KNYC): Yes 5 @ 95.0¢ -> paid $0.00/contract, P&L $-4.76. Book equity $45.63, total $45.63"
+    },
+    {
+      "dry_run": true,
+      "text": ":octagonal_sign: [Book W] PAPER loss on trade #2 (official settlement). No new entries for the rest of Thu Nov 26 ET; normal size resumes tomorrow."
+    },
+    {
+      "dry_run": true,
+      "text": ":large_green_circle: [Book W] PAPER BUY #3 NYC daily high temp (temp-nychigh-2026-11-26): No on 55-56F 9 @ 95.0¢ ($8.55 + $0.01 fee, θ 0.11); W1 Thu, 600 min to close Fri Nov 27 12:00 AM ET"
+    },
+    {
+      "dry_run": true,
+      "text": ":moneybag: [Book W] PAPER month-end withdrawal for 2026-10: $0.00 (new profit above HWM $0.00; no new profit above high-water mark). Withdrawn to date $0.00, equity $45.61"
+    },
+    {
+      "dry_run": true,
+      "text": "*Polymarket US paper bot: daily summary Thu Nov 26* (PAPER ONLY)\n*Book W: SF/NYC highs + rain 10%/city* (sf_high 20%, nyc_high 20%, rain_lax 10%, rain_sfo 10%, rain_phl 10%, rain_nyc 10%, rain_mdw 10%, cash floor 10%)\nToday: 1 entered, 2 settled (1W / 1L), realized -$4.37 · HALTED today (official settlement)\nEquity $45.61 (cash $37.06) · withdrawn $0.00 · total $45.61 (-8.8%) · drawdown 9.5%\nSleeves (today / since start, W-L): sf_high $0.00 / $0.00 (0-0); nyc_high $0.39 / $0.39 (1-0); rain_lax $0.00 / $0.00 (0-0); rain_sfo $0.00 / $0.00 (0-0); rain_phl $0.00 / $0.00 (0-0); rain_nyc -$4.76 / -$4.76 (0-1); rain_mdw $0.00 / $0.00 (0-0)\nOpen: \n• #3 nyc_high: No 55 to 56 9 @ 95.0¢ ($8.55), closes Fri Nov 27 12:00 AM ET [provisional WIN]\nRain sleeves: ON (series 582 RAINCLI: LAX/SFO/PHL R1+R2, NYC/Midway R1 only; no Miami; 10% per city)\n_Websocket off (no API key); prices via REST polling._"
+    },
+    {
+      "dry_run": true,
+      "text": "*Polymarket US paper bot: weekly summary Thu Nov 26*\n*Book W*: week 2 settled 1W-1L -$4.37 · since start 1W-1L (50.0% win) · equity $45.61 · total $45.61 (-8.8%) · drawdown 9.5%\n   sleeves W-L: sf_high 0-0, nyc_high 1-0, rain_lax 0-0, rain_sfo 0-0, rain_phl 0-0, rain_nyc 0-1, rain_mdw 0-0\nRain sleeves: ON (series 582 RAINCLI: LAX/SFO/PHL R1+R2, NYC/Midway R1 only; no Miami; 10% per city)\nUS-only May-Nov 2026, weather + rain, live rain gates, 55% cap: $50 -> $177.35 total in-sample ($113.67 equity + $63.68 withdrawn; 176/176 wins, rain 30/30 +$16.60); worst stress case $94.84; max drawdown 27.9%\n_Report file: reports\\weekly_2026-11-26.md_"
+    }
+  ],
+  "trades_csv": "id,book,sleeve,slug,event_slug,question,title,side,side_label,entry_ts,window_end,contracts,vwap,best_ask,best_bid,mid,spread,cost,fee,fee_gross,fee_coef,levels,stake,equity_at_entry,book_source,official_high,cli_product,cli_issued,status,provisional,settle_ts,settlement,payout,proceeds,pnl,p_model,model_note,gates,entry_time_et,settle_time_et\n1,W,nyc_high,tc-temp-nychigh-2026-11-25-b0,temp-nychigh-2026-11-25,Highest temperature in nyc,53 to 54,down,No,1795633200.0,1795669200.0,10,0.96,0.96,0.56,0.76,0.3999999999999999,9.6,0.012,0.04,0.11,\"[[0.96, 10]]\",10.0,50.0,rest,,,,SETTLED,,1795698000.0,0.0,1.0,10.0,0.388,0.004,W1,,Wed Nov 25 2:00 PM ET,Thu Nov 26 8:00 AM ET\n2,W,rain_nyc,raincli-rain-daily-2026-11-25-knyc,rain-daily-2026-11-25,Where will it rain on 2026-11-25?,New York,up,Yes,1795636800.0,1795669200.0,5,0.95,0.95,0.93,0.94,0.019999999999999907,4.75,0.009,0.03,0.11,\"[[0.95, 5]]\",4.9988,49.988,rest,,,,SETTLED,,1795698000.0,0.0,0.0,0.0,-4.759,0.005,R1,,Wed Nov 25 3:00 PM ET,Thu Nov 26 8:00 AM ET\n3,W,nyc_high,tc-temp-nychigh-2026-11-26-b0,temp-nychigh-2026-11-26,Highest temperature in nyc,55 to 56,down,No,1795719600.0,1795755600.0,9,0.9499999999999998,0.95,0.93,0.94,0.019999999999999907,8.55,0.015,0.05,0.11,\"[[0.95, 9]]\",9.1258,45.629,rest,,,,OPEN,WIN,,,,,,0.003,W1 Thu,,Thu Nov 26 2:00 PM ET,\n",
+  "weekly_md": "# Polymarket US paper bot: weekly report (2026-11-26)\n\nStrategy v3 (PAPER ONLY): SF + NYC daily-high weather (W1: No only, 10:00 LST until 1 min before LST-midnight close, 90-97c, METAR running max) and rain (series 582 RAINCLI; LAX/SFO/PHL R1+R2, NYC/Midway R1 only; no Miami). One position per sleeve per event, same-day halt after any loss, half-HWM month-end withdrawals.\n\nRain sleeves: ON (series 582 RAINCLI: LAX/SFO/PHL R1+R2, NYC/Midway R1 only; no Miami; 10% per city)\n\n## Book W: SF/NYC highs + rain 10%/city\n\nSplit: sf_high 20%, nyc_high 20%, rain_lax 10%, rain_sfo 10%, rain_phl 10%, rain_nyc 10%, rain_mdw 10%, cash floor 10%\n\n- Running since Wed Nov 25 2:00 PM ET\n- Equity $45.61 (cash $37.06), withdrawn $0.00, total $45.61 (-8.8%), drawdown 9.5% (peak $50.38)\n\n| Sleeve | Alloc | Settled | W-L | Loss rate | Realized P&L |\n|---|---|---|---|---|---|\n| SF daily high temp | 20% | 0 | 0-0 | - | $0.00 |\n| NYC daily high temp | 20% | 1 | 1-0 | 0.0% | $0.39 |\n| LA rain (KLAX) | 10% | 0 | 0-0 | - | $0.00 |\n| SF rain (KSFO) | 10% | 0 | 0-0 | - | $0.00 |\n| Philadelphia rain (KPHL) | 10% | 0 | 0-0 | - | $0.00 |\n| NYC rain (KNYC) | 10% | 1 | 0-1 | 100.0% | -$4.76 |\n| Chicago Midway rain (KMDW) | 10% | 0 | 0-0 | - | $0.00 |\n\n- Entries this week: 3\n- Slippage, fill VWAP vs mid: avg 7.33¢ (n=3)\n- Same-day halts this week: 1\n  - 2026-11-26: official settlement\n\n| Month | Withdrawn | New profit above HWM | Note |\n|---|---|---|---|\n| 2026-10 | $0.00 | $0.00 | no new profit above high-water mark |\n\nOpen positions:\n• #3 nyc_high: No 55 to 56 9 @ 95.0¢ ($8.55), closes Fri Nov 27 12:00 AM ET [provisional WIN]\n\n## Backtest context\n\nUS-only May-Nov 2026, weather + rain, live rain gates, 55% cap: $50 -> $177.35 total in-sample ($113.67 equity + $63.68 withdrawn; 176/176 wins, rain 30/30 +$16.60); worst stress case $94.84; max drawdown 27.9%\n\n"
+}
