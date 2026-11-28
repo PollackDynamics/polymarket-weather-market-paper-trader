@@ -24,6 +24,24 @@ pytestmark = pytest.mark.skipif(
 )
 
 
+def baseline_commit_available(commit: str | None = None) -> bool:
+    """Return True when ``commit`` exists in local git history (``git cat-file -e``)."""
+    rev = bp.BASELINE_COMMIT if commit is None else commit
+    proc = subprocess.run(
+        ["git", "cat-file", "-e", f"{rev}^{{commit}}"],
+        cwd=str(PROJECT_ROOT),
+        capture_output=True,
+        check=False,
+    )
+    return proc.returncode == 0
+
+
+def _require_baseline_commit(commit: str | None = None) -> None:
+    rev = bp.BASELINE_COMMIT if commit is None else commit
+    if not baseline_commit_available(rev):
+        pytest.skip(f"Baseline commit {rev} is not available in local git history")
+
+
 @pytest.fixture(scope="module")
 def primary_new() -> dict:
     return bp.run_livegates("new", "primary")
@@ -31,6 +49,7 @@ def primary_new() -> dict:
 
 @pytest.fixture(scope="module")
 def primary_orig() -> dict:
+    _require_baseline_commit()
     return bp.run_livegates("orig", "primary")
 
 
@@ -41,6 +60,7 @@ def repro_new() -> dict:
 
 @pytest.fixture(scope="module")
 def repro_orig() -> dict:
+    _require_baseline_commit()
     return bp.run_livegates("orig", "repro")
 
 
@@ -51,6 +71,7 @@ def w1_new() -> dict:
 
 @pytest.fixture(scope="module")
 def w1_orig() -> dict:
+    _require_baseline_commit()
     return bp.run_w1_decisions("orig")
 
 
@@ -61,6 +82,7 @@ def gate_new() -> dict:
 
 @pytest.fixture(scope="module")
 def gate_orig() -> dict:
+    _require_baseline_commit()
     return bp.run_gate_crosscheck("orig")
 
 
