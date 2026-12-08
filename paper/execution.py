@@ -140,7 +140,7 @@ def try_enter(
             cli_txt,
         )
         return True
-    tid = eng.db.x(
+    tid = eng.db.insert_trade(
         """INSERT INTO trades(book,sleeve,slug,event_slug,question,title,side,side_label,entry_ts,window_end,contracts,
            vwap,best_ask,best_bid,mid,spread,cost,fee,fee_gross,fee_coef,levels,stake,equity_at_entry,book_source,
            p_model,model_note,gates,status) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,'OPEN')""",

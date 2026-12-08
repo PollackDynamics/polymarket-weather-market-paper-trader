@@ -63,6 +63,41 @@ _UPSERT_STATE_SQL = (
 )
 
 
+def _sync_trade_sequence(conn: sqlite3.Connection) -> int:
+    """Raise the ``trades`` AUTOINCREMENT counter to the highest trade id ever seen and return it.
+
+    The floor is the largest of: the persisted high-water mark (stored in the SQLite header field
+    ``PRAGMA user_version`` so it stays out of the ``state`` table and the golden-master dumps),
+    the current ``sqlite_sequence`` value, ``MAX(trades.id)`` and any ``trade_id`` still referenced by
+    ``settlements`` or ``halts``. It never lowers the counter. This keeps trade numbers unique and
+    increasing even if ``sqlite_sequence`` is reset or rows are renumbered by hand. The caller owns
+    the transaction (no commit here).
+    """
+    floor = int(conn.execute("PRAGMA user_version").fetchone()[0])
+    seq_row = conn.execute("SELECT seq FROM sqlite_sequence WHERE name='trades'").fetchone()
+    seq = int(seq_row[0]) if seq_row else 0
+    floor = max(floor, seq)
+    for sql in (
+        "SELECT MAX(id) FROM trades",
+        "SELECT MAX(trade_id) FROM settlements",
+        "SELECT MAX(trade_id) FROM halts",
+    ):
+        val = conn.execute(sql).fetchone()[0]
+        if val is not None:
+            floor = max(floor, int(val))
+    if seq_row is None:
+        conn.execute("INSERT INTO sqlite_sequence(name,seq) VALUES('trades',?)", (floor,))
+    elif seq < floor:
+        conn.execute("UPDATE sqlite_sequence SET seq=? WHERE name='trades'", (floor,))
+    _set_trade_hwm(conn, floor)
+    return floor
+
+
+def _set_trade_hwm(conn: sqlite3.Connection, tid: int) -> None:
+    """Persist the highest trade id handed out so far (``PRAGMA user_version``; transactional)."""
+    conn.execute(f"PRAGMA user_version={int(tid)}")
+
+
 class _StateTxn:
     """Transaction-scoped state/SQL helper yielded by ``DB.state_txn()``."""
 
@@ -116,6 +151,7 @@ class DB:
                 if col not in existing_cols:
                     self.conn.execute(f"ALTER TABLE {table} ADD COLUMN {col} {col_type}")
             self.conn.execute("INSERT OR REPLACE INTO state(key,value) VALUES('schema_version','3')")
+            _sync_trade_sequence(self.conn)
             self.conn.commit()
 
     def q(self, sql: str, args: Sequence[Any] = ()) -> list[sqlite3.Row]:
@@ -129,6 +165,20 @@ class DB:
             cur = self.conn.execute(sql, args)
             self.conn.commit()
             return cur.lastrowid
+
+    def insert_trade(self, sql: str, args: Sequence[Any] = ()) -> int:
+        """Insert one ``trades`` row and return its new id, which is always larger than any id used before.
+
+        Runs in a single ``BEGIN IMMEDIATE`` transaction: first raises the AUTOINCREMENT counter to the
+        persisted high-water mark (``PRAGMA user_version``), inserts, then records the new id as the
+        high-water mark. Ids are never reused, even after settled, canceled or deleted rows, a reset of
+        ``sqlite_sequence`` or a manual renumber.
+        """
+        with self.state_txn() as tx:
+            _sync_trade_sequence(tx._conn)
+            tid = int(tx.execute(sql, args).lastrowid)
+            _set_trade_hwm(tx._conn, tid)
+        return tid
 
     # ---- key/value state ----
     def get(self, key: str, default: Any = None) -> Any:
